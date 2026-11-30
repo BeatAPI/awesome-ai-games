@@ -2,7 +2,7 @@
 
 > 虚光地牢 — 动态火把肉鸽地牢
 
-<img src="../assets/previews/play-voidlight-crypt.webp" alt="Voidlight Crypt — Torchlit Roguelike Dungeon" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voidlight-crypt.webp" alt="Voidlight Crypt — Torchlit Roguelike Dungeon" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/)** · **[📄 View Single-File Source](../games/voidlight-crypt/index.html)**
 
@@ -17,7 +17,7 @@
 
 Procedural turn-based dungeon crawler with radial torchlight fog-of-war, enemies, gold loot, and infinite floors.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Write a single-file HTML5 roguelike dungeon crawler ('Voidlight Crypt') with procedural room-and-corridor generation, radial torchlight visibility falloff, turn-based melee combat, healing gold pickups, stairs to deeper floors, and zero external assets.

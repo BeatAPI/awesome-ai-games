@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Aegis Grid TD — Neon Tower Defense — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070914;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .topbar{height:48px;background:rgba(10,14,28,.94);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:20;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .brand a:hover{color:#fff}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.2);border:1px solid rgba(129,140,248,.35);color:#c7d2fe}
+  .actions{display:flex;align-items:center;gap:8px}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.7);cursor:pointer;white-space:nowrap}
+  .btn:hover{background:rgba(51,65,85,.9)}
+  .btn-primary{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid rgba(148,163,184,.18);background:#050711}
+  .hud{position:absolute;top:12px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none;font-size:13px;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+  .hud-group{display:flex;gap:12px;align-items:center;pointer-events:auto}
+  .badge{background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.25);padding:5px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+  .hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:5px 12px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-ai-games/">← BeatAPI Arcade</a>
+    <span>|</span>
+    <span>Aegis Grid TD — Neon Tower Defense</span>
+    <span class="pill">Claude Fable 5.2</span>
+  </div>
+  <div class="actions">
+    <a class="btn" href="https://beatapi.github.io/awesome-ai-games/?prompt=play-aegis-tower-defense">✨ Free Prompt</a>
+    <a class="btn btn-primary" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div class="stage">
+
+<div class="hud">
+  <div class="hud-group">
+    <span class="badge" id="gold">⚡ Gold: 120</span>
+    <span class="badge" id="lives">❤ Core: 15</span>
+    <span class="badge" id="wave">🌊 Wave: 1</span>
+    <span class="badge" id="score">★ Score: 0</span>
+  </div>
+  <div class="hud-group">
+    <button class="btn" id="bLaser">Laser (50g)</button>
+    <button class="btn" id="bFrost">Frost (70g)</button>
+    <button class="btn" id="bPulse">Nova (90g)</button>
+    <button class="btn btn-primary" id="bRestart">Restart</button>
+  </div>
+</div>
+<canvas id="c" width="900" height="540"></canvas>
+
+<div class="hint">Click grid tiles to build towers · Switch Laser / Frost / Nova at top-right</div>
+</div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const COLS = 15, ROWS = 9, TILE = 60;
+const PATH = [[0,4],[3,4],[3,1],[7,1],[7,7],[11,7],[11,3],[14,3]];
+const pathCells = new Set();
+for (let i = 0; i < PATH.length - 1; i++) {
+  let [x1, y1] = PATH[i], [x2, y2] = PATH[i + 1];
+  while (x1 !== x2 || y1 !== y2) {
+    pathCells.add(x1 + ',' + y1);
+    x1 += Math.sign(x2 - x1);
+    y1 += Math.sign(y2 - y1);
+  }
+  pathCells.add(x2 + ',' + y2);
+}
+const TYPES = {
+  laser: { cost: 50, range: 155, rate: 26, dmg: 18, color: '#38bdf8', slow: 0 },
+  frost: { cost: 70, range: 135, rate: 36, dmg: 10, color: '#a78bfa', slow: 0.45 },
+  pulse: { cost: 90, range: 120, rate: 52, dmg: 26, color: '#f472b6', aoe: true }
+};
+let selected = 'laser', gold, lives, wave, score, towers, enemies, shots, parts, spawnTimer, waveLeft, over;
+function reset() {
+  gold = 130; lives = 15; wave = 1; score = 0; towers = []; enemies = []; shots = []; parts = [];
+  spawnTimer = 30; waveLeft = 8; over = false; syncHud();
+}
+function syncHud() {
+  document.getElementById('gold').textContent = '⚡ Gold: ' + gold;
+  document.getElementById('lives').textContent = '❤ Core: ' + lives;
+  document.getElementById('wave').textContent = '🌊 Wave: ' + wave;
+  document.getElementById('score').textContent = '★ Score: ' + score;
+  ['Laser','Frost','Pulse'].forEach((n,i)=>{
+    const key = ['laser','frost','pulse'][i];
+    document.getElementById('b'+n).style.outline = selected===key ? '2px solid #38bdf8' : 'none';
+  });
+}
+document.getElementById('bLaser').onclick = () => { selected='laser'; syncHud(); };
+document.getElementById('bFrost').onclick = () => { selected='frost'; syncHud(); };
+document.getElementById('bPulse').onclick = () => { selected='pulse'; syncHud(); };
+document.getElementById('bRestart').onclick = reset;
+
+c.addEventListener('click', (e) => {
+  if (over) { reset(); return; }
+  const r = c.getBoundingClientRect();
+  const gx = Math.floor((e.clientX - r.left) * (c.width / r.width) / TILE);
+  const gy = Math.floor((e.clientY - r.top) * (c.height / r.height) / TILE);
+  if (gx < 0 || gy < 0 || gx >= COLS || gy >= ROWS) return;
+  if (pathCells.has(gx + ',' + gy)) return;
+  if (towers.some(t => t.gx === gx && t.gy === gy)) return;
+  const spec = TYPES[selected];
+  if (gold < spec.cost) return;
+  gold -= spec.cost;
+  towers.push({ gx, gy, x: gx*TILE + TILE/2, y: gy*TILE + TILE/2, type: selected, cd: 0, ...spec });
+  syncHud();
+});
+
+function spawnEnemy() {
+  const hp = 36 + wave * 18 + (wave % 3 === 0 ? 20 : 0);
+  enemies.push({
+    x: PATH[0][0]*TILE + TILE/2, y: PATH[0][1]*TILE + TILE/2,
+    wp: 1, hp, maxHp: hp, speed: 1.05 + Math.min(wave * 0.08, 1.1), slowT: 0,
+    reward: 14 + Math.floor(wave * 2)
+  });
+}
+
+function update() {
+  if (!over) {
+    if (waveLeft > 0) {
+      if (--spawnTimer <= 0) { spawnEnemy(); waveLeft--; spawnTimer = Math.max(22, 58 - wave * 3); }
+    } else if (enemies.length === 0) {
+      wave++; waveLeft = 7 + wave * 2; gold += 35; spawnTimer = 70; syncHud();
+    }
+    for (let i = enemies.length - 1; i >= 0; i--) {
+      const e = enemies[i];
+      if (e.slowT > 0) e.slowT--;
+      const spd = e.slowT > 0 ? e.speed * 0.5 : e.speed;
+      const [tx, ty] = PATH[e.wp];
+      const dx = tx*TILE + TILE/2 - e.x, dy = ty*TILE + TILE/2 - e.y;
+      const d = Math.hypot(dx, dy);
+      if (d < spd + 1) {
+        e.wp++;
+        if (e.wp >= PATH.length) {
+          enemies.splice(i, 1); lives--;
+          if (lives <= 0) over = true;
+          syncHud(); continue;
+        }
+      } else { e.x += dx/d * spd; e.y += dy/d * spd; }
+    }
+    for (const t of towers) {
+      if (t.cd > 0) { t.cd--; continue; }
+      const inRange = enemies.filter(e => Math.hypot(e.x - t.x, e.y - t.y) <= t.range);
+      if (!inRange.length) continue;
+      inRange.sort((a,b) => b.wp - a.wp);
+      t.cd = t.rate;
+      if (t.aoe) {
+        shots.push({ x1:t.x, y1:t.y, r:t.range, aoe:true, color:t.color, life:12 });
+        inRange.forEach(e => { e.hp -= t.dmg; });
+      } else {
+        const tgt = inRange[0];
+        tgt.hp -= t.dmg;
+        if (t.slow) tgt.slowT = 75;
+        shots.push({ x1:t.x, y1:t.y, x2:tgt.x, y2:tgt.y, color:t.color, life:8 });
+      }
+    }
+    for (let i = enemies.length - 1; i >= 0; i--) {
+      if (enemies[i].hp <= 0) {
+        const e = enemies[i];
+        gold += e.reward; score += 100 * wave;
+        for (let k=0;k<8;k++) parts.push({x:e.x,y:e.y,vx:(Math.random()-.5)*4,vy:(Math.random()-.5)*4,life:20,color:'#f43f5e'});
+        enemies.splice(i, 1); syncHud();
+      }
+    }
+  }
+  shots = shots.filter(s => --s.life > 0);
+  parts = parts.filter(p => { p.x+=p.vx; p.y+=p.vy; return --p.life > 0; });
+}
+
+function draw() {
+  ctx.fillStyle = '#070b18'; ctx.fillRect(0, 0, c.width, c.height);
+  for (let y=0;y<ROWS;y++) for (let x=0;x<COLS;x++) {
+    const isP = pathCells.has(x+','+y);
+    ctx.fillStyle = isP ? '#141e38' : '#0b1124';
+    ctx.fillRect(x*TILE+2, y*TILE+2, TILE-4, TILE-4);
+    ctx.strokeStyle = isP ? 'rgba(56,189,248,.22)' : 'rgba(148,163,184,.08)';
+    ctx.strokeRect(x*TILE+2, y*TILE+2, TILE-4, TILE-4);
+  }
+  ctx.strokeStyle = 'rgba(56,189,248,.3)'; ctx.lineWidth = 4; ctx.beginPath();
+  PATH.forEach(([x,y],i)=>{ const px=x*TILE+TILE/2, py=y*TILE+TILE/2; i?ctx.lineTo(px,py):ctx.moveTo(px,py); });
+  ctx.stroke(); ctx.lineWidth = 1;
+  for (const t of towers) {
+    ctx.fillStyle = t.color; ctx.beginPath(); ctx.arc(t.x, t.y, 17, 0, Math.PI*2); ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.beginPath(); ctx.arc(t.x, t.y, 11, 0, Math.PI*2); ctx.stroke();
+  }
+  for (const e of enemies) {
+    ctx.fillStyle = e.slowT > 0 ? '#818cf8' : '#fb7185';
+    ctx.beginPath(); ctx.arc(e.x, e.y, 13, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = '#0f172a'; ctx.fillRect(e.x-16, e.y-22, 32, 4);
+    ctx.fillStyle = '#22c55e'; ctx.fillRect(e.x-16, e.y-22, 32 * Math.max(0, e.hp/e.maxHp), 4);
+  }
+  for (const s of shots) {
+    ctx.strokeStyle = s.color; ctx.lineWidth = s.aoe ? 2 : 3;
+    if (s.aoe) { ctx.beginPath(); ctx.arc(s.x1, s.y1, s.r*(1-s.life/14), 0, Math.PI*2); ctx.stroke(); }
+    else { ctx.beginPath(); ctx.moveTo(s.x1, s.y1); ctx.lineTo(s.x2, s.y2); ctx.stroke(); }
+  }
+  for (const p of parts) { ctx.fillStyle = p.color; ctx.fillRect(p.x, p.y, 4, 4); }
+  if (over) {
+    ctx.fillStyle = 'rgba(2,6,23,.75)'; ctx.fillRect(0,0,c.width,c.height);
+    ctx.fillStyle = '#fff'; ctx.font = 'bold 34px system-ui'; ctx.textAlign = 'center';
+    ctx.fillText('CORE BREACHED — Score ' + score, c.width/2, c.height/2 - 10);
+    ctx.font = '16px system-ui'; ctx.fillStyle = '#94a3b8';
+    ctx.fillText('Click anywhere to defend again', c.width/2, c.height/2 + 28);
+  }
+}
+reset();
+(function loop(){ update(); draw(); requestAnimationFrame(loop); })();
+
+</script>
+</body>
+</html>

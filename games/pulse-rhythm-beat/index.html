@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pulse Beat 4K — WebAudio Synth Rhythm — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070914;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .topbar{height:48px;background:rgba(10,14,28,.94);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:20;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .brand a:hover{color:#fff}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.2);border:1px solid rgba(129,140,248,.35);color:#c7d2fe}
+  .actions{display:flex;align-items:center;gap:8px}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.7);cursor:pointer;white-space:nowrap}
+  .btn:hover{background:rgba(51,65,85,.9)}
+  .btn-primary{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid rgba(148,163,184,.18);background:#050711}
+  .hud{position:absolute;top:12px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none;font-size:13px;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+  .hud-group{display:flex;gap:12px;align-items:center;pointer-events:auto}
+  .badge{background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.25);padding:5px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+  .hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:5px 12px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-ai-games/">← BeatAPI Arcade</a>
+    <span>|</span>
+    <span>Pulse Beat 4K — WebAudio Synth Rhythm</span>
+    <span class="pill">Gemini 4 Carbon</span>
+  </div>
+  <div class="actions">
+    <a class="btn" href="https://beatapi.github.io/awesome-ai-games/?prompt=play-pulse-rhythm-beat">✨ Free Prompt</a>
+    <a class="btn btn-primary" href="https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div class="stage">
+
+<div class="hud">
+  <div class="hud-group">
+    <span class="badge" id="sc">★ Score: 0</span>
+    <span class="badge" id="cb">🔥 Combo: 0</span>
+    <span class="badge" id="jd">Press D / F / J / K</span>
+  </div>
+  <div class="hud-group"><button class="btn btn-primary" id="rst">Start / Restart</button></div>
+</div>
+<canvas id="c" width="760" height="540"></canvas>
+
+<div class="hint">Press D / F / J / K (or click lanes) when neon notes hit the target bar</div>
+</div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const LANES = ['KeyD','KeyF','KeyJ','KeyK'], LABELS = ['D','F','J','K'];
+const LCOL = ['#38bdf8','#a78bfa','#f472b6','#34d399'];
+const FREQS = [261.63, 329.63, 392.00, 523.25];
+let audioCtx = null;
+function beep(lane) {
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = 'triangle'; o.frequency.value = FREQS[lane];
+    g.gain.setValueAtTime(0.16, audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.14);
+    o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + 0.15);
+  } catch {}
+}
+let notes, score, combo, flash, spawnT, hitY = 456, laneW = 110, ox = (760 - 440)/2;
+function reset() { notes = []; score = 0; combo = 0; flash = [0,0,0,0]; spawnT = 20; sync('Ready — Hit D/F/J/K'); }
+function sync(j) {
+  document.getElementById('sc').textContent = '★ Score: ' + score;
+  document.getElementById('cb').textContent = '🔥 Combo: ' + combo;
+  if (j) document.getElementById('jd').textContent = j;
+}
+document.getElementById('rst').onclick = reset;
+function triggerLane(li) {
+  flash[li] = 10; beep(li);
+  let bestIdx = -1, bestD = 999;
+  notes.forEach((n, idx) => { if (n.lane === li) { const d = Math.abs(n.y - hitY); if (d < bestD) { bestD = d; bestIdx = idx; } } });
+  if (bestIdx >= 0 && bestD < 48) {
+    notes.splice(bestIdx, 1); combo++;
+    const pts = bestD < 18 ? 300 : 150;
+    score += pts + combo * 10;
+    sync(bestD < 18 ? '✨ PERFECT!' : '⚡ GREAT!');
+  } else { combo = 0; sync('MISS'); }
+}
+addEventListener('keydown', e => { const li = LANES.indexOf(e.code); if (li >= 0) triggerLane(li); });
+c.addEventListener('mousedown', e => {
+  const r = c.getBoundingClientRect();
+  const x = (e.clientX - r.left) * (c.width / r.width);
+  const li = Math.floor((x - ox) / laneW);
+  if (li >= 0 && li < 4) triggerLane(li);
+});
+function update() {
+  if (--spawnT <= 0) {
+    const lane = Math.floor(Math.random()*4);
+    notes.push({ lane, y: -20, vy: 5.0 });
+    if (Math.random() < 0.22) notes.push({ lane: (lane+2)%4, y: -20, vy: 5.0 });
+    spawnT = 22 + Math.floor(Math.random()*14);
+  }
+  for (let i=notes.length-1; i>=0; i--) {
+    notes[i].y += notes[i].vy;
+    if (notes[i].y > hitY + 56) { notes.splice(i, 1); combo = 0; sync('MISS'); }
+  }
+  flash = flash.map(f => Math.max(0, f - 1));
+}
+function draw() {
+  ctx.fillStyle = '#060816'; ctx.fillRect(0, 0, c.width, c.height);
+  for (let i=0;i<4;i++) {
+    const x = ox + i*laneW;
+    ctx.fillStyle = flash[i] ? 'rgba(255,255,255,.14)' : 'rgba(15,23,42,.75)';
+    ctx.fillRect(x+4, 0, laneW-8, c.height);
+    ctx.strokeStyle = LCOL[i]; ctx.lineWidth = 2;
+    ctx.strokeRect(x+8, hitY-14, laneW-16, 28);
+    ctx.fillStyle = '#e2e8f0'; ctx.font = 'bold 16px system-ui'; ctx.textAlign = 'center';
+    ctx.fillText(LABELS[i], x + laneW/2, hitY + 6);
+  }
+  for (const n of notes) {
+    const x = ox + n.lane*laneW + 14;
+    ctx.fillStyle = LCOL[n.lane];
+    ctx.fillRect(x, n.y-10, laneW-28, 20);
+  }
+}
+reset();
+(function loop(){ update(); draw(); requestAnimationFrame(loop); })();
+
+</script>
+</body>
+</html>

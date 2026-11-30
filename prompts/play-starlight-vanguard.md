@@ -2,7 +2,7 @@
 
 > 星光先锋 — 街机太空战机射击
 
-<img src="../assets/previews/play-starlight-vanguard.webp" alt="Starlight Vanguard — Arcade Space Shooter" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-starlight-vanguard.webp" alt="Starlight Vanguard — Arcade Space Shooter" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/)** · **[📄 View Single-File Source](../games/starlight-vanguard/index.html)**
 
@@ -17,7 +17,7 @@
 
 Fast-paced multi-wave starfighter arcade shooter with enemy plasma fire, particle explosions, and shields.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Create a single-file HTML5 arcade space shooter ('Starlight Vanguard') with parallax starfield, dual-cannon player starfighter, escalating alien waves, enemy fire, particle explosion bursts, shield counter, and instant Spacebar replay.

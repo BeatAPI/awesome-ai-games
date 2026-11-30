@@ -2,7 +2,7 @@
 
 > 轨道弹弓 — 行星引力物理益智
 
-<img src="../assets/previews/play-orbital-slingshot.webp" alt="Orbital Slingshot — Gravity-Well Puzzle" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-orbital-slingshot.webp" alt="Orbital Slingshot — Gravity-Well Puzzle" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/)** · **[📄 View Single-File Source](../games/orbital-slingshot/index.html)**
 
@@ -17,7 +17,7 @@
 
 Drag-and-launch orbital physics puzzle: bend probe trajectories around planetary gravity wells to reach the portal.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Create a single-file HTML5 gravity-well physics puzzle ('Orbital Slingshot') where players click and drag from a launch pad to slingshot a space probe around multiple gravitating planets with inverse-square attraction, glowing trajectory trails, and progressive multi-planet levels.

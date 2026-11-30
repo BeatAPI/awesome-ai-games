@@ -2,7 +2,7 @@
 
 > 体素天空岛 — 等距 3D 沙盒建造
 
-<img src="../assets/previews/play-voxel-sky-builder.webp" alt="Voxel Sky Builder — Isometric 3D Sandbox" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voxel-sky-builder.webp" alt="Voxel Sky Builder — Isometric 3D Sandbox" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/)** · **[📄 View Single-File Source](../games/voxel-sky-builder/index.html)**
 
@@ -17,7 +17,7 @@
 
 Interactive isometric 3D voxel island sandbox: stack grass, water, sandstone, and neon crystal blocks with day/night mode.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Build a single-file HTML5 isometric 3D voxel sandbox ('Voxel Sky Builder') with a floating island grid, left-click block placement, right-click block carving, 5 material brushes (keys 1-5), and dusk/night lighting toggle (key N).

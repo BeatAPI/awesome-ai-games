@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Neon Serpent Arena — Cyber Grid Snake — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070914;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .topbar{height:48px;background:rgba(10,14,28,.94);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:20;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .brand a:hover{color:#fff}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.2);border:1px solid rgba(129,140,248,.35);color:#c7d2fe}
+  .actions{display:flex;align-items:center;gap:8px}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.7);cursor:pointer;white-space:nowrap}
+  .btn:hover{background:rgba(51,65,85,.9)}
+  .btn-primary{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid rgba(148,163,184,.18);background:#050711}
+  .hud{position:absolute;top:12px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none;font-size:13px;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+  .hud-group{display:flex;gap:12px;align-items:center;pointer-events:auto}
+  .badge{background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.25);padding:5px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+  .hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:5px 12px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-ai-games/">← BeatAPI Arcade</a>
+    <span>|</span>
+    <span>Neon Serpent Arena — Cyber Grid Snake</span>
+    <span class="pill">Gemini 4 Neon</span>
+  </div>
+  <div class="actions">
+    <a class="btn" href="https://beatapi.github.io/awesome-ai-games/?prompt=play-neon-serpent-arena">✨ Free Prompt</a>
+    <a class="btn btn-primary" href="https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div class="stage">
+
+<div class="hud">
+  <div class="hud-group">
+    <span class="badge" id="len">🐍 Length: 5</span>
+    <span class="badge" id="sc">★ Score: 0</span>
+    <span class="badge" id="bst">🏆 Best: 0</span>
+  </div>
+  <div class="hud-group"><button class="btn btn-primary" id="rst">Restart</button></div>
+</div>
+<canvas id="c" width="840" height="540"></canvas>
+
+<div class="hint">WASD or Arrow keys to steer · Screen edges wrap around · Avoid red blocks</div>
+</div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const GRID = 20, W = c.width/GRID, H = c.height/GRID;
+let snake, dir, nextDir, orbs, hazards, score, best = 0, over, tick = 0, speed = 6;
+function randCell() { return { x: 1+Math.floor(Math.random()*(W-2)), y: 1+Math.floor(Math.random()*(H-2)) }; }
+function reset() {
+  snake = [{x:12,y:13},{x:11,y:13},{x:10,y:13},{x:9,y:13},{x:8,y:13}];
+  dir = {x:1,y:0}; nextDir = {x:1,y:0}; score = 0; over = false; speed = 6;
+  orbs = [randCell(), randCell(), randCell()];
+  hazards = Array.from({length:6}, randCell);
+  sync();
+}
+function sync() {
+  document.getElementById('len').textContent = '🐍 Length: ' + snake.length;
+  document.getElementById('sc').textContent = '★ Score: ' + score;
+  document.getElementById('bst').textContent = '🏆 Best: ' + best;
+}
+document.getElementById('rst').onclick = reset;
+addEventListener('keydown', e => {
+  if (over && e.code==='Space') { reset(); return; }
+  const m = { ArrowUp:{x:0,y:-1}, KeyW:{x:0,y:-1}, ArrowDown:{x:0,y:1}, KeyS:{x:0,y:1}, ArrowLeft:{x:-1,y:0}, KeyA:{x:-1,y:0}, ArrowRight:{x:1,y:0}, KeyD:{x:1,y:0} }[e.code];
+  if (m && (m.x !== -dir.x || m.y !== -dir.y)) nextDir = m;
+});
+c.addEventListener('click', () => { if (over) reset(); });
+
+function update() {
+  if (over) return;
+  if (++tick % speed !== 0) return;
+  dir = nextDir;
+  const head = { x: (snake[0].x + dir.x + W) % W, y: (snake[0].y + dir.y + H) % H };
+  if (snake.some(s => s.x===head.x && s.y===head.y) || hazards.some(h => h.x===head.x && h.y===head.y)) {
+    over = true; return;
+  }
+  snake.unshift(head);
+  const oi = orbs.findIndex(o => o.x===head.x && o.y===head.y);
+  if (oi >= 0) {
+    score += 100; if (score > best) best = score;
+    orbs[oi] = randCell();
+    if (score % 500 === 0 && speed > 3) speed--;
+    sync();
+  } else { snake.pop(); }
+}
+function draw() {
+  ctx.fillStyle = '#060918'; ctx.fillRect(0, 0, c.width, c.height);
+  ctx.strokeStyle = 'rgba(56,189,248,.06)';
+  for (let x=0;x<W;x++) { ctx.beginPath(); ctx.moveTo(x*GRID,0); ctx.lineTo(x*GRID,c.height); ctx.stroke(); }
+  for (let y=0;y<H;y++) { ctx.beginPath(); ctx.moveTo(0,y*GRID); ctx.lineTo(c.width,y*GRID); ctx.stroke(); }
+  for (const h of hazards) {
+    ctx.fillStyle = '#f43f5e'; ctx.fillRect(h.x*GRID+3, h.y*GRID+3, GRID-6, GRID-6);
+  }
+  for (const o of orbs) {
+    ctx.fillStyle = '#facc15'; ctx.beginPath(); ctx.arc(o.x*GRID+GRID/2, o.y*GRID+GRID/2, 7, 0, Math.PI*2); ctx.fill();
+  }
+  snake.forEach((s, i) => {
+    const hue = (170 + i * 4) % 360;
+    ctx.fillStyle = `hsl(${hue},90%,${i===0?70:55}%)`;
+    ctx.fillRect(s.x*GRID+2, s.y*GRID+2, GRID-4, GRID-4);
+  });
+  if (over) {
+    ctx.fillStyle='rgba(2,6,23,.78)'; ctx.fillRect(0,0,c.width,c.height);
+    ctx.fillStyle='#fff'; ctx.font='bold 34px system-ui'; ctx.textAlign='center';
+    ctx.fillText('ARENA TERMINATED — Score ' + score, c.width/2, c.height/2-8);
+    ctx.font='16px system-ui'; ctx.fillStyle='#94a3b8';
+    ctx.fillText('Avoid red cyber blocks · Wrap edges · Click or Space to retry', c.width/2, c.height/2+26);
+  }
+}
+reset();
+(function loop(){ update(); draw(); requestAnimationFrame(loop); })();
+
+</script>
+</body>
+</html>

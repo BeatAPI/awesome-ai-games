@@ -22,7 +22,8 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-neon-drift-3d.webp",
-    "prompt": "Build a single-file HTML5 Canvas pseudo-3D synthwave highway racing game ('Neon Drift 3D') with a glowing sunset horizon, curved neon road slices, rival traffic cars, keyboard steering (WASD/Arrows), nitro boost (Shift/Space), live speed/score HUD, and instant restart."
+    "prompt": "Build a single-file HTML5 Canvas pseudo-3D synthwave highway racing game ('Neon Drift 3D') with a glowing sunset horizon, curved neon road slices, rival traffic cars, keyboard steering (WASD/Arrows), nitro boost (Shift/Space), live speed/score HUD, and instant restart.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-neon-drift-3d.webp"
   },
   {
     "id": "play-starlight-vanguard",
@@ -47,7 +48,8 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-starlight-vanguard.webp",
-    "prompt": "Create a single-file HTML5 arcade space shooter ('Starlight Vanguard') with parallax starfield, dual-cannon player starfighter, escalating alien waves, enemy fire, particle explosion bursts, shield counter, and instant Spacebar replay."
+    "prompt": "Create a single-file HTML5 arcade space shooter ('Starlight Vanguard') with parallax starfield, dual-cannon player starfighter, escalating alien waves, enemy fire, particle explosion bursts, shield counter, and instant Spacebar replay.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-starlight-vanguard.webp"
   },
   {
     "id": "play-voidlight-crypt",
@@ -72,7 +74,8 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-voidlight-crypt.webp",
-    "prompt": "Write a single-file HTML5 roguelike dungeon crawler ('Voidlight Crypt') with procedural room-and-corridor generation, radial torchlight visibility falloff, turn-based melee combat, healing gold pickups, stairs to deeper floors, and zero external assets."
+    "prompt": "Write a single-file HTML5 roguelike dungeon crawler ('Voidlight Crypt') with procedural room-and-corridor generation, radial torchlight visibility falloff, turn-based melee combat, healing gold pickups, stairs to deeper floors, and zero external assets.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voidlight-crypt.webp"
   },
   {
     "id": "play-cyber-pinball",
@@ -97,7 +100,8 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-cyber-pinball.webp",
-    "prompt": "Build a single-file HTML5 2D physics neon pinball game ('Cyber Pinball') featuring gravity, wall restitution, glowing circular bumpers that flash on hit, left/right keyboard flippers with active launch boost, multi-ball lives, and score HUD."
+    "prompt": "Build a single-file HTML5 2D physics neon pinball game ('Cyber Pinball') featuring gravity, wall restitution, glowing circular bumpers that flash on hit, left/right keyboard flippers with active launch boost, multi-ball lives, and score HUD.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-cyber-pinball.webp"
   },
   {
     "id": "play-orbital-slingshot",
@@ -122,7 +126,8 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-orbital-slingshot.webp",
-    "prompt": "Create a single-file HTML5 gravity-well physics puzzle ('Orbital Slingshot') where players click and drag from a launch pad to slingshot a space probe around multiple gravitating planets with inverse-square attraction, glowing trajectory trails, and progressive multi-planet levels."
+    "prompt": "Create a single-file HTML5 gravity-well physics puzzle ('Orbital Slingshot') where players click and drag from a launch pad to slingshot a space probe around multiple gravitating planets with inverse-square attraction, glowing trajectory trails, and progressive multi-planet levels.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-orbital-slingshot.webp"
   },
   {
     "id": "play-voxel-sky-builder",
@@ -147,6 +152,163 @@
     "likes": 0,
     "author": "BeatAPI Arcade",
     "localPreview": "./assets/previews/play-voxel-sky-builder.webp",
-    "prompt": "Build a single-file HTML5 isometric 3D voxel sandbox ('Voxel Sky Builder') with a floating island grid, left-click block placement, right-click block carving, 5 material brushes (keys 1-5), and dusk/night lighting toggle (key N)."
+    "prompt": "Build a single-file HTML5 isometric 3D voxel sandbox ('Voxel Sky Builder') with a floating island grid, left-click block placement, right-click block carving, 5 material brushes (keys 1-5), and dusk/night lighting toggle (key N).",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voxel-sky-builder.webp"
+  },
+  {
+    "id": "play-aegis-tower-defense",
+    "slug": "play-aegis-tower-defense",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/",
+    "gameRelPath": "./games/aegis-tower-defense/index.html",
+    "animated": false,
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "genreId": "puzzle-strategy",
+    "genre": "Strategy, Puzzle & Sim",
+    "title": "Aegis Grid TD — Neon Tower Defense",
+    "titleZh": "神盾网格塔防 — 霓虹战略塔防",
+    "summary": "Click-to-build neon tower defense with Laser, Frost-Slow, and Nova AOE towers against escalating waves.",
+    "summaryZh": "鼠标点击建塔的霓虹策略塔防，含激光塔、冰霜减速塔、群体脉冲塔与波次升级。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-aegis-tower-defense.webp",
+    "prompt": "Build a single-file HTML5 Canvas neon tower defense game ('Aegis Grid TD') with a winding glowing path, 3 selectable tower types (Laser, Frost slow, Nova AOE), wave scaling, gold economy, core lives, particle bursts, and instant restart.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-aegis-tower-defense.webp"
+  },
+  {
+    "id": "play-prism-breaker",
+    "slug": "play-prism-breaker",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/",
+    "gameRelPath": "./games/prism-breaker-3d/index.html",
+    "animated": false,
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "genreId": "action-fps",
+    "genre": "Action & Shooters",
+    "title": "Prism Breaker — Multiball Neon Arkanoid",
+    "titleZh": "棱镜碎砖 — 多球霓虹打砖块",
+    "summary": "Fast arcade brick breaker featuring 3x multiball drops, wide-paddle powerups, shatter particles, and escalating stages.",
+    "summaryZh": "霓虹光效街机打砖块，含三球分裂道具、宽挡板强化、粒子碎裂与多关卡进阶。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-prism-breaker.webp",
+    "prompt": "Create a single-file HTML5 neon brick breaker ('Prism Breaker') with mouse and keyboard paddle control, multi-hit bricks, falling 3x multiball and wide-paddle powerups, neon particle explosions, and escalating levels.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-prism-breaker.webp"
+  },
+  {
+    "id": "play-warp-tunnel-3d",
+    "slug": "play-warp-tunnel-3d",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/",
+    "gameRelPath": "./games/warp-tunnel-3d/index.html",
+    "animated": false,
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "genreId": "racing-flight",
+    "genre": "Racing & Flight",
+    "title": "Hyperdrive 3D Tunnel — Warp Flight Dodger",
+    "titleZh": "超光速 3D 隧道 — 透视光环穿梭",
+    "summary": "True perspective 3D neon warp tunnel where you bank your fighter through rotating laser gate gaps at rising Mach speed.",
+    "summaryZh": "真 3D 透视霓虹光环隧道，操控战机穿越高速旋转激光缺口，速度随里程不断攀升。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-warp-tunnel-3d.webp",
+    "prompt": "Build a single-file HTML5 true-perspective 3D wireframe warp tunnel flight game ('Hyperdrive 3D Tunnel') with rotating laser ring obstacles, green safe gate arcs, mouse/WASD flight banking, accelerating Mach speed, and best-distance HUD.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-warp-tunnel-3d.webp"
+  },
+  {
+    "id": "play-neon-serpent-arena",
+    "slug": "play-neon-serpent-arena",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/",
+    "gameRelPath": "./games/neon-serpent-arena/index.html",
+    "animated": false,
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon",
+    "genreId": "action-fps",
+    "genre": "Action & Shooters",
+    "title": "Neon Serpent Arena — Cyber Grid Snake",
+    "titleZh": "霓虹蛇竞技场 — 赛博网格贪吃蛇",
+    "summary": "Wrap-around cyber arena snake with glowing rainbow segments, golden energy orbs, red hazard blocks, and escalating speed.",
+    "summaryZh": "边界穿梭赛博网格贪吃蛇，含炫彩渐变蛇身、能量球连吃、红色障碍块与动态提速。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-neon-serpent-arena.webp",
+    "prompt": "Write a single-file HTML5 cyber grid snake game ('Neon Serpent Arena') with wrap-around edges, glowing hue-shifted body segments, multiple energy orbs, hazard blocks, progressive speed increases, and instant Spacebar restart.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-neon-serpent-arena.webp"
+  },
+  {
+    "id": "play-astro-golf-physics",
+    "slug": "play-astro-golf-physics",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/",
+    "gameRelPath": "./games/astro-golf-physics/index.html",
+    "animated": false,
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "genreId": "puzzle-strategy",
+    "genre": "Strategy, Puzzle & Sim",
+    "title": "Astro Mini-Golf — 6-Hole 2D Physics Course",
+    "titleZh": "星际迷你高尔夫 — 6 洞 2D 物理推杆",
+    "summary": "Click-and-drag slingshot physics mini-golf across 6 sci-fi courses with dashed aim preview, bounce walls, and pinball bumpers.",
+    "summaryZh": "拖拽蓄力 2D 物理星际高尔夫，含 6 个关卡、虚线瞄准引导、反弹墙体与能量弹柱。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-astro-golf-physics.webp",
+    "prompt": "Build a single-file HTML5 6-hole 2D physics mini-golf game ('Astro Mini-Golf') with click-and-drag slingshot aiming, dashed trajectory indicator, wall and circular bumper collision physics, stroke counter, and full course progression.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-astro-golf-physics.webp"
+  },
+  {
+    "id": "play-pulse-rhythm-beat",
+    "slug": "play-pulse-rhythm-beat",
+    "playable": true,
+    "gameUrl": "https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/",
+    "gameRelPath": "./games/pulse-rhythm-beat/index.html",
+    "animated": false,
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Carbon",
+    "genreId": "racing-flight",
+    "genre": "Music & Rhythm",
+    "title": "Pulse Beat 4K — WebAudio Synth Rhythm",
+    "titleZh": "脉冲节拍 4K — WebAudio 合成音游",
+    "summary": "4-lane neon rhythm game with real WebAudio synthesized chord notes, Perfect/Great timing windows, and keyboard/click play.",
+    "summaryZh": "4 轨霓虹下落式节奏音游，内置 WebAudio 实时合成音效、Perfect/Great 判定与连击计分。",
+    "stack": [
+      "Single HTML",
+      "Playable Now",
+      "Zero Dependencies"
+    ],
+    "likes": 0,
+    "author": "BeatAPI Arcade",
+    "localPreview": "./assets/previews/play-pulse-rhythm-beat.webp",
+    "prompt": "Create a single-file HTML5 4-lane rhythm game ('Pulse Beat 4K') with synthesized WebAudio notes, falling glowing note bars, D/F/J/K keyboard and mouse lane input, Perfect/Great/Miss hit detection, and live combo HUD.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-ai-games/previews/play-pulse-rhythm-beat.webp"
   }
 ]

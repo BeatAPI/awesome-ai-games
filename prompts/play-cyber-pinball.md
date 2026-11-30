@@ -2,7 +2,7 @@
 
 > 赛博弹珠台 — 霓虹 2D 物理弹珠
 
-<img src="../assets/previews/play-cyber-pinball.webp" alt="Cyber Pinball — Neon 2D Physics Table" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-cyber-pinball.webp" alt="Cyber Pinball — Neon 2D Physics Table" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/)** · **[📄 View Single-File Source](../games/cyber-pinball/index.html)**
 
@@ -17,7 +17,7 @@
 
 Responsive 2D physics pinball table with neon bumpers, active flippers, gravity, and combo scoring.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Build a single-file HTML5 2D physics neon pinball game ('Cyber Pinball') featuring gravity, wall restitution, glowing circular bumpers that flash on hit, left/right keyboard flippers with active launch boost, multi-ball lives, and score HUD.

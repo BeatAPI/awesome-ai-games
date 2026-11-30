@@ -2,7 +2,7 @@
 
 > 霓虹漂移 3D — 合成波公路竞速
 
-<img src="../assets/previews/play-neon-drift-3d.webp" alt="Neon Drift 3D — Synthwave Highway Racer" width="760" />
+<img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-neon-drift-3d.webp" alt="Neon Drift 3D — Synthwave Highway Racer" width="760" />
 
 **[🎮 Play Now in Browser (BeatAPI Arcade)](https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/)** · **[📄 View Single-File Source](../games/neon-drift-3d/index.html)**
 
@@ -17,7 +17,7 @@
 
 Single-file pseudo-3D OutRun synthwave racer with curved highways, rival traffic, and nitro boost.
 
-## Prompt / Build Instructions
+## Free Prompt / Build Instructions
 
 ~~~~text
 Build a single-file HTML5 Canvas pseudo-3D synthwave highway racing game ('Neon Drift 3D') with a glowing sunset horizon, curved neon road slices, rival traffic cars, keyboard steering (WASD/Arrows), nitro boost (Shift/Space), live speed/score HUD, and instant restart.

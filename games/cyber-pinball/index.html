@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cyber Pinball — Neon 2D Physics Table — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070911;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;user-select:none}
+  
+  .bbar{position:fixed;top:0;left:0;right:0;height:44px;background:rgba(9,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#e5e7eb}
+  .bbar a{color:#93c5fd;text-decoration:none;font-weight:600}
+  .bbar a:hover{text-decoration:underline}
+  .bbar .cta{background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px}
+  .bbar .left{display:flex;align-items:center;gap:12px}
+
+  #stage{position:fixed;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .hud{position:fixed;top:56px;left:18px;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);z-index:10;line-height:1.5}
+  .help{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:12px;color:#94a3b8;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);z-index:10}
+</style>
+</head>
+<body>
+<div class="bbar">
+  <div class="left">
+    <a href="../../index.html">← BeatAPI Arcade</a>
+    <span>|</span>
+    <strong>Cyber Pinball — Neon 2D Physics Table</strong>
+    <span style="opacity:.65;font-size:12px">Single-File HTML5 · Gemini 4 Neon</span>
+  </div>
+  <div class="left">
+    <a href="../../index.html?prompt=cyber-pinball">✨ Get Prompt</a>
+    <a class="cta" href="https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div id="stage"><div class="hud" id="hud"></div><canvas id="c"></canvas><div class="help">LEFT / A / Z = Left Flipper · RIGHT / D / / = Right Flipper</div></div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const W = 460, H = 640; c.width = W; c.height = H;
+let ball = {x:230,y:120,vx:2.4,vy:0,r:10}, score = 0, balls = 3, keys = {};
+const bumpers = [{x:150,y:190,r:28,col:'#f43f5e',lit:0},{x:310,y:190,r:28,col:'#06b6d4',lit:0},{x:230,y:285,r:32,col:'#a855f7',lit:0},{x:120,y:340,r:20,col:'#facc15',lit:0},{x:340,y:340,r:20,col:'#facc15',lit:0}];
+let flL = 0.35, flR = -0.35;
+onkeydown = e => { keys[e.code]=true; if(balls<=0 && e.code==='Space'){ balls=3; score=0; resetBall(); } };
+onkeyup = e => keys[e.code]=false;
+function resetBall(){ ball = {x:220+(Math.random()-0.5)*140, y:70, vx:(Math.random()-0.5)*4, vy:1, r:10}; }
+function collideFlipper(px,py,ang,len,side){
+  const ex = px + Math.cos(ang)*len*side, ey = py + Math.sin(ang)*len;
+  const dx = ex-px, dy = ey-py, l2 = dx*dx+dy*dy;
+  const t = Math.max(0, Math.min(1, ((ball.x-px)*dx+(ball.y-py)*dy)/l2));
+  const cx = px+t*dx, cy = py+t*dy;
+  const dist = Math.hypot(ball.x-cx, ball.y-cy);
+  if(dist < ball.r + 7){
+    const nx = (ball.x-cx)/(dist||1), ny = (ball.y-cy)/(dist||1);
+    ball.x = cx + nx*(ball.r+7.5); ball.y = cy + ny*(ball.r+7.5);
+    const active = side===1 ? (keys.ArrowLeft||keys.KeyA||keys.KeyZ) : (keys.ArrowRight||keys.KeyD||keys.Slash);
+    const boost = active ? 11.5 : 5.5;
+    ball.vx = nx*boost + (Math.random()-0.5)*1.5; ball.vy = -Math.abs(ny*boost) - (active?3:0);
+  }
+}
+function loop(){
+  requestAnimationFrame(loop);
+  ctx.fillStyle='#080a16'; ctx.fillRect(0,0,W,H);
+  // Table border
+  ctx.strokeStyle='#38bdf8'; ctx.lineWidth=4; ctx.strokeRect(14,14,W-28,H-28);
+  flL += ((keys.ArrowLeft||keys.KeyA||keys.KeyZ ? -0.45 : 0.38) - flL)*0.35;
+  flR += ((keys.ArrowRight||keys.KeyD||keys.Slash ? 0.45 : -0.38) - flR)*0.35;
+  if(balls>0){
+    ball.vy += 0.24; ball.x += ball.vx; ball.y += ball.vy;
+    ball.vx *= 0.997; ball.vy *= 0.997;
+    if(ball.x<26){ ball.x=26; ball.vx=Math.abs(ball.vx)*0.88; }
+    if(ball.x>W-26){ ball.x=W-26; ball.vx=-Math.abs(ball.vx)*0.88; }
+    if(ball.y<26){ ball.y=26; ball.vy=Math.abs(ball.vy)*0.88; }
+    bumpers.forEach(b=>{
+      if(b.lit>0) b.lit--;
+      const d = Math.hypot(ball.x-b.x, ball.y-b.y);
+      if(d < ball.r + b.r){
+        const nx=(ball.x-b.x)/d, ny=(ball.y-b.y)/d;
+        ball.x = b.x + nx*(ball.r+b.r+1); ball.y = b.y + ny*(ball.r+b.r+1);
+        ball.vx = nx*9.2; ball.vy = ny*9.2; b.lit=12; score += 150;
+      }
+    });
+    collideFlipper(115, H-88, flL, 95, 1);
+    collideFlipper(W-115, H-88, -flR, 95, -1);
+    if(ball.y > H+20){ balls--; if(balls>0) resetBall(); }
+  }
+  bumpers.forEach(b=>{
+    ctx.beginPath(); ctx.arc(b.x,b.y,b.r,0,6.28);
+    ctx.fillStyle = b.lit ? '#fff' : b.col; ctx.fill();
+    ctx.strokeStyle='#fff'; ctx.lineWidth=2; ctx.stroke();
+  });
+  // Flippers
+  ctx.strokeStyle='#38bdf8'; ctx.lineWidth=13; ctx.lineCap='round';
+  ctx.beginPath(); ctx.moveTo(115,H-88); ctx.lineTo(115+Math.cos(flL)*95, H-88+Math.sin(flL)*95); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(W-115,H-88); ctx.lineTo(W-115-Math.cos(-flR)*95, H-88+Math.sin(-flR)*95); ctx.stroke();
+  if(balls>0){ ctx.fillStyle='#f8fafc'; ctx.beginPath(); ctx.arc(ball.x,ball.y,ball.r,0,6.28); ctx.fill(); }
+  document.getElementById('hud').innerHTML = `SCORE: ${score} · BALLS: ${balls}`;
+  if(balls<=0){
+    ctx.fillStyle='rgba(0,0,0,0.72)'; ctx.fillRect(0,0,W,H);
+    ctx.fillStyle='#fff'; ctx.font='bold 34px system-ui'; ctx.textAlign='center';
+    ctx.fillText('GAME OVER', W/2, H/2-12);
+    ctx.font='16px system-ui'; ctx.fillStyle='#38bdf8';
+    ctx.fillText(`Score ${score} — Press SPACE to replay`, W/2, H/2+24);
+  }
+}
+loop();
+
+</script>
+</body>
+</html>

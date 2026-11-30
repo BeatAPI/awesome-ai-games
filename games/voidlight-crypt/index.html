@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Voidlight Crypt — Torchlit Roguelike Dungeon — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070911;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;user-select:none}
+  
+  .bbar{position:fixed;top:0;left:0;right:0;height:44px;background:rgba(9,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#e5e7eb}
+  .bbar a{color:#93c5fd;text-decoration:none;font-weight:600}
+  .bbar a:hover{text-decoration:underline}
+  .bbar .cta{background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px}
+  .bbar .left{display:flex;align-items:center;gap:12px}
+
+  #stage{position:fixed;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .hud{position:fixed;top:56px;left:18px;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);z-index:10;line-height:1.5}
+  .help{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:12px;color:#94a3b8;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);z-index:10}
+</style>
+</head>
+<body>
+<div class="bbar">
+  <div class="left">
+    <a href="../../index.html">← BeatAPI Arcade</a>
+    <span>|</span>
+    <strong>Voidlight Crypt — Torchlit Roguelike Dungeon</strong>
+    <span style="opacity:.65;font-size:12px">Single-File HTML5 · Claude Opus 5.5</span>
+  </div>
+  <div class="left">
+    <a href="../../index.html?prompt=voidlight-crypt">✨ Get Prompt</a>
+    <a class="cta" href="https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div id="stage"><div class="hud" id="hud"></div><canvas id="c"></canvas><div class="help">WASD / Arrow Keys to move & attack · Reach the cyan portal to descend</div></div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const TS = 32, MW = 26, MH = 17; c.width = MW*TS; c.height = MH*TS;
+let map, player, exitPos, mobs, gold, floor = 1, score = 0, hp = 12, maxHp = 12, over = false;
+function gen(){
+  map = Array.from({length:MH}, ()=>Array(MW).fill(1));
+  let rooms = [];
+  for(let i=0;i<9;i++){
+    const rw=4+Math.floor(Math.random()*5), rh=3+Math.floor(Math.random()*4);
+    const rx=1+Math.floor(Math.random()*(MW-rw-2)), ry=1+Math.floor(Math.random()*(MH-rh-2));
+    for(let y=ry;y<ry+rh;y++) for(let x=rx;x<rx+rw;x++) map[y][x]=0;
+    const cx=rx+Math.floor(rw/2), cy=ry+Math.floor(rh/2);
+    if(rooms.length){
+      let [px,py]=rooms[rooms.length-1];
+      while(px!==cx){ map[py][px]=0; px+=Math.sign(cx-px); }
+      while(py!==cy){ map[py][px]=0; py+=Math.sign(cy-py); }
+    }
+    rooms.push([cx,cy]);
+  }
+  player = {x:rooms[0][0], y:rooms[0][1]};
+  exitPos = {x:rooms[rooms.length-1][0], y:rooms[rooms.length-1][1]};
+  mobs = []; gold = [];
+  rooms.slice(1).forEach(([cx,cy],i)=>{
+    if(i%2===0) mobs.push({x:cx,y:cy,hp:2+floor});
+    else gold.push({x:cx,y:cy});
+  });
+}
+gen();
+function step(dx,dy){
+  if(over) return;
+  const nx = player.x+dx, ny = player.y+dy;
+  if(map[ny]?.[nx]!==0) return;
+  const hit = mobs.find(m=>m.x===nx && m.y===ny);
+  if(hit){ hit.hp -= 2; if(hit.hp<=0){ mobs = mobs.filter(m=>m!==hit); score += 50; } }
+  else { player.x=nx; player.y=ny; }
+  gold = gold.filter(g=>{ if(g.x===player.x&&g.y===player.y){ score+=100; hp=Math.min(maxHp,hp+2); return false; } return true; });
+  if(player.x===exitPos.x && player.y===exitPos.y){ floor++; score+=200; gen(); return; }
+  mobs.forEach(m=>{
+    const dist = Math.abs(m.x-player.x)+Math.abs(m.y-player.y);
+    if(dist===1){ hp--; if(hp<=0) over=true; }
+    else if(dist<7){
+      const mx = m.x + Math.sign(player.x-m.x), my = m.y + Math.sign(player.y-m.y);
+      if(map[m.y][mx]===0 && !mobs.some(o=>o.x===mx&&o.y===m.y) && !(mx===player.x&&m.y===player.y)) m.x=mx;
+      else if(map[my][m.x]===0 && !mobs.some(o=>o.x===m.x&&o.y===my) && !(m.x===player.x&&my===player.y)) m.y=my;
+    }
+  });
+}
+onkeydown = e => {
+  if(over && e.code==='Space'){ floor=1; score=0; hp=12; over=false; gen(); return; }
+  if(e.code==='ArrowUp'||e.code==='KeyW') step(0,-1);
+  if(e.code==='ArrowDown'||e.code==='KeyS') step(0,1);
+  if(e.code==='ArrowLeft'||e.code==='KeyA') step(-1,0);
+  if(e.code==='ArrowRight'||e.code==='KeyD') step(1,0);
+};
+function draw(){
+  requestAnimationFrame(draw);
+  ctx.fillStyle='#06070c'; ctx.fillRect(0,0,c.width,c.height);
+  for(let y=0;y<MH;y++) for(let x=0;x<MW;x++){
+    const d = Math.hypot(x-player.x, y-player.y);
+    if(d>7.5) continue;
+    const lum = Math.max(0.12, 1 - d/7.5);
+    ctx.fillStyle = map[y][x]===1 ? `rgba(51,65,85,${lum})` : `rgba(30,27,56,${lum})`;
+    ctx.fillRect(x*TS, y*TS, TS-1, TS-1);
+  }
+  ctx.fillStyle='#22d3ee'; ctx.fillRect(exitPos.x*TS+6, exitPos.y*TS+6, TS-12, TS-12);
+  gold.forEach(g=>{ if(Math.hypot(g.x-player.x,g.y-player.y)<7){ ctx.fillStyle='#facc15'; ctx.beginPath(); ctx.arc(g.x*TS+16,g.y*TS+16,7,0,6.28); ctx.fill(); }});
+  mobs.forEach(m=>{ if(Math.hypot(m.x-player.x,m.y-player.y)<7){ ctx.fillStyle='#f43f5e'; ctx.fillRect(m.x*TS+5,m.y*TS+5,TS-10,TS-10); }});
+  ctx.fillStyle='#fde047'; ctx.beginPath(); ctx.arc(player.x*TS+16,player.y*TS+16,10,0,6.28); ctx.fill();
+  document.getElementById('hud').innerHTML = `FLOOR ${floor} · HP ${hp}/${maxHp} · SCORE ${score}`;
+  if(over){
+    ctx.fillStyle='rgba(0,0,0,0.75)'; ctx.fillRect(0,0,c.width,c.height);
+    ctx.fillStyle='#fff'; ctx.font='bold 38px system-ui'; ctx.textAlign='center';
+    ctx.fillText('YOU PERISHED IN THE CRYPT', c.width/2, c.height/2-12);
+    ctx.font='18px system-ui'; ctx.fillStyle='#38bdf8';
+    ctx.fillText(`Floor ${floor} · Score ${score} — Press SPACE to descend again`, c.width/2, c.height/2+24);
+  }
+}
+draw();
+
+</script>
+</body>
+</html>

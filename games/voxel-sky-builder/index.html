@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Voxel Sky Builder — Isometric 3D Sandbox — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070911;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;user-select:none}
+  
+  .bbar{position:fixed;top:0;left:0;right:0;height:44px;background:rgba(9,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#e5e7eb}
+  .bbar a{color:#93c5fd;text-decoration:none;font-weight:600}
+  .bbar a:hover{text-decoration:underline}
+  .bbar .cta{background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px}
+  .bbar .left{display:flex;align-items:center;gap:12px}
+
+  #stage{position:fixed;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .hud{position:fixed;top:56px;left:18px;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);z-index:10;line-height:1.5}
+  .help{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:12px;color:#94a3b8;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);z-index:10}
+</style>
+</head>
+<body>
+<div class="bbar">
+  <div class="left">
+    <a href="../../index.html">← BeatAPI Arcade</a>
+    <span>|</span>
+    <strong>Voxel Sky Builder — Isometric 3D Sandbox</strong>
+    <span style="opacity:.65;font-size:12px">Single-File HTML5 · GPT-6.2 Astra</span>
+  </div>
+  <div class="left">
+    <a href="../../index.html?prompt=voxel-sky-builder">✨ Get Prompt</a>
+    <a class="cta" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div id="stage"><div class="hud" id="hud"></div><canvas id="c"></canvas><div class="help">Left-click to stack blocks · Right-click to remove · Keys 1–5 change material · N toggles Night</div></div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const W = 900, H = 560; c.width = W; c.height = H;
+const N = 9, TW = 44, TH = 22, BH = 24;
+let palette = [['#22c55e','#16a34a','#15803d'],['#38bdf8','#0284c7','#0369a1'],['#f59e0b','#d97706','#b45309'],['#e879f9','#c026d3','#86198f'],['#94a3b8','#64748b','#475569']];
+let curCol = 0, night = false;
+let grid = Array.from({length:N}, (_,y)=>Array.from({length:N}, (_,x)=> {
+  const d = Math.hypot(x-4,y-4);
+  if(d<2.3) return [{c:0},{c:0},{c:2}];
+  if(d<3.8) return [{c:0}];
+  return d<4.5 ? [{c:1}] : [];
+}));
+function iso(x,y,z){ return [W/2 + (x-y)*TW*0.5, 165 + (x+y)*TH*0.5 - z*BH]; }
+function drawCube(x,y,z,cols){
+  const [px,py] = iso(x,y,z);
+  // Top
+  ctx.fillStyle = cols[0]; ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(px+TW/2,py+TH/2); ctx.lineTo(px,py+TH); ctx.lineTo(px-TW/2,py+TH/2); ctx.closePath(); ctx.fill();
+  // Left
+  ctx.fillStyle = cols[1]; ctx.beginPath(); ctx.moveTo(px-TW/2,py+TH/2); ctx.lineTo(px,py+TH); ctx.lineTo(px,py+TH+BH); ctx.lineTo(px-TW/2,py+TH/2+BH); ctx.closePath(); ctx.fill();
+  // Right
+  ctx.fillStyle = cols[2]; ctx.beginPath(); ctx.moveTo(px+TW/2,py+TH/2); ctx.lineTo(px,py+TH); ctx.lineTo(px,py+TH+BH); ctx.lineTo(px+TW/2,py+TH/2+BH); ctx.closePath(); ctx.fill();
+}
+c.oncontextmenu = e => e.preventDefault();
+c.onmousedown = e => {
+  const r = c.getBoundingClientRect(), mx = (e.clientX-r.left)*W/r.width, my = (e.clientY-r.top)*H/r.height;
+  let best = null, bestD = 34;
+  for(let y=0;y<N;y++) for(let x=0;x<N;x++){
+    const z = grid[y][x].length;
+    const [px,py] = iso(x,y,Math.max(0,z-1));
+    const d = Math.hypot(mx-px, my-(py+TH/2));
+    if(d < bestD){ bestD = d; best = [x,y]; }
+  }
+  if(best){
+    const [bx,by] = best;
+    if(e.button===2){ grid[by][bx].pop(); }
+    else if(grid[by][bx].length < 7){ grid[by][bx].push({c:curCol}); }
+  }
+};
+onkeydown = e => {
+  if(e.key>='1'&&e.key<='5') curCol = Number(e.key)-1;
+  if(e.code==='KeyN') night = !night;
+};
+function loop(){
+  requestAnimationFrame(loop);
+  const bg = ctx.createLinearGradient(0,0,0,H);
+  bg.addColorStop(0, night?'#070b1a':'#1e293b'); bg.addColorStop(1, night?'#1e1b4b':'#0f172a');
+  ctx.fillStyle = bg; ctx.fillRect(0,0,W,H);
+  for(let y=0;y<N;y++) for(let x=0;x<N;x++){
+    const stack = grid[y][x];
+    if(!stack.length){
+      const [px,py] = iso(x,y,0);
+      ctx.strokeStyle='rgba(148,163,184,0.18)'; ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(px+TW/2,py+TH/2); ctx.lineTo(px,py+TH); ctx.lineTo(px-TW/2,py+TH/2); ctx.closePath(); ctx.stroke();
+    }
+    stack.forEach((b,z)=> drawCube(x,y,z,palette[b.c]));
+  }
+  const names = ['Grass','Water','Sandstone','Neon Crystal','Slate'];
+  document.getElementById('hud').innerHTML = `VOXEL SKY SANDBOX · BRUSH [${curCol+1}]: ${names[curCol]} · ${night?'NIGHT':'DUSK'}`;
+}
+loop();
+
+</script>
+</body>
+</html>

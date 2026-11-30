@@ -1,0 +1,35 @@
+name: Submit an AI-Generated Game
+description: Share a playable single-file HTML5/WebGL AI game or verified game-building prompt.
+title: "[Game]: "
+labels: ["game-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Game title
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Primary AI model used
+      options:
+        - "Claude Fable 5.2"
+        - "Claude Opus 5.5 / 5.6"
+        - "GPT-6.2 Astra"
+        - "Gemini 4 Neon / Carbon / Krypton"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt or build instructions
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator handle
+    validations:
+      required: true

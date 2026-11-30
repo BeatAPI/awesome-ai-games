@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Neon Drift 3D — Synthwave Highway Racer — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070911;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;user-select:none}
+  
+  .bbar{position:fixed;top:0;left:0;right:0;height:44px;background:rgba(9,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#e5e7eb}
+  .bbar a{color:#93c5fd;text-decoration:none;font-weight:600}
+  .bbar a:hover{text-decoration:underline}
+  .bbar .cta{background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px}
+  .bbar .left{display:flex;align-items:center;gap:12px}
+
+  #stage{position:fixed;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .hud{position:fixed;top:56px;left:18px;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);z-index:10;line-height:1.5}
+  .help{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:12px;color:#94a3b8;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);z-index:10}
+</style>
+</head>
+<body>
+<div class="bbar">
+  <div class="left">
+    <a href="../../index.html">← BeatAPI Arcade</a>
+    <span>|</span>
+    <strong>Neon Drift 3D — Synthwave Highway Racer</strong>
+    <span style="opacity:.65;font-size:12px">Single-File HTML5 · Claude Fable 5.2</span>
+  </div>
+  <div class="left">
+    <a href="../../index.html?prompt=neon-drift-3d">✨ Get Prompt</a>
+    <a class="cta" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div id="stage"><div class="hud" id="hud"></div><canvas id="c"></canvas><div class="help">WASD / Arrow Keys to steer & accelerate · SHIFT / SPACE for Nitro Boost</div></div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const W = 960, H = 560; c.width = W; c.height = H;
+let keys = {}, speed = 0, pos = 0, playerX = 0, score = 0, best = 0, gameOver = false, nitro = 100;
+let cars = Array.from({length: 14}, (_, i) => ({z: 30 + i * 24, x: (Math.random() - 0.5) * 1.4, spd: 0.35 + Math.random() * 0.25, col: ['#f43f5e','#38bdf8','#facc15','#a855f7'][i%4]}));
+onkeydown = e => { keys[e.code] = true; if (gameOver && e.code === 'Space') reset(); };
+onkeyup = e => keys[e.code] = false;
+function reset(){ speed = 0; pos = 0; playerX = 0; score = 0; nitro = 100; gameOver = false; cars.forEach((car,i)=>{car.z=30+i*24; car.x=(Math.random()-0.5)*1.4;}); }
+function loop(){
+  requestAnimationFrame(loop);
+  if (!gameOver){
+    const boosting = (keys.ShiftLeft || keys.ShiftRight || keys.Space) && nitro > 2;
+    const maxS = boosting ? 2.1 : 1.35;
+    if (keys.ArrowUp || keys.KeyW) speed = Math.min(maxS, speed + (boosting ? 0.04 : 0.022));
+    else speed = Math.max(0.25, speed - 0.015);
+    if (boosting) nitro = Math.max(0, nitro - 0.7); else nitro = Math.min(100, nitro + 0.28);
+    if (keys.ArrowLeft || keys.KeyA) playerX -= 0.032 * (0.6 + speed * 0.4);
+    if (keys.ArrowRight || keys.KeyD) playerX += 0.032 * (0.6 + speed * 0.4);
+    const curve = Math.sin(pos * 0.008) * 0.45;
+    playerX -= curve * speed * 0.008;
+    playerX = Math.max(-1.35, Math.min(1.35, playerX));
+    pos += speed; score += Math.round(speed * 10); best = Math.max(best, score);
+    for (const car of cars){
+      car.z -= (speed - car.spd);
+      if (car.z < 1){ car.z = 260 + Math.random()*80; car.x = (Math.random()-0.5)*1.45; }
+      if (car.z < 5.5 && car.z > 1.5 && Math.abs(car.x - playerX) < 0.34){ gameOver = true; }
+    }
+  }
+  // Sky & Synthwave Sun
+  const sky = ctx.createLinearGradient(0,0,0,H*0.52);
+  sky.addColorStop(0,'#09041a'); sky.addColorStop(0.6,'#1e1145'); sky.addColorStop(1,'#db2777');
+  ctx.fillStyle = sky; ctx.fillRect(0,0,W,H*0.52);
+  const sunG = ctx.createLinearGradient(0,H*0.18,0,H*0.48);
+  sunG.addColorStop(0,'#fde047'); sunG.addColorStop(1,'#f43f5e');
+  ctx.fillStyle = sunG; ctx.beginPath(); ctx.arc(W/2 - Math.sin(pos*0.008)*80, H*0.42, 76, 0, Math.PI*2); ctx.fill();
+  // Ground
+  ctx.fillStyle = '#090915'; ctx.fillRect(0, H*0.52, W, H*0.48);
+  // Perspective Road Slices
+  const horizon = H*0.52, slices = 90;
+  for (let i = slices; i >= 1; i--){
+    const z1 = i, z2 = i + 1;
+    const p1 = 1 / z1, p2 = 1 / z2;
+    const y1 = horizon + (H - horizon) * p1 * 5.2;
+    const y2 = horizon + (H - horizon) * p2 * 5.2;
+    if (y2 > H) continue;
+    const curve1 = Math.sin((pos + z1)*0.02) * z1 * 1.9;
+    const curve2 = Math.sin((pos + z2)*0.02) * z2 * 1.9;
+    const cx1 = W/2 - playerX * 360 * p1 * 4 + curve1;
+    const cx2 = W/2 - playerX * 360 * p2 * 4 + curve2;
+    const rw1 = W * 0.48 * p1 * 5.2, rw2 = W * 0.48 * p2 * 5.2;
+    const stripe = Math.floor((pos + z1) / 3) % 2 === 0;
+    ctx.fillStyle = stripe ? '#121028' : '#181434';
+    ctx.beginPath(); ctx.moveTo(0,y1); ctx.lineTo(W,y1); ctx.lineTo(W,y2); ctx.lineTo(0,y2); ctx.fill();
+    // Road
+    ctx.fillStyle = stripe ? '#1e293b' : '#0f172a';
+    ctx.beginPath(); ctx.moveTo(cx1-rw1,y1); ctx.lineTo(cx1+rw1,y1); ctx.lineTo(cx2+rw2,y2); ctx.lineTo(cx2-rw2,y2); ctx.fill();
+    // Neon curbs
+    ctx.fillStyle = stripe ? '#06b6d4' : '#f43f5e';
+    const cw1 = rw1*0.08, cw2 = rw2*0.08;
+    ctx.beginPath(); ctx.moveTo(cx1-rw1-cw1,y1); ctx.lineTo(cx1-rw1,y1); ctx.lineTo(cx2-rw2,y2); ctx.lineTo(cx2-rw2-cw2,y2); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(cx1+rw1,y1); ctx.lineTo(cx1+rw1+cw1,y1); ctx.lineTo(cx2+rw2+cw2,y2); ctx.lineTo(cx2+rw2,y2); ctx.fill();
+    if (stripe){
+      ctx.fillStyle = 'rgba(250,204,21,0.75)';
+      ctx.beginPath(); ctx.moveTo(cx1-rw1*0.02,y1); ctx.lineTo(cx1+rw1*0.02,y1); ctx.lineTo(cx2+rw2*0.02,y2); ctx.lineTo(cx2-rw2*0.02,y2); ctx.fill();
+    }
+  }
+  // Draw Traffic Cars sorted far->near
+  [...cars].sort((a,b)=>b.z-a.z).forEach(car=>{
+    if (car.z > 90 || car.z < 1) return;
+    const p = 1 / car.z;
+    const y = horizon + (H - horizon) * p * 5.2;
+    const curve = Math.sin((pos + car.z)*0.02) * car.z * 1.9;
+    const cx = W/2 + (car.x - playerX) * 360 * p * 4 + curve;
+    const w = 130 * p * 4.5, h = 68 * p * 4.5;
+    ctx.fillStyle = car.col;
+    ctx.fillRect(cx - w/2, y - h, w, h);
+    ctx.fillStyle = '#0f172a'; ctx.fillRect(cx - w*0.35, y - h*0.85, w*0.7, h*0.35);
+    ctx.fillStyle = '#ff2a55'; ctx.fillRect(cx - w*0.42, y - h*0.32, w*0.2, h*0.14); ctx.fillRect(cx + w*0.22, y - h*0.32, w*0.2, h*0.14);
+  });
+  // Player Supercar
+  const px = W/2, py = H - 36;
+  ctx.fillStyle = '#0ea5e9'; ctx.beginPath(); ctx.roundRect(px-48, py-44, 96, 38, 10); ctx.fill();
+  ctx.fillStyle = '#020617'; ctx.beginPath(); ctx.roundRect(px-34, py-56, 68, 22, 8); ctx.fill();
+  ctx.fillStyle = '#38bdf8'; ctx.fillRect(px-42, py-18, 22, 7); ctx.fillRect(px+20, py-18, 22, 7);
+  document.getElementById('hud').innerHTML = `SCORE: ${score} · BEST: ${best}<br>SPEED: ${Math.round(speed*160)} km/h · NITRO: ${Math.round(nitro)}%`;
+  if (gameOver){
+    ctx.fillStyle = 'rgba(0,0,0,0.68)'; ctx.fillRect(0,0,W,H);
+    ctx.fillStyle = '#fff'; ctx.font = 'bold 42px system-ui'; ctx.textAlign = 'center';
+    ctx.fillText('CRASHED!', W/2, H/2 - 16);
+    ctx.font = '18px system-ui'; ctx.fillStyle = '#38bdf8';
+    ctx.fillText(`Score ${score} — Press SPACE to race again`, W/2, H/2 + 24);
+  }
+}
+loop();
+
+</script>
+</body>
+</html>

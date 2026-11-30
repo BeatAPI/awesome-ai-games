@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Orbital Slingshot — Gravity-Well Puzzle — BeatAPI AI Games Arcade</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#070911;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;overflow:hidden;user-select:none}
+  
+  .bbar{position:fixed;top:0;left:0;right:0;height:44px;background:rgba(9,11,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#e5e7eb}
+  .bbar a{color:#93c5fd;text-decoration:none;font-weight:600}
+  .bbar a:hover{text-decoration:underline}
+  .bbar .cta{background:linear-gradient(90deg,#6366f1,#06b6d4);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px}
+  .bbar .left{display:flex;align-items:center;gap:12px}
+
+  #stage{position:fixed;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .hud{position:fixed;top:56px;left:18px;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);z-index:10;line-height:1.5}
+  .help{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:12px;color:#94a3b8;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.08);z-index:10}
+</style>
+</head>
+<body>
+<div class="bbar">
+  <div class="left">
+    <a href="../../index.html">← BeatAPI Arcade</a>
+    <span>|</span>
+    <strong>Orbital Slingshot — Gravity-Well Puzzle</strong>
+    <span style="opacity:.65;font-size:12px">Single-File HTML5 · Gemini 4 Carbon</span>
+  </div>
+  <div class="left">
+    <a href="../../index.html?prompt=orbital-slingshot">✨ Get Prompt</a>
+    <a class="cta" href="https://beatapi.io/gemini-4-carbon-api?utm_source=github&utm_medium=playable_game&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Build with BeatAPI →</a>
+  </div>
+</div>
+<div id="stage"><div class="hud" id="hud"></div><canvas id="c"></canvas><div class="help">Click & drag anywhere from the yellow launch pad, release to slingshot into the cyan portal</div></div>
+<script>
+
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const W = 900, H = 560; c.width = W; c.height = H;
+const levels = [
+  {start:{x:110,y:280}, goal:{x:780,y:280,r:22}, planets:[{x:450,y:200,r:40,m:4200}]},
+  {start:{x:100,y:440}, goal:{x:790,y:130,r:22}, planets:[{x:360,y:260,r:36,m:3600},{x:580,y:340,r:44,m:4800}]},
+  {start:{x:100,y:140}, goal:{x:790,y:420,r:22}, planets:[{x:320,y:310,r:34,m:3500},{x:520,y:190,r:42,m:4500},{x:640,y:370,r:28,m:2600}]},
+];
+let lvl = 0, probe = null, trail = [], drag = null, shots = 0;
+c.onmousedown = e => { const r=c.getBoundingClientRect(); drag={x:(e.clientX-r.left)*W/r.width, y:(e.clientY-r.top)*H/r.height}; };
+c.onmousemove = e => { if(!drag) return; const r=c.getBoundingClientRect(); drag.cx=(e.clientX-r.left)*W/r.width; drag.cy=(e.clientY-r.top)*H/r.height; };
+c.onmouseup = () => {
+  if(!drag) return;
+  const L = levels[lvl];
+  const vx = (L.start.x - (drag.cx ?? drag.x)) * 0.065;
+  const vy = (L.start.y - (drag.cy ?? drag.y)) * 0.065;
+  probe = {x:L.start.x, y:L.start.y, vx, vy}; trail = []; shots++; drag = null;
+};
+function loop(){
+  requestAnimationFrame(loop);
+  const L = levels[lvl];
+  ctx.fillStyle='#050712'; ctx.fillRect(0,0,W,H);
+  if(probe){
+    for(const p of L.planets){
+      const dx=p.x-probe.x, dy=p.y-probe.y, d2=dx*dx+dy*dy, d=Math.sqrt(d2);
+      if(d < p.r+5){ probe=null; break; }
+      const f = p.m / Math.max(800, d2);
+      probe.vx += (dx/d)*f*0.18; probe.vy += (dy/d)*f*0.18;
+    }
+    if(probe){
+      probe.x += probe.vx; probe.y += probe.vy;
+      trail.push([probe.x, probe.y]); if(trail.length>140) trail.shift();
+      if(Math.hypot(probe.x-L.goal.x, probe.y-L.goal.y) < L.goal.r+6){
+        lvl = (lvl+1)%levels.length; probe = null; trail = [];
+      } else if(probe.x<-80||probe.x>W+80||probe.y<-80||probe.y>H+80) probe=null;
+    }
+  }
+  // Draw planets & gravity rings
+  L.planets.forEach(p=>{
+    ctx.strokeStyle='rgba(99,102,241,0.18)'; ctx.lineWidth=1;
+    [1.8,2.8,3.8].forEach(m=>{ ctx.beginPath(); ctx.arc(p.x,p.y,p.r*m,0,6.28); ctx.stroke(); });
+    const g = ctx.createRadialGradient(p.x-10,p.y-10,4,p.x,p.y,p.r);
+    g.addColorStop(0,'#818cf8'); g.addColorStop(1,'#312e81');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,6.28); ctx.fill();
+  });
+  // Portal
+  ctx.strokeStyle='#22d3ee'; ctx.lineWidth=4; ctx.beginPath(); ctx.arc(L.goal.x,L.goal.y,L.goal.r,0,6.28); ctx.stroke();
+  ctx.fillStyle='rgba(34,211,238,0.22)'; ctx.fill();
+  // Start pad
+  ctx.fillStyle='#facc15'; ctx.beginPath(); ctx.arc(L.start.x,L.start.y,8,0,6.28); ctx.fill();
+  if(drag){
+    ctx.strokeStyle='#fde047'; ctx.setLineDash([6,4]); ctx.lineWidth=2;
+    ctx.beginPath(); ctx.moveTo(L.start.x,L.start.y); ctx.lineTo(drag.cx??drag.x, drag.cy??drag.y); ctx.stroke(); ctx.setLineDash([]);
+  }
+  if(trail.length>1){
+    ctx.strokeStyle='#38bdf8'; ctx.lineWidth=2.5; ctx.beginPath();
+    trail.forEach(([x,y],i)=> i?ctx.lineTo(x,y):ctx.moveTo(x,y)); ctx.stroke();
+  }
+  if(probe){ ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(probe.x,probe.y,5,0,6.28); ctx.fill(); }
+  document.getElementById('hud').innerHTML = `ORBIT LEVEL ${lvl+1}/${levels.length} · LAUNCHES: ${shots}`;
+}
+loop();
+
+</script>
+</body>
+</html>

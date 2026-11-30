@@ -8,19 +8,164 @@
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語** · [한국어](./README.ko.md)
 
-[![Playable Games](https://img.shields.io/badge/playable_in_browser-12-10b981?style=flat-square)](#) [![Total Games](https://img.shields.io/badge/curated_games-66-6366f1?style=flat-square)](#) [![Models](https://img.shields.io/badge/models-Fable_5.2_%7C_Astra_6.2_%7C_Gemini_4_%7C_Opus_5.6-06b6d4?style=flat-square)](#)
+[![Playable](https://img.shields.io/badge/playable_in_browser-135-10b981?style=flat-square)](#) [![Total Games](https://img.shields.io/badge/total_ai_games-277-6366f1?style=flat-square)](#) [![Animated GIFs](https://img.shields.io/badge/animated_previews-129-f43f5e?style=flat-square)](#) [![Free Prompts](https://img.shields.io/badge/prompts-100%25_free-06b6d4?style=flat-square)](#)
 
-**[🌐 BeatAPI Web Arcade で全66作品を検索＆プレイ（12作品すぐ遊べる）](https://beatapi.github.io/awesome-ai-games/)**
+**[🌐 BeatAPI Web Arcade で全277作品を検索＆プレイ（135作品プレイ可能）](https://beatapi.github.io/awesome-ai-games/)**
 
 </div>
 
-**Claude Fable 5.2・Claude Opus 5.5→5.6・GPT-6.2 Astra・Gemini 4** で作られたブラウザゲーム、3Dワールド、アニメーションプレビュー＆無料プロンプト集 — [BeatAPI](https://beatapi.io) ホスティング。
+**Claude Fable 5.2・GPT-6 / 6.2 Astra・Gemini 4・Claude Opus 5.5→5.6** で作られた **277作品（うち135作品はブラウザで即プレイ可能）** のマルチモデル AI ゲーム総覧＆無料プロンプト集 — [BeatAPI](https://beatapi.io) 運営。
 
 **[Claude Fable 5.2 API](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)** · **[GPT-6.2 Astra API](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)** · **[Gemini 4 Neon API](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)** · **[Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)** · **[Submit a Game](https://github.com/BeatAPI/awesome-ai-games/issues/new?template=game.yml)**
 
-## 🎮 今すぐブラウザで遊べる単一HTML5ゲーム（12作品）
+## ⭐ 人気 AI ゲーム Top 18（GIFプレビュー・クリックで即プレイ）
 
-クリックするだけですぐに BeatAPI Arcade 上でプレイ可能。ソースコードと無料プロンプトも同梱。
+カードをクリックすると作者の公開ゲームやX元投稿へ移動。**✨ 無料プロンプト** から誰でも無料でプロンプトをコピーし BeatAPI で再現できます。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://starrynightrider.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/173.gif" width="100%" alt="Starry Nightrider"></a><br>
+<b><a href="https://starrynightrider.com">Starry Nightrider</a></b><br>
+<sub>@ebbyamir · ♥ 17.9k · Claude Fable 5.2 · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ X Post</a></sub><br>
+<sub>Van Gogh riding through his Starry Night, as a game.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-starry-nightrider"><b>✨ 無料プロンプト</b></a> · <a href="https://starrynightrider.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-starry-nightrider.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/001.gif" width="100%" alt="Saltline — first-person shooter"></a><br>
+<b><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline — first-person shooter</a></b><br>
+<sub>@felixrieseberg · ♥ 15.1k · Claude Fable 5.2 · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X Post</a></sub><br>
+<sub>By an Anthropic engineer. One-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-saltline-first-person-shooter"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><b>🎮 Play</b></a> · <a href="./prompts/fable52-saltline-first-person-shooter.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/329.gif" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
+<b><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/">Uno com Escada: a Fiat Uno with a ladder on a race circuit</a></b><br>
+<sub>@ViktorKav · ♥ 9.2k · Claude Fable 5.2 · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X Post</a></sub><br>
+<sub>Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; t…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-uno-com-escada-a-fiat-uno-with-a-ladder-on-a-rac"><b>✨ 無料プロンプト</b></a> · <a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-uno-com-escada-a-fiat-uno-with-a-ladder-on-a-rac.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/oil-paint"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/124.gif" width="100%" alt="Oil Paint — hand-painted game"></a><br>
+<b><a href="https://patch.gg/blendi/oil-paint">Oil Paint — hand-painted game</a></b><br>
+<sub>@BlendiByl · ♥ 8.0k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2120341251178594532">▶ X Post</a></sub><br>
+<sub>Made in under an hour. Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-oil-paint-hand-painted-game"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/blendi/oil-paint"><b>🎮 Play</b></a> · <a href="./prompts/fable52-oil-paint-hand-painted-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nyc.somethingbig.ai/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/125.gif" width="100%" alt="CROSSTOWN — open-world New York (early preview)"></a><br>
+<b><a href="https://nyc.somethingbig.ai/">CROSSTOWN — open-world New York (early preview)</a></b><br>
+<sub>@mattshumer_ · ♥ 7.5k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X Post</a></sub><br>
+<sub>&quot;Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days.&quot; Only part of the city is in so far; press B to send feedback.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-crosstown-open-world-new-york-early-preview"><b>✨ 無料プロンプト</b></a> · <a href="https://nyc.somethingbig.ai/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-crosstown-open-world-new-york-early-preview.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://omw-game.kimaki.dev"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/308.gif" width="100%" alt="omw: a castle valley in oil brush strokes"></a><br>
+<b><a href="https://omw-game.kimaki.dev">omw: a castle valley in oil brush strokes</a></b><br>
+<sub>@__morse · ♥ 4.5k · Claude Fable 5.2 · <a href="https://x.com/__morse/status/2122013410309153042">▶ X Post</a></sub><br>
+<sub>The &quot;omw&quot; pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-omw-a-castle-valley-in-oil-brush-strokes"><b>✨ 無料プロンプト</b></a> · <a href="https://omw-game.kimaki.dev"><b>🎮 Play</b></a> · <a href="./prompts/fable52-omw-a-castle-valley-in-oil-brush-strokes.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://what-the-water-keeps.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/008.gif" width="100%" alt="What the Water Keeps"></a><br>
+<b><a href="https://what-the-water-keeps.vercel.app/">What the Water Keeps</a></b><br>
+<sub>@kevin_t_ngo · ♥ 4.3k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2119868968307695818">▶ X Post</a></sub><br>
+<sub>A boat ride through 8 dreamlike worlds, playable in the browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-what-the-water-keeps"><b>✨ 無料プロンプト</b></a> · <a href="https://what-the-water-keeps.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-what-the-water-keeps.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/blendi/small-magic"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/274.gif" width="100%" alt="Small Magic — wizard sandbox"></a><br>
+<b><a href="https://patch.gg/play/blendi/small-magic">Small Magic — wizard sandbox</a></b><br>
+<sub>@BlendiByl · ♥ 4.2k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ X Post</a></sub><br>
+<sub>Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-small-magic-wizard-sandbox"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/play/blendi/small-magic"><b>🎮 Play</b></a> · <a href="./prompts/fable52-small-magic-wizard-sandbox.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tennis.sixfingerpunch.com/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/197.gif" width="100%" alt="Tennis"></a><br>
+<b><a href="https://tennis.sixfingerpunch.com/">Tennis</a></b><br>
+<sub>@photonstorm · ♥ 3.1k · Claude Fable 5.2 · <a href="https://x.com/photonstorm/status/2120330010112434313">▶ X Post</a></sub><br>
+<sub>Asked to &quot;go wild&quot; making a game, it returned what looks like a Pong clone — until you play it.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-tennis"><b>✨ 無料プロンプト</b></a> · <a href="https://tennis.sixfingerpunch.com/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-tennis.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/procedural-rpg/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/401.gif" width="100%" alt="Brushwild: a procedural open-world RPG"></a><br>
+<b><a href="https://kevintngo.github.io/procedural-rpg/">Brushwild: a procedural open-world RPG</a></b><br>
+<sub>@kevin_t_ngo · ♥ 2.7k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ X Post</a></sub><br>
+<sub>A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil sty…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-brushwild-a-procedural-open-world-rpg"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/procedural-rpg/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-brushwild-a-procedural-open-world-rpg.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/earth?room=local"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/003.gif" width="100%" alt="Mirror Earth"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/earth?room=local">Mirror Earth</a></b><br>
+<sub>@mattshumer_ · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119877065701036047">▶ X Post</a></sub><br>
+<sub>The whole planet as a destructible game world, with weather that matches the real Earth in real time.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-mirror-earth"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@mattshumer/earth?room=local"><b>🎮 Play</b></a> · <a href="./prompts/fable52-mirror-earth.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/cinderwatch/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/398.gif" width="100%" alt="Cinderwatch: a tower defense in a single HTML file"></a><br>
+<b><a href="https://kevintngo.github.io/cinderwatch/">Cinderwatch: a tower defense in a single HTML file</a></b><br>
+<sub>@kevin_t_ngo · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ X Post</a></sub><br>
+<sub>A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and pla…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cinderwatch-a-tower-defense-in-a-single-html-fil"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/cinderwatch/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cinderwatch-a-tower-defense-in-a-single-html-fil.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://portals-endless-worlds.netlify.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/006.gif" width="100%" alt="Portals: Endless Worlds"></a><br>
+<b><a href="https://portals-endless-worlds.netlify.app/">Portals: Endless Worlds</a></b><br>
+<sub>@emollick · ♥ 1.9k · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2119918307457577163">▶ X Post</a></sub><br>
+<sub>25,000 agents built 450+ code-only 3D worlds inspired by books, art and places, linked by portals you drift through.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-portals-endless-worlds"><b>✨ 無料プロンプト</b></a> · <a href="https://portals-endless-worlds.netlify.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-portals-endless-worlds.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://evensong-phi.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/126.gif" width="100%" alt="Evensong"></a><br>
+<b><a href="https://evensong-phi.vercel.app/">Evensong</a></b><br>
+<sub>@kevin_t_ngo · ♥ 1.8k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2120238844754923874">▶ X Post</a></sub><br>
+<sub>A dark-fantasy souls-like boss fight, playable in the browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-evensong"><b>✨ 無料プロンプト</b></a> · <a href="https://evensong-phi.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-evensong.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://loktar00.github.io/lanternfall/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
+<b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
+<sub>@loktar00 · ♥ 1.4k · Claude Fable 5.2 · <a href="https://x.com/loktar00/status/2120192761542615271">▶ X Post</a></sub><br>
+<sub>The whole game — animations, models, everything — generated by Fable. Watch the effect when enemies die.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-lanternfall"><b>✨ 無料プロンプト</b></a> · <a href="https://loktar00.github.io/lanternfall/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-lanternfall.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/288.gif" width="100%" alt="Goku: Four-Star Road"></a><br>
+<b><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8">Goku: Four-Star Road</a></b><br>
+<sub>@aniketjart · ♥ 1.4k · Claude Fable 5.2 · <a href="https://x.com/aniketjart/status/2121793239175119279">▶ X Post</a></sub><br>
+<sub>A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are pl…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-goku-four-star-road"><b>✨ 無料プロンプト</b></a> · <a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8"><b>🎮 Play</b></a> · <a href="./prompts/fable52-goku-four-star-road.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://heat.pplx.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/313.gif" width="100%" alt="VICE '86: open-world driving in a neon 1986 Miami"></a><br>
+<b><a href="https://heat.pplx.app">VICE '86: open-world driving in a neon 1986 Miami</a></b><br>
+<sub>@AravSrinivas · ♥ 1.3k · Claude Fable 5.2 · <a href="https://x.com/AravSrinivas/status/2122338465648103676">▶ X Post</a></sub><br>
+<sub>An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-vice-86-open-world-driving-in-a-neon-1986-miami"><b>✨ 無料プロンプト</b></a> · <a href="https://heat.pplx.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-vice-86-open-world-driving-in-a-neon-1986-miami.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://op7418.github.io/guizang-game-skill/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/131.gif" width="100%" alt="Mist-Locked Mountain Gate — 3D action game"></a><br>
+<b><a href="https://op7418.github.io/guizang-game-skill/">Mist-Locked Mountain Gate — 3D action game</a></b><br>
+<sub>@op7418 · ♥ 1.2k · Claude Fable 5.2 · <a href="https://x.com/op7418/status/2120694045299327187">▶ X Post</a></sub><br>
+<sub>One afternoon, 4.5 billion tokens. Models, scenes and moves all by Fable, packed into a single 30 MB HTML file.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-mist-locked-mountain-gate-3d-action-game"><b>✨ 無料プロンプト</b></a> · <a href="https://op7418.github.io/guizang-game-skill/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-mist-locked-mountain-gate-3d-action-game.md">MD</a></sub>
+</td>
+</tr>
+</table>
+
+## ⚡ BeatAPI セルフホスト・アーケード（12作品）
+
+外部遷移なしで `beatapi.github.io` 上ですぐ遊べる単一 HTML5 ゲーム集。
 
 <table>
 <tr>
@@ -29,21 +174,21 @@
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/">Neon Drift 3D — Synthwave Highway Racer</a></b><br>
 <sub>BeatAPI Arcade · Claude Fable 5.2</sub><br>
 <sub>Single-file pseudo-3D OutRun synthwave racer with curved highways, rival traffic, and nitro boost.</sub><br>
-<sub><a href="./prompts/play-neon-drift-3d.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-neon-drift-3d"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/neon-drift-3d/"><b>🎮 Play</b></a> · <a href="./prompts/play-neon-drift-3d.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-starlight-vanguard.webp" width="100%" alt="Starlight Vanguard — Arcade Space Shooter"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/">Starlight Vanguard — Arcade Space Shooter</a></b><br>
 <sub>BeatAPI Arcade · GPT-6.2 Astra</sub><br>
 <sub>Fast-paced multi-wave starfighter arcade shooter with enemy plasma fire, particle explosions, and shields.</sub><br>
-<sub><a href="./prompts/play-starlight-vanguard.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-starlight-vanguard"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/starlight-vanguard/"><b>🎮 Play</b></a> · <a href="./prompts/play-starlight-vanguard.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voidlight-crypt.webp" width="100%" alt="Voidlight Crypt — Torchlit Roguelike Dungeon"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/">Voidlight Crypt — Torchlit Roguelike Dungeon</a></b><br>
 <sub>BeatAPI Arcade · Claude Opus 5.5</sub><br>
 <sub>Procedural turn-based dungeon crawler with radial torchlight fog-of-war, enemies, gold loot, and infinite floors.</sub><br>
-<sub><a href="./prompts/play-voidlight-crypt.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-voidlight-crypt"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/voidlight-crypt/"><b>🎮 Play</b></a> · <a href="./prompts/play-voidlight-crypt.md">MD</a></sub>
 </td>
 </tr>
 <tr>
@@ -52,21 +197,21 @@
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/">Cyber Pinball — Neon 2D Physics Table</a></b><br>
 <sub>BeatAPI Arcade · Gemini 4 Neon</sub><br>
 <sub>Responsive 2D physics pinball table with neon bumpers, active flippers, gravity, and combo scoring.</sub><br>
-<sub><a href="./prompts/play-cyber-pinball.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-cyber-pinball"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/cyber-pinball/"><b>🎮 Play</b></a> · <a href="./prompts/play-cyber-pinball.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-orbital-slingshot.webp" width="100%" alt="Orbital Slingshot — Gravity-Well Puzzle"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/">Orbital Slingshot — Gravity-Well Puzzle</a></b><br>
 <sub>BeatAPI Arcade · Gemini 4 Carbon</sub><br>
 <sub>Drag-and-launch orbital physics puzzle: bend probe trajectories around planetary gravity wells to reach the portal.</sub><br>
-<sub><a href="./prompts/play-orbital-slingshot.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-orbital-slingshot"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/orbital-slingshot/"><b>🎮 Play</b></a> · <a href="./prompts/play-orbital-slingshot.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-voxel-sky-builder.webp" width="100%" alt="Voxel Sky Builder — Isometric 3D Sandbox"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/">Voxel Sky Builder — Isometric 3D Sandbox</a></b><br>
 <sub>BeatAPI Arcade · GPT-6.2 Astra</sub><br>
 <sub>Interactive isometric 3D voxel island sandbox: stack grass, water, sandstone, and neon crystal blocks with day/night mode.</sub><br>
-<sub><a href="./prompts/play-voxel-sky-builder.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-voxel-sky-builder"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/voxel-sky-builder/"><b>🎮 Play</b></a> · <a href="./prompts/play-voxel-sky-builder.md">MD</a></sub>
 </td>
 </tr>
 <tr>
@@ -75,21 +220,21 @@
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/">Aegis Grid TD — Neon Tower Defense</a></b><br>
 <sub>BeatAPI Arcade · Claude Fable 5.2</sub><br>
 <sub>Click-to-build neon tower defense with Laser, Frost-Slow, and Nova AOE towers against escalating waves.</sub><br>
-<sub><a href="./prompts/play-aegis-tower-defense.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-aegis-tower-defense"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/aegis-tower-defense/"><b>🎮 Play</b></a> · <a href="./prompts/play-aegis-tower-defense.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-prism-breaker.webp" width="100%" alt="Prism Breaker — Multiball Neon Arkanoid"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/">Prism Breaker — Multiball Neon Arkanoid</a></b><br>
 <sub>BeatAPI Arcade · Claude Opus 5.5</sub><br>
 <sub>Fast arcade brick breaker featuring 3x multiball drops, wide-paddle powerups, shatter particles, and escalating stages.</sub><br>
-<sub><a href="./prompts/play-prism-breaker.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-prism-breaker"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/prism-breaker-3d/"><b>🎮 Play</b></a> · <a href="./prompts/play-prism-breaker.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-warp-tunnel-3d.webp" width="100%" alt="Hyperdrive 3D Tunnel — Warp Flight Dodger"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/">Hyperdrive 3D Tunnel — Warp Flight Dodger</a></b><br>
 <sub>BeatAPI Arcade · Claude Fable 5.2</sub><br>
 <sub>True perspective 3D neon warp tunnel where you bank your fighter through rotating laser gate gaps at rising Mach speed.</sub><br>
-<sub><a href="./prompts/play-warp-tunnel-3d.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-warp-tunnel-3d"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/warp-tunnel-3d/"><b>🎮 Play</b></a> · <a href="./prompts/play-warp-tunnel-3d.md">MD</a></sub>
 </td>
 </tr>
 <tr>
@@ -98,574 +243,2096 @@
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/">Neon Serpent Arena — Cyber Grid Snake</a></b><br>
 <sub>BeatAPI Arcade · Gemini 4 Neon</sub><br>
 <sub>Wrap-around cyber arena snake with glowing rainbow segments, golden energy orbs, red hazard blocks, and escalating speed.</sub><br>
-<sub><a href="./prompts/play-neon-serpent-arena.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-neon-serpent-arena"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/neon-serpent-arena/"><b>🎮 Play</b></a> · <a href="./prompts/play-neon-serpent-arena.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-astro-golf-physics.webp" width="100%" alt="Astro Mini-Golf — 6-Hole 2D Physics Course"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/">Astro Mini-Golf — 6-Hole 2D Physics Course</a></b><br>
 <sub>BeatAPI Arcade · GPT-6.2 Astra</sub><br>
 <sub>Click-and-drag slingshot physics mini-golf across 6 sci-fi courses with dashed aim preview, bounce walls, and pinball bumpers.</sub><br>
-<sub><a href="./prompts/play-astro-golf-physics.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-astro-golf-physics"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/astro-golf-physics/"><b>🎮 Play</b></a> · <a href="./prompts/play-astro-golf-physics.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/play-pulse-rhythm-beat.webp" width="100%" alt="Pulse Beat 4K — WebAudio Synth Rhythm"></a><br>
 <b><a href="https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/">Pulse Beat 4K — WebAudio Synth Rhythm</a></b><br>
 <sub>BeatAPI Arcade · Gemini 4 Carbon</sub><br>
 <sub>4-lane neon rhythm game with real WebAudio synthesized chord notes, Perfect/Great timing windows, and keyboard/click play.</sub><br>
-<sub><a href="./prompts/play-pulse-rhythm-beat.md"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/"><b>🎮 Play Now</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=play-pulse-rhythm-beat"><b>✨ 無料プロンプト</b></a> · <a href="https://beatapi.github.io/awesome-ai-games/games/pulse-rhythm-beat/"><b>🎮 Play</b></a> · <a href="./prompts/play-pulse-rhythm-beat.md">MD</a></sub>
 </td>
 </tr>
 </table>
 
-## 🔥 マルチモデル人気AIゲーム（アニメーションプレビュー付き）
+## 🤖 モデル別カタログ（全277作品）
 
-Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / Claude Opus 5.5 の人気作を厳選。メディアは `media.beatapi.io` にホスト。
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119925633564463609"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119925633564463609.webp" width="100%" alt="Saltline — first-person shooter"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119925633564463609">Saltline — first-person shooter</a></b><br>
-<sub>@felixrieseberg · ♥ 15.1k · Claude Fable 5.2 · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X Post</a></sub><br>
-<sub>By an Anthropic engineer. One-shot prompts, no human feedback…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119925633564463609.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122647483281015155"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2122647483281015155.webp" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122647483281015155">Uno com Escada: a Fiat Uno with a ladder on a race circuit</a></b><br>
-<sub>@ViktorKav · ♥ 9.2k · Claude Fable 5.2 · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X Post</a></sub><br>
-<sub>Drive a 1996 Uno Mille with a ladder on the roof around a…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2122647483281015155.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120282133503820150"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120282133503820150.webp" width="100%" alt="CROSSTOWN — open-world New York (early preview)"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120282133503820150">CROSSTOWN — open-world New York (early preview)</a></b><br>
-<sub>@mattshumer_ · ♥ 7.5k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X Post</a></sub><br>
-<sub>&quot;Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days.&quot;…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120282133503820150.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121594536153718972"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2121594536153718972.webp" width="100%" alt="Small Magic — wizard sandbox"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121594536153718972">Small Magic — wizard sandbox</a></b><br>
-<sub>@BlendiByl · ♥ 4.7k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ X Post</a></sub><br>
-<sub>Built in one day: 7 spells, about 1,800 destructible physics…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2121594536153718972.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119868968307695818"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119868968307695818.webp" width="100%" alt="What the Water Keeps"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119868968307695818">What the Water Keeps</a></b><br>
-<sub>@kevin_t_ngo · ♥ 4.3k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2119868968307695818">▶ X Post</a></sub><br>
-<sub>A boat ride through 8 dreamlike worlds, playable in the browser.</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119868968307695818.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125119969109418333"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2125119969109418333.webp" width="100%" alt="Cinderwatch: a tower defense in a single HTML file"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125119969109418333">Cinderwatch: a tower defense in a single HTML file</a></b><br>
-<sub>@kevin_t_ngo · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ X Post</a></sub><br>
-<sub>A 3D isometric tower defense that fits in one HTML file. A…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2125119969109418333.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119877065701036047"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119877065701036047.webp" width="100%" alt="Mirror Earth"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119877065701036047">Mirror Earth</a></b><br>
-<sub>@mattshumer_ · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119877065701036047">▶ X Post</a></sub><br>
-<sub>The whole planet as a destructible game world, with weather…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119877065701036047.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2117222592536789149"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2117222592536789149.webp" width="100%" alt="Four-model comparison creating a 3D open-world RPG"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2117222592536789149">Four-model comparison creating a 3D open-world RPG</a></b><br>
-<sub>@noclipepe · ♥ 222 · GPT-6.2 Astra · <a href="https://x.com/noclipepe/status/2117222592536789149">▶ X Post</a></sub><br>
-<sub>FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈 One…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2117222592536789149.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116895719248536032"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116895719248536032.webp" width="100%" alt="A 3D RPG game generated from one prompt"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116895719248536032">A 3D RPG game generated from one prompt</a></b><br>
-<sub>@karanC_12 · ♥ 93 · GPT-6.2 Astra · <a href="https://x.com/karanC_12/status/2116895719248536032">▶ X Post</a></sub><br>
-<sub>GPT-6.2 Astra just built a 3D RPG game in one shot. A semi-open…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2116895719248536032.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123178088439959750"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123178088439959750.webp" width="100%" alt="An endless expressionist world art game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123178088439959750">An endless expressionist world art game</a></b><br>
-<sub>@GeokenAI · ♥ 75 · Gemini 4 Neon / Carbon · <a href="https://x.com/GeokenAI/status/2123178088439959750">▶ X Post</a></sub><br>
-<sub>Take a break from scrolling and try this chill JavaScript art…</sub><br>
-<sub><a href="./prompts/gemini-4-2123178088439959750.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116902431451918603"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116902431451918603.webp" width="100%" alt="3D pelican render in Fable 5.5"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116902431451918603">3D pelican render in Fable 5.5</a></b><br>
-<sub>@Smlay_ero · ♥ 55 · GPT-6.2 Astra · <a href="https://x.com/Smlay_ero/status/2116902431451918603">▶ X Post</a></sub><br>
-<sub>Fable 5.5 is strong too. In the pelican gray test the feather…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2116902431451918603.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123189427249742292"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123189427249742292.webp" width="100%" alt="A game test demonstration"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123189427249742292">A game test demonstration</a></b><br>
-<sub>@AdamHoltererer · ♥ 22 · Gemini 4 Neon / Carbon · <a href="https://x.com/AdamHoltererer/status/2123189427249742292">▶ X Post</a></sub><br>
-<sub>Gemini 4 Neon: Game Test</sub><br>
-<sub><a href="./prompts/gemini-4-2123189427249742292.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-</table>
-
-## 🤖 モデル別カタログ（全66作品）
-
-### Claude Fable 5.2 Games (24) — [Run via BeatAPI](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
+### Claude Fable 5.2 Playable Games (123) — [Run via BeatAPI](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119925633564463609"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119925633564463609.webp" width="100%" alt="Saltline — first-person shooter"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119925633564463609">Saltline — first-person shooter</a></b><br>
-<sub>@felixrieseberg · ♥ 15.1k · Claude Fable 5.2 · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X Post</a></sub><br>
-<sub>By an Anthropic engineer. One-shot prompts, no human feedback…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119925633564463609.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122647483281015155"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2122647483281015155.webp" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122647483281015155">Uno com Escada: a Fiat Uno with a ladder on a race circuit</a></b><br>
-<sub>@ViktorKav · ♥ 9.2k · Claude Fable 5.2 · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X Post</a></sub><br>
-<sub>Drive a 1996 Uno Mille with a ladder on the roof around a…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2122647483281015155.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120282133503820150"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120282133503820150.webp" width="100%" alt="CROSSTOWN — open-world New York (early preview)"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120282133503820150">CROSSTOWN — open-world New York (early preview)</a></b><br>
-<sub>@mattshumer_ · ♥ 7.5k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X Post</a></sub><br>
-<sub>&quot;Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days.&quot;…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120282133503820150.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121594536153718972"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2121594536153718972.webp" width="100%" alt="Small Magic — wizard sandbox"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121594536153718972">Small Magic — wizard sandbox</a></b><br>
-<sub>@BlendiByl · ♥ 4.7k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ X Post</a></sub><br>
-<sub>Built in one day: 7 spells, about 1,800 destructible physics…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2121594536153718972.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119868968307695818"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119868968307695818.webp" width="100%" alt="What the Water Keeps"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119868968307695818">What the Water Keeps</a></b><br>
-<sub>@kevin_t_ngo · ♥ 4.3k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2119868968307695818">▶ X Post</a></sub><br>
-<sub>A boat ride through 8 dreamlike worlds, playable in the browser.</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119868968307695818.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125119969109418333"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2125119969109418333.webp" width="100%" alt="Cinderwatch: a tower defense in a single HTML file"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125119969109418333">Cinderwatch: a tower defense in a single HTML file</a></b><br>
-<sub>@kevin_t_ngo · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ X Post</a></sub><br>
-<sub>A 3D isometric tower defense that fits in one HTML file. A…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2125119969109418333.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119877065701036047"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119877065701036047.webp" width="100%" alt="Mirror Earth"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119877065701036047">Mirror Earth</a></b><br>
-<sub>@mattshumer_ · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119877065701036047">▶ X Post</a></sub><br>
-<sub>The whole planet as a destructible game world, with weather…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119877065701036047.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120284261089673376"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120284261089673376.webp" width="100%" alt="Starry Nightrider"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120284261089673376">Starry Nightrider</a></b><br>
-<sub>@ebbyamir · ♥ 18.0k · Claude Fable 5.2 · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ X Post</a></sub><br>
+<a href="https://starrynightrider.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/173.gif" width="100%" alt="Starry Nightrider"></a><br>
+<b><a href="https://starrynightrider.com">Starry Nightrider</a></b><br>
+<sub>@ebbyamir · ♥ 17.9k · Claude Fable 5.2 · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ X Post</a></sub><br>
 <sub>Van Gogh riding through his Starry Night, as a game.</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120284261089673376.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-starry-nightrider"><b>✨ 無料プロンプト</b></a> · <a href="https://starrynightrider.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-starry-nightrider.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120341251178594532"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120341251178594532.webp" width="100%" alt="Oil Paint — hand-painted game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120341251178594532">Oil Paint — hand-painted game</a></b><br>
+<a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/001.gif" width="100%" alt="Saltline — first-person shooter"></a><br>
+<b><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline — first-person shooter</a></b><br>
+<sub>@felixrieseberg · ♥ 15.1k · Claude Fable 5.2 · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X Post</a></sub><br>
+<sub>By an Anthropic engineer. One-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-saltline-first-person-shooter"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><b>🎮 Play</b></a> · <a href="./prompts/fable52-saltline-first-person-shooter.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/329.gif" width="100%" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit"></a><br>
+<b><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/">Uno com Escada: a Fiat Uno with a ladder on a race circuit</a></b><br>
+<sub>@ViktorKav · ♥ 9.2k · Claude Fable 5.2 · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X Post</a></sub><br>
+<sub>Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; t…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-uno-com-escada-a-fiat-uno-with-a-ladder-on-a-rac"><b>✨ 無料プロンプト</b></a> · <a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-uno-com-escada-a-fiat-uno-with-a-ladder-on-a-rac.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/oil-paint"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/124.gif" width="100%" alt="Oil Paint — hand-painted game"></a><br>
+<b><a href="https://patch.gg/blendi/oil-paint">Oil Paint — hand-painted game</a></b><br>
 <sub>@BlendiByl · ♥ 8.0k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2120341251178594532">▶ X Post</a></sub><br>
-<sub>Made in under an hour. Every frame is about 1.5 million brush…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120341251178594532.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>Made in under an hour. Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-oil-paint-hand-painted-game"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/blendi/oil-paint"><b>🎮 Play</b></a> · <a href="./prompts/fable52-oil-paint-hand-painted-game.md">MD</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122013410309153042"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2122013410309153042.webp" width="100%" alt="omw: a castle valley in oil brush strokes"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122013410309153042">omw: a castle valley in oil brush strokes</a></b><br>
+<a href="https://nyc.somethingbig.ai/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/125.gif" width="100%" alt="CROSSTOWN — open-world New York (early preview)"></a><br>
+<b><a href="https://nyc.somethingbig.ai/">CROSSTOWN — open-world New York (early preview)</a></b><br>
+<sub>@mattshumer_ · ♥ 7.5k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X Post</a></sub><br>
+<sub>&quot;Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days.&quot; Only part of the city is in so far; press B to send feedback.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-crosstown-open-world-new-york-early-preview"><b>✨ 無料プロンプト</b></a> · <a href="https://nyc.somethingbig.ai/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-crosstown-open-world-new-york-early-preview.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://omw-game.kimaki.dev"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/308.gif" width="100%" alt="omw: a castle valley in oil brush strokes"></a><br>
+<b><a href="https://omw-game.kimaki.dev">omw: a castle valley in oil brush strokes</a></b><br>
 <sub>@__morse · ♥ 4.5k · Claude Fable 5.2 · <a href="https://x.com/__morse/status/2122013410309153042">▶ X Post</a></sub><br>
-<sub>The &quot;omw&quot; pixel-art post by @de5imulate rebuilt as a playable…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2122013410309153042.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125321244686029289"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2125321244686029289.webp" width="100%" alt="Brushwild: a procedural open-world RPG"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125321244686029289">Brushwild: a procedural open-world RPG</a></b><br>
-<sub>@kevin_t_ngo · ♥ 2.7k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ X Post</a></sub><br>
-<sub>A procedural open-world action RPG in a single ~300kB HTML…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2125321244686029289.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119918307457577163"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2119918307457577163.webp" width="100%" alt="Portals: Endless Worlds"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2119918307457577163">Portals: Endless Worlds</a></b><br>
-<sub>@emollick · ♥ 1.9k · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2119918307457577163">▶ X Post</a></sub><br>
-<sub>25,000 agents built 450+ code-only 3D worlds inspired by books…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2119918307457577163.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>The &quot;omw&quot; pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-omw-a-castle-valley-in-oil-brush-strokes"><b>✨ 無料プロンプト</b></a> · <a href="https://omw-game.kimaki.dev"><b>🎮 Play</b></a> · <a href="./prompts/fable52-omw-a-castle-valley-in-oil-brush-strokes.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120238844754923874"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120238844754923874.webp" width="100%" alt="Evensong"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120238844754923874">Evensong</a></b><br>
+<a href="https://what-the-water-keeps.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/008.gif" width="100%" alt="What the Water Keeps"></a><br>
+<b><a href="https://what-the-water-keeps.vercel.app/">What the Water Keeps</a></b><br>
+<sub>@kevin_t_ngo · ♥ 4.3k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2119868968307695818">▶ X Post</a></sub><br>
+<sub>A boat ride through 8 dreamlike worlds, playable in the browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-what-the-water-keeps"><b>✨ 無料プロンプト</b></a> · <a href="https://what-the-water-keeps.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-what-the-water-keeps.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/blendi/small-magic"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/274.gif" width="100%" alt="Small Magic — wizard sandbox"></a><br>
+<b><a href="https://patch.gg/play/blendi/small-magic">Small Magic — wizard sandbox</a></b><br>
+<sub>@BlendiByl · ♥ 4.2k · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ X Post</a></sub><br>
+<sub>Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-small-magic-wizard-sandbox"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/play/blendi/small-magic"><b>🎮 Play</b></a> · <a href="./prompts/fable52-small-magic-wizard-sandbox.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tennis.sixfingerpunch.com/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/197.gif" width="100%" alt="Tennis"></a><br>
+<b><a href="https://tennis.sixfingerpunch.com/">Tennis</a></b><br>
+<sub>@photonstorm · ♥ 3.1k · Claude Fable 5.2 · <a href="https://x.com/photonstorm/status/2120330010112434313">▶ X Post</a></sub><br>
+<sub>Asked to &quot;go wild&quot; making a game, it returned what looks like a Pong clone — until you play it.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-tennis"><b>✨ 無料プロンプト</b></a> · <a href="https://tennis.sixfingerpunch.com/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-tennis.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/procedural-rpg/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/401.gif" width="100%" alt="Brushwild: a procedural open-world RPG"></a><br>
+<b><a href="https://kevintngo.github.io/procedural-rpg/">Brushwild: a procedural open-world RPG</a></b><br>
+<sub>@kevin_t_ngo · ♥ 2.7k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ X Post</a></sub><br>
+<sub>A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil sty…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-brushwild-a-procedural-open-world-rpg"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/procedural-rpg/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-brushwild-a-procedural-open-world-rpg.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/earth?room=local"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/003.gif" width="100%" alt="Mirror Earth"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/earth?room=local">Mirror Earth</a></b><br>
+<sub>@mattshumer_ · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119877065701036047">▶ X Post</a></sub><br>
+<sub>The whole planet as a destructible game world, with weather that matches the real Earth in real time.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-mirror-earth"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@mattshumer/earth?room=local"><b>🎮 Play</b></a> · <a href="./prompts/fable52-mirror-earth.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/cinderwatch/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/398.gif" width="100%" alt="Cinderwatch: a tower defense in a single HTML file"></a><br>
+<b><a href="https://kevintngo.github.io/cinderwatch/">Cinderwatch: a tower defense in a single HTML file</a></b><br>
+<sub>@kevin_t_ngo · ♥ 2.4k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ X Post</a></sub><br>
+<sub>A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and pla…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cinderwatch-a-tower-defense-in-a-single-html-fil"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/cinderwatch/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cinderwatch-a-tower-defense-in-a-single-html-fil.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://portals-endless-worlds.netlify.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/006.gif" width="100%" alt="Portals: Endless Worlds"></a><br>
+<b><a href="https://portals-endless-worlds.netlify.app/">Portals: Endless Worlds</a></b><br>
+<sub>@emollick · ♥ 1.9k · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2119918307457577163">▶ X Post</a></sub><br>
+<sub>25,000 agents built 450+ code-only 3D worlds inspired by books, art and places, linked by portals you drift through.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-portals-endless-worlds"><b>✨ 無料プロンプト</b></a> · <a href="https://portals-endless-worlds.netlify.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-portals-endless-worlds.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://evensong-phi.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/126.gif" width="100%" alt="Evensong"></a><br>
+<b><a href="https://evensong-phi.vercel.app/">Evensong</a></b><br>
 <sub>@kevin_t_ngo · ♥ 1.8k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2120238844754923874">▶ X Post</a></sub><br>
 <sub>A dark-fantasy souls-like boss fight, playable in the browser.</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120238844754923874.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-evensong"><b>✨ 無料プロンプト</b></a> · <a href="https://evensong-phi.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-evensong.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120192761542615271"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120192761542615271.webp" width="100%" alt="LANTERNFALL"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120192761542615271">LANTERNFALL</a></b><br>
+<a href="https://loktar00.github.io/lanternfall/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
+<b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
 <sub>@loktar00 · ♥ 1.4k · Claude Fable 5.2 · <a href="https://x.com/loktar00/status/2120192761542615271">▶ X Post</a></sub><br>
-<sub>The whole game — animations, models, everything — generated by…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120192761542615271.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>The whole game — animations, models, everything — generated by Fable. Watch the effect when enemies die.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-lanternfall"><b>✨ 無料プロンプト</b></a> · <a href="https://loktar00.github.io/lanternfall/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-lanternfall.md">MD</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121793239175119279"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2121793239175119279.webp" width="100%" alt="Goku: Four-Star Road"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2121793239175119279">Goku: Four-Star Road</a></b><br>
+<a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/288.gif" width="100%" alt="Goku: Four-Star Road"></a><br>
+<b><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8">Goku: Four-Star Road</a></b><br>
 <sub>@aniketjart · ♥ 1.4k · Claude Fable 5.2 · <a href="https://x.com/aniketjart/status/2121793239175119279">▶ X Post</a></sub><br>
-<sub>A fan action game based on Dragon Ball's Red Ribbon Army saga…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2121793239175119279.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are pl…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-goku-four-star-road"><b>✨ 無料プロンプト</b></a> · <a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8"><b>🎮 Play</b></a> · <a href="./prompts/fable52-goku-four-star-road.md">MD</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122338465648103676"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2122338465648103676.webp" width="100%" alt="VICE '86: open-world driving in a neon 1986 Miami"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122338465648103676">VICE '86: open-world driving in a neon 1986 Miami</a></b><br>
+<a href="https://heat.pplx.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/313.gif" width="100%" alt="VICE '86: open-world driving in a neon 1986 Miami"></a><br>
+<b><a href="https://heat.pplx.app">VICE '86: open-world driving in a neon 1986 Miami</a></b><br>
 <sub>@AravSrinivas · ♥ 1.3k · Claude Fable 5.2 · <a href="https://x.com/AravSrinivas/status/2122338465648103676">▶ X Post</a></sub><br>
-<sub>An open-world driving game that runs in the browser. No game…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2122338465648103676.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-vice-86-open-world-driving-in-a-neon-1986-miami"><b>✨ 無料プロンプト</b></a> · <a href="https://heat.pplx.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-vice-86-open-world-driving-in-a-neon-1986-miami.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120694045299327187"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120694045299327187.webp" width="100%" alt="Mist-Locked Mountain Gate — 3D action game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120694045299327187">Mist-Locked Mountain Gate — 3D action game</a></b><br>
+<a href="https://op7418.github.io/guizang-game-skill/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/131.gif" width="100%" alt="Mist-Locked Mountain Gate — 3D action game"></a><br>
+<b><a href="https://op7418.github.io/guizang-game-skill/">Mist-Locked Mountain Gate — 3D action game</a></b><br>
 <sub>@op7418 · ♥ 1.2k · Claude Fable 5.2 · <a href="https://x.com/op7418/status/2120694045299327187">▶ X Post</a></sub><br>
-<sub>One afternoon, 4.5 billion tokens. Models, scenes and moves all…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120694045299327187.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125982976483975534"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2125982976483975534.webp" width="100%" alt="Voidlight Depths — a space dungeon crawler in one HTML file"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125982976483975534">Voidlight Depths — a space dungeon crawler in one HTML file</a></b><br>
-<sub>@kevin_t_ngo · ♥ 1.2k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125982976483975534">▶ X Post</a></sub><br>
-<sub>A space dungeon crawler that fits in a single 164 kB HTML file…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2125982976483975534.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>One afternoon, 4.5 billion tokens. Models, scenes and moves all by Fable, packed into a single 30 MB HTML file.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-mist-locked-mountain-gate-3d-action-game"><b>✨ 無料プロンプト</b></a> · <a href="https://op7418.github.io/guizang-game-skill/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-mist-locked-mountain-gate-3d-action-game.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120154573356793883"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2120154573356793883.webp" width="100%" alt="Rooftop Rally — pickleball in Unreal 5.9"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2120154573356793883">Rooftop Rally — pickleball in Unreal 5.9</a></b><br>
+<a href="https://kevintngo.github.io/voidlight/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/413.gif" width="100%" alt="Voidlight Depths — a space dungeon crawler in one HTML file"></a><br>
+<b><a href="https://kevintngo.github.io/voidlight/">Voidlight Depths — a space dungeon crawler in one HTML file</a></b><br>
+<sub>@kevin_t_ngo · ♥ 1.1k · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2125982976483975534">▶ X Post</a></sub><br>
+<sub>A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-voidlight-depths-a-space-dungeon-crawler-in-one"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/voidlight/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-voidlight-depths-a-space-dungeon-crawler-in-one.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wavedash.com/games/rooftop-rally"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/129.gif" width="100%" alt="Rooftop Rally — pickleball in Unreal 5.9"></a><br>
+<b><a href="https://wavedash.com/games/rooftop-rally">Rooftop Rally — pickleball in Unreal 5.9</a></b><br>
 <sub>@chongdashu · ♥ 1.1k · Claude Fable 5.2 · <a href="https://x.com/chongdashu/status/2120154573356793883">▶ X Post</a></sub><br>
-<sub>Fable 5.2 with the Unreal Engine 5.9 preview. Characters from…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2120154573356793883.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>Fable 5.2 with the Unreal Engine 5.9 preview. Characters from Tripo; the other 3D assets and the rest by Fable.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-rooftop-rally-pickleball-in-unreal-5-9"><b>✨ 無料プロンプト</b></a> · <a href="https://wavedash.com/games/rooftop-rally"><b>🎮 Play</b></a> · <a href="./prompts/fable52-rooftop-rally-pickleball-in-unreal-5-9.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125321545665192054"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2125321545665192054.webp" width="100%" alt="Little City: a hand-drawn city builder"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2125321545665192054">Little City: a hand-drawn city builder</a></b><br>
+<a href="https://littlecity.io"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/402.gif" width="100%" alt="Little City: a hand-drawn city builder"></a><br>
+<b><a href="https://littlecity.io">Little City: a hand-drawn city builder</a></b><br>
 <sub>@sprezzyyy · ♥ 1.0k · Claude Fable 5.2 · <a href="https://x.com/sprezzyyy/status/2125321545665192054">▶ X Post</a></sub><br>
-<sub>A sandbox city builder inspired by Townscaper. Place a few…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2125321545665192054.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2123967104601014521"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2123967104601014521.webp" width="100%" alt="GTA Shenzhen"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2123967104601014521">GTA Shenzhen</a></b><br>
-<sub>@KinGao476942 · ♥ 1.0k · Claude Fable 5.2 · <a href="https://x.com/KinGao476942/status/2123967104601014521">▶ X Post</a></sub><br>
-<sub>The whole city of Shenzhen built from OpenStreetMap data…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2123967104601014521.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-little-city-a-hand-drawn-city-builder"><b>✨ 無料プロンプト</b></a> · <a href="https://littlecity.io"><b>🎮 Play</b></a> · <a href="./prompts/fable52-little-city-a-hand-drawn-city-builder.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2124574054296219939"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2124574054296219939.webp" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2124574054296219939">Ramayana: The Sacred Fires</a></b><br>
+<a href="https://gtashenzhen.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/377.gif" width="100%" alt="GTA Shenzhen"></a><br>
+<b><a href="https://gtashenzhen.com">GTA Shenzhen</a></b><br>
+<sub>@KinGao476942 · ♥ 1.0k · Claude Fable 5.2 · <a href="https://x.com/KinGao476942/status/2123967104601014521">▶ X Post</a></sub><br>
+<sub>The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, s…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-gta-shenzhen"><b>✨ 無料プロンプト</b></a> · <a href="https://gtashenzhen.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-gta-shenzhen.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://thaxnay.com/ramayana/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
+<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
 <sub>@Thaxnay · ♥ 983 · Claude Fable 5.2 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ X Post</a></sub><br>
-<sub>A third-person action-adventure where you play as Rama, cross…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2124574054296219939.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub>A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the bro…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ramayana-the-sacred-fires"><b>✨ 無料プロンプト</b></a> · <a href="https://thaxnay.com/ramayana/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ramayana-the-sacred-fires.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2124805085393813586"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2124805085393813586.webp" width="100%" alt="Red Clay Chase: a police chase on red dirt roads"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2124805085393813586">Red Clay Chase: a police chase on red dirt roads</a></b><br>
-<sub>@noclipepe · ♥ 868 · Claude Fable 5.2 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ X Post</a></sub><br>
-<sub>A GTA-style police chase that plays in the browser. No game…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2124805085393813586.md"><b>✨ 無料プロンプト</b></a></sub>
+<a href="https://noclipepe.pages.dev/chase"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/406.gif" width="100%" alt="Red Clay Chase: a police chase on red dirt roads"></a><br>
+<b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase: a police chase on red dirt roads</a></b><br>
+<sub>@noclipepe · ♥ 848 · Claude Fable 5.2 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ X Post</a></sub><br>
+<sub>A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-red-clay-chase-a-police-chase-on-red-dirt-roads"><b>✨ 無料プロンプト</b></a> · <a href="https://noclipepe.pages.dev/chase"><b>🎮 Play</b></a> · <a href="./prompts/fable52-red-clay-chase-a-police-chase-on-red-dirt-roads.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/002.gif" width="100%" alt="Three Games (Saltline · The Clockmaker's Heart · Tidewright)"></a><br>
+<b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games (Saltline · The Clockmaker's Heart · Tidewright)</a></b><br>
+<sub>@felixrieseberg · ♥ 801 · Claude Fable 5.2 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ X Post</a></sub><br>
+<sub>Signed by Felix Rieseberg: &quot;All games made with Claude Fable 5.2. First drafts, no human feedback.&quot; The most-shared link of launc…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-three-games-saltline-the-clockmaker-s-heart-tide"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><b>🎮 Play</b></a> · <a href="./prompts/fable52-three-games-saltline-the-clockmaker-s-heart-tide.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122673770607591855"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-fable-5-2-2122673770607591855.webp" width="100%" alt="Solar: a tiny solar system you can fly around"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-fable-5-2-2122673770607591855">Solar: a tiny solar system you can fly around</a></b><br>
-<sub>@BlendiByl · ♥ 803 · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ X Post</a></sub><br>
-<sub>Inspired by Outer Wilds: real orbits and gravity, unbroken…</sub><br>
-<sub><a href="./prompts/claude-fable-5-2-2122673770607591855.md"><b>✨ 無料プロンプト</b></a></sub>
+<a href="https://patch.gg/play/blendi/solar"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/323.gif" width="100%" alt="Solar: a tiny solar system you can fly around"></a><br>
+<b><a href="https://patch.gg/play/blendi/solar">Solar: a tiny solar system you can fly around</a></b><br>
+<sub>@BlendiByl · ♥ 799 · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ X Post</a></sub><br>
+<sub>Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-solar-a-tiny-solar-system-you-can-fly-around"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/play/blendi/solar"><b>🎮 Play</b></a> · <a href="./prompts/fable52-solar-a-tiny-solar-system-you-can-fly-around.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/coloured-pencil"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/247.gif" width="100%" alt="Coloured Pencil"></a><br>
+<b><a href="https://patch.gg/blendi/coloured-pencil">Coloured Pencil</a></b><br>
+<sub>@BlendiByl · ♥ 766 · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2121130385723789637">▶ X Post</a></sub><br>
+<sub>A colored-pencil game slice; every surface's shading and the whole town are code. Open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-coloured-pencil"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/blendi/coloured-pencil"><b>🎮 Play</b></a> · <a href="./prompts/fable52-coloured-pencil.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
+<sub>@mattshumer_ · ♥ 747 · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ X Post</a></sub><br>
+<sub>Built from a single prompt. Sound on.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-voxel-engine"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@mattshumer/voxel-engine"><b>🎮 Play</b></a> · <a href="./prompts/fable52-voxel-engine.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ebb.tesana.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/379.gif" width="100%" alt="EBB — a shapeshifting water platformer"></a><br>
+<b><a href="https://ebb.tesana.com">EBB — a shapeshifting water platformer</a></b><br>
+<sub>@Rubzem · ♥ 695 · Claude Fable 5.2 · <a href="https://x.com/Rubzem/status/2124142554371502140">▶ X Post</a></sub><br>
+<sub>A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ebb-a-shapeshifting-water-platformer"><b>✨ 無料プロンプト</b></a> · <a href="https://ebb.tesana.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ebb-a-shapeshifting-water-platformer.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/patchwork-quilt"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
+<b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
+<sub>@BlendiByl · ♥ 671 · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ X Post</a></sub><br>
+<sub>A patchwork, stop-motion style game slice. The whole map is code. Open source.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-patchwork-quilt"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/blendi/patchwork-quilt"><b>🎮 Play</b></a> · <a href="./prompts/fable52-patchwork-quilt.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bannerfall.itch.io/siege-wing"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/271.gif" width="100%" alt="Siege Wing — a helicopter in a medieval war"></a><br>
+<b><a href="https://bannerfall.itch.io/siege-wing">Siege Wing — a helicopter in a medieval war</a></b><br>
+<sub>@builderjaydub · ♥ 577 · Claude Fable 5.2 · <a href="https://x.com/builderjaydub/status/2120223731520040966">▶ X Post</a></sub><br>
+<sub>Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-siege-wing-a-helicopter-in-a-medieval-war"><b>✨ 無料プロンプト</b></a> · <a href="https://bannerfall.itch.io/siege-wing"><b>🎮 Play</b></a> · <a href="./prompts/fable52-siege-wing-a-helicopter-in-a-medieval-war.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://i-would-have-gotten-away-with-it.netlify.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/007.gif" width="100%" alt="I Would Have Gotten Away With It"></a><br>
+<b><a href="https://i-would-have-gotten-away-with-it.netlify.app/">I Would Have Gotten Away With It</a></b><br>
+<sub>@emollick · ♥ 521 · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2119876449494540554">▶ X Post</a></sub><br>
+<sub>A reverse Scooby-Doo: you are the villain scaring off meddling kids. Fable also made the trailer, music and sound.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-i-would-have-gotten-away-with-it"><b>✨ 無料プロンプト</b></a> · <a href="https://i-would-have-gotten-away-with-it.netlify.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-i-would-have-gotten-away-with-it.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://valsera-game.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/279.gif" width="100%" alt="Valsera — side-scrolling RPG"></a><br>
+<b><a href="https://valsera-game.vercel.app/">Valsera — side-scrolling RPG</a></b><br>
+<sub>@kevin_t_ngo · ♥ 514 · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2121701020598415465">▶ X Post</a></sub><br>
+<sub>A browser-playable side-scrolling RPG; every visual is drawn with code, no image model or pre-made art.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-valsera-side-scrolling-rpg"><b>✨ 無料プロンプト</b></a> · <a href="https://valsera-game.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-valsera-side-scrolling-rpg.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kengoworks.itch.io/dawnlings"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/344.gif" width="100%" alt="Dawnlings — tilt the valley, roll the blobs"></a><br>
+<b><a href="https://kengoworks.itch.io/dawnlings">Dawnlings — tilt the valley, roll the blobs</a></b><br>
+<sub>@kevin_t_ngo · ♥ 489 · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ X Post</a></sub><br>
+<sub>A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-dawnlings-tilt-the-valley-roll-the-blobs"><b>✨ 無料プロンプト</b></a> · <a href="https://kengoworks.itch.io/dawnlings"><b>🎮 Play</b></a> · <a href="./prompts/fable52-dawnlings-tilt-the-valley-roll-the-blobs.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@izkimar/the-world-of-hoodcraft"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/356.gif" width="100%" alt="The World of Hoodcraft"></a><br>
+<b><a href="https://www.spawn.co/@izkimar/the-world-of-hoodcraft">The World of Hoodcraft</a></b><br>
+<sub>@Izkimar · ♥ 470 · Claude Fable 5.2 · <a href="https://x.com/Izkimar/status/2123188582836031910">▶ X Post</a></sub><br>
+<sub>World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 network…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-the-world-of-hoodcraft"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@izkimar/the-world-of-hoodcraft"><b>🎮 Play</b></a> · <a href="./prompts/fable52-the-world-of-hoodcraft.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.pages.dev/rug/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/010.gif" width="100%" alt="Childhood Rug Racer"></a><br>
+<b><a href="https://noclipepe.pages.dev/rug/">Childhood Rug Racer</a></b><br>
+<sub>@noclipepe · ♥ 429 · Claude Fable 5.2 · <a href="https://x.com/noclipepe/status/2119728047754547326">▶ X Post</a></sub><br>
+<sub>A racing game on your childhood play rug, same prompt as GPT-6.2 Sol. The author calls the model &quot;Fable 5.5 (routing)&quot;.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-childhood-rug-racer"><b>✨ 無料プロンプト</b></a> · <a href="https://noclipepe.pages.dev/rug/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-childhood-rug-racer.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ballpoint-dominion.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/390.gif" width="100%" alt="Ballpoint Dominion"></a><br>
+<b><a href="https://ballpoint-dominion.vercel.app/">Ballpoint Dominion</a></b><br>
+<sub>@kevin_t_ngo · ♥ 405 · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2124669366512001493">▶ X Post</a></sub><br>
+<sub>A real-time strategy game on one sheet of paper. Pick the Sunrise or Dusk faction, gather ink, draw an army and take the page.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ballpoint-dominion"><b>✨ 無料プロンプト</b></a> · <a href="https://ballpoint-dominion.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ballpoint-dominion.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mariana.pplx.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/331.gif" width="100%" alt="HADAL: a dive into the Mariana Trench"></a><br>
+<b><a href="https://mariana.pplx.app">HADAL: a dive into the Mariana Trench</a></b><br>
+<sub>@AravSrinivas · ♥ 364 · Claude Fable 5.2 · <a href="https://x.com/AravSrinivas/status/2122713692324384793">▶ X Post</a></sub><br>
+<sub>Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoverie…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-hadal-a-dive-into-the-mariana-trench"><b>✨ 無料プロンプト</b></a> · <a href="https://mariana.pplx.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-hadal-a-dive-into-the-mariana-trench.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gilt-and-gutter.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/127.gif" width="100%" alt="Gilt &amp; Gutter"></a><br>
+<b><a href="https://gilt-and-gutter.vercel.app/">Gilt &amp; Gutter</a></b><br>
+<sub>@kevin_t_ngo · ♥ 333 · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2119900487688622171">▶ X Post</a></sub><br>
+<sub>A 1v1 first-person shooter with two playable characters.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-gilt-gutter"><b>✨ 無料プロンプト</b></a> · <a href="https://gilt-and-gutter.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-gilt-gutter.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://finderchangchang.github.io/cloud-stunt-3d/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/014.gif" width="100%" alt="Cloud Stunt 3D"></a><br>
+<b><a href="https://finderchangchang.github.io/cloud-stunt-3d/">Cloud Stunt 3D</a></b><br>
+<sub>@jev_chat · ♥ 328 · Claude Fable 5.2 · <a href="https://x.com/jev_chat/status/2120015641151426838">▶ X Post</a></sub><br>
+<sub>Generated in 30 minutes; an optimized &quot;golden&quot; version is linked too.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cloud-stunt-3d"><b>✨ 無料プロンプト</b></a> · <a href="https://finderchangchang.github.io/cloud-stunt-3d/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cloud-stunt-3d.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://valle-morta.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/298.gif" width="100%" alt="Valle Morta"></a><br>
+<b><a href="https://valle-morta.vercel.app/">Valle Morta</a></b><br>
+<sub>@LexnLin · ♥ 324 · Claude Fable 5.2 · <a href="https://x.com/LexnLin/status/2121934071429468543">▶ X Post</a></sub><br>
+<sub>A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is gene…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-valle-morta"><b>✨ 無料プロンプト</b></a> · <a href="https://valle-morta.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-valle-morta.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/hogwarts-royale"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/005.gif" width="100%" alt="Hogwarts Royale"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/hogwarts-royale">Hogwarts Royale</a></b><br>
+<sub>@mattshumer_ · ♥ 311 · Claude Fable 5.2 · <a href="https://x.com/mattshumer_/status/2119872098306810226">▶ X Post</a></sub><br>
+<sub>&quot;Create a mashup of Harry Potter and Fortnite&quot; — a playable battle royale.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-hogwarts-royale"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@mattshumer/hogwarts-royale"><b>🎮 Play</b></a> · <a href="./prompts/fable52-hogwarts-royale.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dread-and-district.netlify.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/130.gif" width="100%" alt="Dread &amp; District"></a><br>
+<b><a href="https://dread-and-district.netlify.app">Dread &amp; District</a></b><br>
+<sub>@emollick · ♥ 303 · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2120248525254742318">▶ X Post</a></sub><br>
+<sub>A fantasy transport sim &quot;with heart&quot;: one vague paragraph, then a bunch of agents arguing about art, lore and jokes. Good logisti…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-dread-district"><b>✨ 無料プロンプト</b></a> · <a href="https://dread-and-district.netlify.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-dread-district.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://unsung-vale.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/262.gif" width="100%" alt="Unsung Vale — open-world RPG"></a><br>
+<b><a href="https://unsung-vale.vercel.app/">Unsung Vale — open-world RPG</a></b><br>
+<sub>@LexnLin · ♥ 303 · Claude Fable 5.2 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ X Post</a></sub><br>
+<sub>A third-person open-world RPG demo. No assets: everything on screen is made with code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-unsung-vale-open-world-rpg"><b>✨ 無料プロンプト</b></a> · <a href="https://unsung-vale.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-unsung-vale-open-world-rpg.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lauramionel.github.io/cayley-flight-simulator/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/198.gif" width="100%" alt="Cayley flight simulator"></a><br>
+<b><a href="https://lauramionel.github.io/cayley-flight-simulator/">Cayley flight simulator</a></b><br>
+<sub>@lionel_mora · ♥ 298 · Claude Fable 5.2 · <a href="https://x.com/lionel_mora/status/2120554787812860294">▶ X Post</a></sub><br>
+<sub>One-shot overnight: real wing physics that computes lift and drag for each part of the wing.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cayley-flight-simulator"><b>✨ 無料プロンプト</b></a> · <a href="https://lauramionel.github.io/cayley-flight-simulator/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cayley-flight-simulator.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fallline-9zo.pages.dev"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/350.gif" width="100%" alt="Fall Line: downhill MTB"></a><br>
+<b><a href="https://fallline-9zo.pages.dev">Fall Line: downhill MTB</a></b><br>
+<sub>@BananaOfMercy · ♥ 290 · Claude Fable 5.2 · <a href="https://x.com/BananaOfMercy/status/2123037856398733438">▶ X Post</a></sub><br>
+<sub>A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build an…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-fall-line-downhill-mtb"><b>✨ 無料プロンプト</b></a> · <a href="https://fallline-9zo.pages.dev"><b>🎮 Play</b></a> · <a href="./prompts/fable52-fall-line-downhill-mtb.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/amirmushichge/worm-rider"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/015.gif" width="100%" alt="Worm Rider"></a><br>
+<b><a href="https://github.com/amirmushichge/worm-rider">Worm Rider</a></b><br>
+<sub>@AmirMushich · ♥ 255 · Claude Fable 5.2 · <a href="https://x.com/AmirMushich/status/2119937977426338283">▶ X Post</a></sub><br>
+<sub>Open source. 220 KB, 3,400 lines, 10 prompts, every model built from scratch in Claude Code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-worm-rider"><b>✨ 無料プロンプト</b></a> · <a href="https://github.com/amirmushichge/worm-rider"><b>🎮 Play</b></a> · <a href="./prompts/fable52-worm-rider.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sanwan.ai/games/xingyun-moba/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/256.gif" width="100%" alt="Starfall — a browser MOBA"></a><br>
+<b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — a browser MOBA</a></b><br>
+<sub>@FuSheng_0306 · ♥ 251 · Claude Fable 5.2 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ X Post</a></sub><br>
+<sub>One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-starfall-a-browser-moba"><b>✨ 無料プロンプト</b></a> · <a href="https://sanwan.ai/games/xingyun-moba/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-starfall-a-browser-moba.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://maad-maxxing.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/199.gif" width="100%" alt="MAAD MAXXING"></a><br>
+<b><a href="https://maad-maxxing.vercel.app/">MAAD MAXXING</a></b><br>
+<sub>@Andrew_Blumson · ♥ 249 · Claude Fable 5.2 · <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">▶ X Post</a></sub><br>
+<sub>100% code, no assets. First 3 stages playable; audio by ElevenLabs.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-maad-maxxing"><b>✨ 無料プロンプト</b></a> · <a href="https://maad-maxxing.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-maad-maxxing.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/lumenwake/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/416.gif" width="100%" alt="Lumenwake — a sky-island action RPG in one HTML file"></a><br>
+<b><a href="https://kevintngo.github.io/lumenwake/">Lumenwake — a sky-island action RPG in one HTML file</a></b><br>
+<sub>@kevin_t_ngo · ♥ 243 · Claude Fable 5.2 · <a href="https://x.com/kevin_t_ngo/status/2126132754849120655">▶ X Post</a></sub><br>
+<sub>An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-lumenwake-a-sky-island-action-rpg-in-one-html-fi"><b>✨ 無料プロンプト</b></a> · <a href="https://kevintngo.github.io/lumenwake/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-lumenwake-a-sky-island-action-rpg-in-one-html-fi.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://frontier.every.to/experiments/first-crush"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/133.gif" width="100%" alt="First Crush"></a><br>
+<b><a href="https://frontier.every.to/experiments/first-crush">First Crush</a></b><br>
+<sub>@kieranklaassen · ♥ 229 · Claude Fable 5.2 · <a href="https://x.com/kieranklaassen/status/2119871673294037280">▶ X Post</a></sub><br>
+<sub>A winemaking game: scrub the vat, crush 250 kg of fruit, read the hydrometer, pick a yeast — and it explains why. Click &quot;Try it&quot;…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-first-crush"><b>✨ 無料プロンプト</b></a> · <a href="https://frontier.every.to/experiments/first-crush"><b>🎮 Play</b></a> · <a href="./prompts/fable52-first-crush.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://market-order-city.netlify.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/361.gif" width="100%" alt="Market Order"></a><br>
+<b><a href="https://market-order-city.netlify.app/">Market Order</a></b><br>
+<sub>@emollick · ♥ 220 · Claude Fable 5.2 · <a href="https://x.com/emollick/status/2123520499368263977">▶ X Post</a></sub><br>
+<sub>An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by A…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-market-order"><b>✨ 無料プロンプト</b></a> · <a href="https://market-order-city.netlify.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-market-order.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.pages.dev/dino"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/011.gif" width="100%" alt="Rambo Dino"></a><br>
+<b><a href="https://noclipepe.pages.dev/dino">Rambo Dino</a></b><br>
+<sub>@noclipepe · ♥ 183 · Claude Fable 5.2 · <a href="https://x.com/noclipepe/status/2119927838321328577">▶ X Post</a></sub><br>
+<sub>The Chrome T-Rex game, rebuilt. Compared against Opus 5.5, Gemini 4 Carbon and GPT-6 Astra.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-rambo-dino"><b>✨ 無料プロンプト</b></a> · <a href="https://noclipepe.pages.dev/dino"><b>🎮 Play</b></a> · <a href="./prompts/fable52-rambo-dino.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://cozylisbon.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/200.gif" width="100%" alt="Cozy Lisbon"></a><br>
+<b><a href="https://cozylisbon.vercel.app">Cozy Lisbon</a></b><br>
+<sub>@goncalo_canhoto · ♥ 172 · Claude Fable 5.2 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ X Post</a></sub><br>
+<sub>A one-prompt cozy game about a little plane flying over Lisbon.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cozy-lisbon"><b>✨ 無料プロンプト</b></a> · <a href="https://cozylisbon.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cozy-lisbon.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://spawn.co/@robot/frontline-warfare-deathmatch"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/012.gif" width="100%" alt="Frontline Warfare Deathmatch"></a><br>
+<b><a href="https://spawn.co/@robot/frontline-warfare-deathmatch">Frontline Warfare Deathmatch</a></b><br>
+<sub>@alightinastorm · ♥ 162 · Claude Fable 5.2 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ X Post</a></sub><br>
+<sub>A Call of Duty-style shooter in the browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-frontline-warfare-deathmatch"><b>✨ 無料プロンプト</b></a> · <a href="https://spawn.co/@robot/frontline-warfare-deathmatch"><b>🎮 Play</b></a> · <a href="./prompts/fable52-frontline-warfare-deathmatch.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wquguru.github.io/fable52-fps-repro/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/175.gif" width="100%" alt="Fable 5.2 FPS Repro"></a><br>
+<b><a href="https://wquguru.github.io/fable52-fps-repro/">Fable 5.2 FPS Repro</a></b><br>
+<sub>@wquguru · ♥ 158 · Claude Fable 5.2 · <a href="https://x.com/wquguru/status/2120383332722905400">▶ X Post</a></sub><br>
+<sub>Four single-file 3D FPS demos: models, sound and textures all in code. Method and source are open.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-fable-5-2-fps-repro"><b>✨ 無料プロンプト</b></a> · <a href="https://wquguru.github.io/fable52-fps-repro/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-fable-5-2-fps-repro.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/banana-mine-rush"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/201.gif" width="100%" alt="Banana Mine Rush"></a><br>
+<b><a href="https://remix.gg/g/banana-mine-rush">Banana Mine Rush</a></b><br>
+<sub>@0xChuckstock · ♥ 153 · Claude Fable 5.2 · <a href="https://x.com/0xChuckstock/status/2120125184606658728">▶ X Post</a></sub><br>
+<sub>A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-banana-mine-rush"><b>✨ 無料プロンプト</b></a> · <a href="https://remix.gg/g/banana-mine-rush"><b>🎮 Play</b></a> · <a href="./prompts/fable52-banana-mine-rush.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://turbo-tails.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/009.gif" width="100%" alt="Turbo Tails"></a><br>
+<b><a href="https://turbo-tails.vercel.app">Turbo Tails</a></b><br>
+<sub>@petergyang · ♥ 143 · Claude Fable 5.2 · <a href="https://x.com/petergyang/status/2119901658394358005">▶ X Post</a></sub><br>
+<sub>3D kart racer: 6 racers, drifting, ramps, items, single and multiplayer.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-turbo-tails"><b>✨ 無料プロンプト</b></a> · <a href="https://turbo-tails.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-turbo-tails.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://satyam-fp.github.io/race/v1/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/371.gif" width="100%" alt="Tachyon Sprint"></a><br>
+<b><a href="https://satyam-fp.github.io/race/v1/">Tachyon Sprint</a></b><br>
+<sub>@_satyam_ai · ♥ 140 · Claude Fable 5.2 · <a href="https://x.com/_satyam_ai/status/2123787482747764918">▶ X Post</a></sub><br>
+<sub>A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the c…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-tachyon-sprint"><b>✨ 無料プロンプト</b></a> · <a href="https://satyam-fp.github.io/race/v1/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-tachyon-sprint.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/blendi/kickoff"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/418.gif" width="100%" alt="KICKOFF — a Rocket League that runs in the browser"></a><br>
+<b><a href="https://patch.gg/play/blendi/kickoff">KICKOFF — a Rocket League that runs in the browser</a></b><br>
+<sub>@BlendiByl · ♥ 124 · Claude Fable 5.2 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ X Post</a></sub><br>
+<sub>A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-kickoff-a-rocket-league-that-runs-in-the-browser"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/play/blendi/kickoff"><b>🎮 Play</b></a> · <a href="./prompts/fable52-kickoff-a-rocket-league-that-runs-in-the-browser.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://luminazombies.com/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/176.gif" width="100%" alt="Lumina Zombies"></a><br>
+<b><a href="https://luminazombies.com/">Lumina Zombies</a></b><br>
+<sub>@LuminaBench · ♥ 123 · Claude Fable 5.2 · <a href="https://x.com/LuminaBench/status/2120660076927099048">▶ X Post</a></sub><br>
+<sub>A brand-new map with easter eggs in a few prompts, plus upgrades that halved hardware demand and latency on the other two maps.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-lumina-zombies"><b>✨ 無料プロンプト</b></a> · <a href="https://luminazombies.com/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-lumina-zombies.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://starknightt.github.io/firefly-jar"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/414.gif" width="100%" alt="Firefly Jar — catch fireflies before night falls"></a><br>
+<b><a href="https://starknightt.github.io/firefly-jar">Firefly Jar — catch fireflies before night falls</a></b><br>
+<sub>@prasenx · ♥ 122 · Claude Fable 5.2 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ X Post</a></sub><br>
+<sub>A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Pla…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-firefly-jar-catch-fireflies-before-night-falls"><b>✨ 無料プロンプト</b></a> · <a href="https://starknightt.github.io/firefly-jar"><b>🎮 Play</b></a> · <a href="./prompts/fable52-firefly-jar-catch-fireflies-before-night-falls.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/amirmushichge/fly-in-kit"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/320.gif" width="100%" alt="Fly-In Kit: a flying mini-game for a café"></a><br>
+<b><a href="https://github.com/amirmushichge/fly-in-kit">Fly-In Kit: a flying mini-game for a café</a></b><br>
+<sub>@AmirMushich · ♥ 113 · Claude Fable 5.2 · <a href="https://x.com/AmirMushich/status/2122421769462284615">▶ X Post</a></sub><br>
+<sub>It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffe…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-fly-in-kit-a-flying-mini-game-for-a-caf"><b>✨ 無料プロンプト</b></a> · <a href="https://github.com/amirmushichge/fly-in-kit"><b>🎮 Play</b></a> · <a href="./prompts/fable52-fly-in-kit-a-flying-mini-game-for-a-caf.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/222.gif" width="100%" alt="Thunder Valley dino chase"></a><br>
+<b><a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/">Thunder Valley dino chase</a></b><br>
+<sub>@loktar00 · ♥ 98 · Claude Fable 5.2 · <a href="https://x.com/loktar00/status/2120905457380507991">▶ X Post</a></sub><br>
+<sub>Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-thunder-valley-dino-chase"><b>✨ 無料プロンプト</b></a> · <a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-thunder-valley-dino-chase.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://feed-backrooms.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/013.gif" width="100%" alt="Feed the Backrooms"></a><br>
+<b><a href="https://feed-backrooms.vercel.app">Feed the Backrooms</a></b><br>
+<sub>@LexnLin · ♥ 96 · Claude Fable 5.2 · <a href="https://x.com/LexnLin/status/2119966127149429093">▶ X Post</a></sub><br>
+<sub>The Backrooms, reversed: you are the monster and your job is to catch people.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-feed-the-backrooms"><b>✨ 無料プロンプト</b></a> · <a href="https://feed-backrooms.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-feed-the-backrooms.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rivergame-kappa.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/132.gif" width="100%" alt="The Waking River"></a><br>
+<b><a href="https://rivergame-kappa.vercel.app">The Waking River</a></b><br>
+<sub>@flxrnc · ♥ 95 · Claude Fable 5.2 · <a href="https://x.com/flxrnc/status/2120494277528580110">▶ X Post</a></sub><br>
+<sub>One prompt and a few follow-ups: five sleeping worlds that wake as you sail through, with a score made from code.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-the-waking-river"><b>✨ 無料プロンプト</b></a> · <a href="https://rivergame-kappa.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-the-waking-river.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/177.gif" width="100%" alt="SKYWAKE"></a><br>
+<b><a href="https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057">SKYWAKE</a></b><br>
+<sub>@aniketjart · ♥ 82 · Claude Fable 5.2 · <a href="https://x.com/aniketjart/status/2120378493729222700">▶ X Post</a></sub><br>
+<sub>A flying quest game made with Fable 5.2, Opus 5.5, Crayon and three.js.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-skywake"><b>✨ 無料プロンプト</b></a> · <a href="https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057"><b>🎮 Play</b></a> · <a href="./prompts/fable52-skywake.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://goodstuff.pixijs.io/kuzushi/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/417.gif" width="100%" alt="KUZUSHI — an open-source game written by Fable and Opus"></a><br>
+<b><a href="https://goodstuff.pixijs.io/kuzushi/">KUZUSHI — an open-source game written by Fable and Opus</a></b><br>
+<sub>@PixiJS · ♥ 77 · Claude Fable 5.2 · <a href="https://x.com/PixiJS/status/2126137684506619982">▶ X Post</a></sub><br>
+<sub>An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-kuzushi-an-open-source-game-written-by-fable-and"><b>✨ 無料プロンプト</b></a> · <a href="https://goodstuff.pixijs.io/kuzushi/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-kuzushi-an-open-source-game-written-by-fable-and.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="http://drift.harma.cc/en"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/363.gif" width="100%" alt="DRIFT: Veresk-9"></a><br>
+<b><a href="http://drift.harma.cc/en">DRIFT: Veresk-9</a></b><br>
+<sub>@Rencrypta · ♥ 76 · Claude Fable 5.2 · <a href="https://x.com/Rencrypta/status/2123527249064321465">▶ X Post</a></sub><br>
+<sub>A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-drift-veresk-9"><b>✨ 無料プロンプト</b></a> · <a href="http://drift.harma.cc/en"><b>🎮 Play</b></a> · <a href="./prompts/fable52-drift-veresk-9.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/249.gif" width="100%" alt="KUMOKIRI"></a><br>
+<b><a href="https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a">KUMOKIRI</a></b><br>
+<sub>@aniketjart · ♥ 74 · Claude Fable 5.2 · <a href="https://x.com/aniketjart/status/2121101334900617631">▶ X Post</a></sub><br>
+<sub>A painterly samurai game made with Fable 5.2, Crayon and three.js.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-kumokiri"><b>✨ 無料プロンプト</b></a> · <a href="https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a"><b>🎮 Play</b></a> · <a href="./prompts/fable52-kumokiri.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wavedash.com/games/ink-flight"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/364.gif" width="100%" alt="Ink Flight"></a><br>
+<b><a href="https://wavedash.com/games/ink-flight">Ink Flight</a></b><br>
+<sub>@prasenx · ♥ 73 · Claude Fable 5.2 · <a href="https://x.com/prasenx/status/2123467881170243808">▶ X Post</a></sub><br>
+<sub>Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ink-flight"><b>✨ 無料プロンプト</b></a> · <a href="https://wavedash.com/games/ink-flight"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ink-flight.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/388.gif" width="100%" alt="ASHEN VIGIL"></a><br>
+<b><a href="https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn">ASHEN VIGIL</a></b><br>
+<sub>@CapyCola · ♥ 71 · Claude Fable 5.2 · <a href="https://x.com/CapyCola/status/2123707546779451602">▶ X Post</a></sub><br>
+<sub>A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ashen-vigil"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ashen-vigil.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@abbidabbi/pogo-riot"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/263.gif" width="100%" alt="Pogo Riot"></a><br>
+<b><a href="https://www.spawn.co/@abbidabbi/pogo-riot">Pogo Riot</a></b><br>
+<sub>@Pumpnasterr · ♥ 64 · Claude Fable 5.2 · <a href="https://x.com/Pumpnasterr/status/2121343507885682917">▶ X Post</a></sub><br>
+<sub>A free-for-all FPS where you bounce on a pogo stick and aim at the same time.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-pogo-riot"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@abbidabbi/pogo-riot"><b>🎮 Play</b></a> · <a href="./prompts/fable52-pogo-riot.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/games/rehan/ringfall"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/178.gif" width="100%" alt="Ringfall"></a><br>
+<b><a href="https://patch.gg/games/rehan/ringfall">Ringfall</a></b><br>
+<sub>@rehan_shei · ♥ 63 · Claude Fable 5.2 · <a href="https://x.com/rehan_shei/status/2119994607291584962">▶ X Post</a></sub><br>
+<sub>A Destiny-inspired FPS. Open source and remixable.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ringfall"><b>✨ 無料プロンプト</b></a> · <a href="https://patch.gg/games/rehan/ringfall"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ringfall.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://save-the-world-fable.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/202.gif" width="100%" alt="Save the World"></a><br>
+<b><a href="https://save-the-world-fable.vercel.app/">Save the World</a></b><br>
+<sub>@global_techgirl · ♥ 63 · Claude Fable 5.2 · <a href="https://x.com/global_techgirl/status/2120246750459961453">▶ X Post</a></sub><br>
+<sub>It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-save-the-world"><b>✨ 無料プロンプト</b></a> · <a href="https://save-the-world-fable.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-save-the-world.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nisen0808-web.github.io/xiyou-td-play/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/338.gif" width="100%" alt="Xiyou X: a Journey to the West tower defense"></a><br>
+<b><a href="https://nisen0808-web.github.io/xiyou-td-play/">Xiyou X: a Journey to the West tower defense</a></b><br>
+<sub>@PhyrexNi · ♥ 59 · Claude Fable 5.2 · <a href="https://x.com/PhyrexNi/status/2122602578978709908">▶ X Post</a></sub><br>
+<sub>A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile b…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-xiyou-x-a-journey-to-the-west-tower-defense"><b>✨ 無料プロンプト</b></a> · <a href="https://nisen0808-web.github.io/xiyou-td-play/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-xiyou-x-a-journey-to-the-west-tower-defense.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://samg-coder.github.io/solstice-racing/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/257.gif" width="100%" alt="Kestrel Head — Solstice racing"></a><br>
+<b><a href="https://samg-coder.github.io/solstice-racing/">Kestrel Head — Solstice racing</a></b><br>
+<sub>@SamGCoder · ♥ 56 · Claude Fable 5.2 · <a href="https://x.com/SamGCoder/status/2120044542087070066">▶ X Post</a></sub><br>
+<sub>Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller supp…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-kestrel-head-solstice-racing"><b>✨ 無料プロンプト</b></a> · <a href="https://samg-coder.github.io/solstice-racing/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-kestrel-head-solstice-racing.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://shubhu121.github.io/hitdude/play/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/203.gif" width="100%" alt="HITOFUDE"></a><br>
+<b><a href="https://shubhu121.github.io/hitdude/play/">HITOFUDE</a></b><br>
+<sub>@positronx_ · ♥ 54 · Claude Fable 5.2 · <a href="https://x.com/positronx_/status/2120374208043876422">▶ X Post</a></sub><br>
+<sub>Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-hitofude"><b>✨ 無料プロンプト</b></a> · <a href="https://shubhu121.github.io/hitdude/play/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-hitofude.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tetriss22.github.io/unwritten/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/403.gif" width="100%" alt="UNWRITTEN: an open world drawn entirely in text characters"></a><br>
+<b><a href="https://tetriss22.github.io/unwritten/">UNWRITTEN: an open world drawn entirely in text characters</a></b><br>
+<sub>@Tetriss112 · ♥ 49 · Claude Fable 5.2 · <a href="https://x.com/Tetriss112/status/2125302656616849796">▶ X Post</a></sub><br>
+<sub>An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-unwritten-an-open-world-drawn-entirely-in-text-c"><b>✨ 無料プロンプト</b></a> · <a href="https://tetriss22.github.io/unwritten/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-unwritten-an-open-world-drawn-entirely-in-text-c.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/022.gif" width="100%" alt="VOWLORN"></a><br>
+<b><a href="https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step">VOWLORN</a></b><br>
+<sub>@higgsfield_ai · ♥ 48 · Claude Fable 5.2 · <a href="https://x.com/higgsfield_ai/status/2119997122896601269">▶ X Post</a></sub><br>
+<sub>A dark RPG where even the voices are code, deployed through Higgsfield MCP. Links go to the play pages with full workflows.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-vowlorn"><b>✨ 無料プロンプト</b></a> · <a href="https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step"><b>🎮 Play</b></a> · <a href="./prompts/fable52-vowlorn.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/179.gif" width="100%" alt="Chairmageddon"></a><br>
+<b><a href="https://fowllabs.com/fable-5-2/chairmageddon/">Chairmageddon</a></b><br>
+<sub>@argofowl · ♥ 48 · Claude Fable 5.2 · <a href="https://x.com/argofowl/status/2120568779537273263">▶ X Post</a></sub><br>
+<sub>Destroy a peaceful town of blue chairs. Yes, you can vortex the baby stroller.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-chairmageddon"><b>✨ 無料プロンプト</b></a> · <a href="https://fowllabs.com/fable-5-2/chairmageddon/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-chairmageddon.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/189.gif" width="100%" alt="Midnight Pass"></a><br>
+<b><a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL">Midnight Pass</a></b><br>
+<sub>@andreysuperior · ♥ 48 · Claude Fable 5.2 · <a href="https://x.com/andreysuperior/status/2120666660130746458">▶ X Post</a></sub><br>
+<sub>One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-midnight-pass"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL"><b>🎮 Play</b></a> · <a href="./prompts/fable52-midnight-pass.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://turbo-stack-nine.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/380.gif" width="100%" alt="Turbo Stack"></a><br>
+<b><a href="https://turbo-stack-nine.vercel.app">Turbo Stack</a></b><br>
+<sub>@blueemi99 · ♥ 48 · Claude Fable 5.2 · <a href="https://x.com/blueemi99/status/2124207899501101247">▶ X Post</a></sub><br>
+<sub>A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-turbo-stack"><b>✨ 無料プロンプト</b></a> · <a href="https://turbo-stack-nine.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-turbo-stack.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/017.gif" width="100%" alt="Stray Cat"></a><br>
+<b><a href="https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt">Stray Cat</a></b><br>
+<sub>@aimikoda · ♥ 45 · Claude Fable 5.2 · <a href="https://x.com/aimikoda/status/2120120133712593118">▶ X Post</a></sub><br>
+<sub>Rescue kittens, hiss at dogs, yowl at an old tomcat. Every sound is synthesized.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-stray-cat"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt"><b>🎮 Play</b></a> · <a href="./prompts/fable52-stray-cat.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sael.net/demo/farewell-light/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/183.gif" width="100%" alt="Farewell Light"></a><br>
+<b><a href="https://sael.net/demo/farewell-light/">Farewell Light</a></b><br>
+<sub>@RyanSael · ♥ 44 · Claude Fable 5.2 · <a href="https://x.com/RyanSael/status/2120695866684231998">▶ X Post</a></sub><br>
+<sub>A gameplay demo made overnight.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-farewell-light"><b>✨ 無料プロンプト</b></a> · <a href="https://sael.net/demo/farewell-light/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-farewell-light.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/273.gif" width="100%" alt="Knock It Off"></a><br>
+<b><a href="https://fowllabs.com/fable-5-2/knock-it-off/">Knock It Off</a></b><br>
+<sub>@argofowl · ♥ 43 · Claude Fable 5.2 · <a href="https://x.com/argofowl/status/2121276206683410839">▶ X Post</a></sub><br>
+<sub>You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-knock-it-off"><b>✨ 無料プロンプト</b></a> · <a href="https://fowllabs.com/fable-5-2/knock-it-off/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-knock-it-off.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/survivors"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/223.gif" width="100%" alt="Survivors"></a><br>
+<b><a href="https://remix.gg/g/survivors">Survivors</a></b><br>
+<sub>@BLACKST0CK · ♥ 40 · Claude Fable 5.2 · <a href="https://x.com/BLACKST0CK/status/2120329788896498123">▶ X Post</a></sub><br>
+<sub>Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-survivors"><b>✨ 無料プロンプト</b></a> · <a href="https://remix.gg/g/survivors"><b>🎮 Play</b></a> · <a href="./prompts/fable52-survivors.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/225.gif" width="100%" alt="Thermal"></a><br>
+<b><a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/">Thermal</a></b><br>
+<sub>@loktar00 · ♥ 40 · Claude Fable 5.2 · <a href="https://x.com/loktar00/status/2121005021131083851">▶ X Post</a></sub><br>
+<sub>A little hang glider game: ride the thermals and reach the target.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-thermal"><b>✨ 無料プロンプト</b></a> · <a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-thermal.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&amp;mode=fullscreen"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/224.gif" width="100%" alt="Thimble Knights"></a><br>
+<b><a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&amp;mode=fullscreen">Thimble Knights</a></b><br>
+<sub>@_nilni · ♥ 35 · Claude Fable 5.2 · <a href="https://x.com/_nilni/status/2120435983032447382">▶ X Post</a></sub><br>
+<sub>A real-time animal card battle game.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-thimble-knights"><b>✨ 無料プロンプト</b></a> · <a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&amp;mode=fullscreen"><b>🎮 Play</b></a> · <a href="./prompts/fable52-thimble-knights.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tetriss22.github.io/harbor-gp/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/227.gif" width="100%" alt="Harbor Lights Grand Prix"></a><br>
+<b><a href="https://tetriss22.github.io/harbor-gp/">Harbor Lights Grand Prix</a></b><br>
+<sub>@Tetriss112 · ♥ 33 · Claude Fable 5.2 · <a href="https://x.com/Tetriss112/status/2120946576663134308">▶ X Post</a></sub><br>
+<sub>One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-harbor-lights-grand-prix"><b>✨ 無料プロンプト</b></a> · <a href="https://tetriss22.github.io/harbor-gp/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-harbor-lights-grand-prix.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/018.gif" width="100%" alt="Tilt Labyrinth"></a><br>
+<b><a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/">Tilt Labyrinth</a></b><br>
+<sub>@mylifcc · ♥ 32 · Claude Fable 5.2 · <a href="https://x.com/mylifcc/status/2120054646282870910">▶ X Post</a></sub><br>
+<sub>A wooden ball maze in 2,000 lines of three.js. Fable profiled it from 55 ms to 9 ms per frame on its own.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-tilt-labyrinth"><b>✨ 無料プロンプト</b></a> · <a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-tilt-labyrinth.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/184.gif" width="100%" alt="Fighting game (plays on phones)"></a><br>
+<b><a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7">Fighting game (plays on phones)</a></b><br>
+<sub>@s_shigel · ♥ 32 · Claude Fable 5.2 · <a href="https://x.com/s_shigel/status/2120300080569975034">▶ X Post</a></sub><br>
+<sub>A fighting game iterated overnight, playable in a mobile browser.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-fighting-game-plays-on-phones"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7"><b>🎮 Play</b></a> · <a href="./prompts/fable52-fighting-game-plays-on-phones.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://rust4x4.com/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/272.gif" width="100%" alt="Aussie Outback 4x4"></a><br>
+<b><a href="https://rust4x4.com/">Aussie Outback 4x4</a></b><br>
+<sub>@SamGCoder · ♥ 31 · Claude Fable 5.2 · <a href="https://x.com/SamGCoder/status/2121513178303811931">▶ X Post</a></sub><br>
+<sub>Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyr…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-aussie-outback-4x4"><b>✨ 無料プロンプト</b></a> · <a href="https://rust4x4.com/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-aussie-outback-4x4.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://the-vast-horizon.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/228.gif" width="100%" alt="The Vast Horizon"></a><br>
+<b><a href="https://the-vast-horizon.vercel.app">The Vast Horizon</a></b><br>
+<sub>@OdinLovis · ♥ 28 · Claude Fable 5.2 · <a href="https://x.com/OdinLovis/status/2120198469755503091">▶ X Post</a></sub><br>
+<sub>A multiplayer surf game on a shared lake; type a word and the world changes.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-the-vast-horizon"><b>✨ 無料プロンプト</b></a> · <a href="https://the-vast-horizon.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-the-vast-horizon.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mikenevermiss.github.io/midnight-grid/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/293.gif" width="100%" alt="Midnight Grid"></a><br>
+<b><a href="https://mikenevermiss.github.io/midnight-grid/">Midnight Grid</a></b><br>
+<sub>@mikenevermiss · ♥ 28 · Claude Fable 5.2 · <a href="https://x.com/mikenevermiss/status/2121900977959612500">▶ X Post</a></sub><br>
+<sub>An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, buil…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-midnight-grid"><b>✨ 無料プロンプト</b></a> · <a href="https://mikenevermiss.github.io/midnight-grid/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-midnight-grid.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://monstermath.ai-created.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/300.gif" width="100%" alt="Monster Math"></a><br>
+<b><a href="https://monstermath.ai-created.com">Monster Math</a></b><br>
+<sub>@AIandDesign · ♥ 28 · Claude Fable 5.2 · <a href="https://x.com/AIandDesign/status/2122108555356778615">▶ X Post</a></sub><br>
+<sub>A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-monster-math"><b>✨ 無料プロンプト</b></a> · <a href="https://monstermath.ai-created.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-monster-math.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/hoppy-meadow"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/226.gif" width="100%" alt="Hoppy Meadow"></a><br>
+<b><a href="https://remix.gg/g/hoppy-meadow">Hoppy Meadow</a></b><br>
+<sub>@0xChuckstock · ♥ 26 · Claude Fable 5.2 · <a href="https://x.com/0xChuckstock/status/2120620907865473448">▶ X Post</a></sub><br>
+<sub>Looks like a simple platformer until you reach the flagpole.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-hoppy-meadow"><b>✨ 無料プロンプト</b></a> · <a href="https://remix.gg/g/hoppy-meadow"><b>🎮 Play</b></a> · <a href="./prompts/fable52-hoppy-meadow.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/brix-84"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/230.gif" width="100%" alt="BRIX '84"></a><br>
+<b><a href="https://remix.gg/g/brix-84">BRIX '84</a></b><br>
+<sub>@0xChuckstock · ♥ 26 · Claude Fable 5.2 · <a href="https://x.com/0xChuckstock/status/2120896397839126579">▶ X Post</a></sub><br>
+<sub>Block breaker that gets wild after the second power-up.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-brix-84"><b>✨ 無料プロンプト</b></a> · <a href="https://remix.gg/g/brix-84"><b>🎮 Play</b></a> · <a href="./prompts/fable52-brix-84.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/188.gif" width="100%" alt="Open-world kart adventure"></a><br>
+<b><a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj">Open-world kart adventure</a></b><br>
+<sub>@realWeZZard · ♥ 24 · Claude Fable 5.2 · <a href="https://x.com/realWeZZard/status/2120379500492185939">▶ X Post</a></sub><br>
+<sub>One-shot in three hours; the main quest takes about half an hour.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-open-world-kart-adventure"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><b>🎮 Play</b></a> · <a href="./prompts/fable52-open-world-kart-adventure.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@abbidabbi/shark-riders"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/391.gif" width="100%" alt="Shark Riders"></a><br>
+<b><a href="https://www.spawn.co/@abbidabbi/shark-riders">Shark Riders</a></b><br>
+<sub>@Pumpnasterr · ♥ 24 · Claude Fable 5.2 · <a href="https://x.com/Pumpnasterr/status/2124565052766216236">▶ X Post</a></sub><br>
+<sub>A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the bro…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-shark-riders"><b>✨ 無料プロンプト</b></a> · <a href="https://www.spawn.co/@abbidabbi/shark-riders"><b>🎮 Play</b></a> · <a href="./prompts/fable52-shark-riders.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://giant-leap.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/186.gif" width="100%" alt="Giant Leap"></a><br>
+<b><a href="https://giant-leap.vercel.app">Giant Leap</a></b><br>
+<sub>@handsher_NGU · ♥ 22 · Claude Fable 5.2 · <a href="https://x.com/handsher_NGU/status/2120287667141374212">▶ X Post</a></sub><br>
+<sub>Jump from the Moon to the Earth. You just jump.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-giant-leap"><b>✨ 無料プロンプト</b></a> · <a href="https://giant-leap.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-giant-leap.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/187.gif" width="100%" alt="IRONDUSK — Yard 7"></a><br>
+<b><a href="https://qiaomu.t5t6.com/irondusk-yard-7/">IRONDUSK — Yard 7</a></b><br>
+<sub>@vista8 · ♥ 20 · Claude Fable 5.2 · <a href="https://x.com/vista8/status/2120383046239285264">▶ X Post</a></sub><br>
+<sub>One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-irondusk-yard-7"><b>✨ 無料プロンプト</b></a> · <a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-irondusk-yard-7.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.nightclub-driftspeed.xyz/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/251.gif" width="100%" alt="NightClub: Drift &amp; Speed"></a><br>
+<b><a href="https://www.nightclub-driftspeed.xyz/">NightClub: Drift &amp; Speed</a></b><br>
+<sub>@Story91_ · ♥ 20 · Claude Fable 5.2 · <a href="https://x.com/Story91_/status/2121016763190059194">▶ X Post</a></sub><br>
+<sub>A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-nightclub-drift-speed"><b>✨ 無料プロンプト</b></a> · <a href="https://www.nightclub-driftspeed.xyz/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-nightclub-drift-speed.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://cozybakery.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/231.gif" width="100%" alt="Cozy Bakery"></a><br>
+<b><a href="https://cozybakery.vercel.app">Cozy Bakery</a></b><br>
+<sub>@goncalo_canhoto · ♥ 19 · Claude Fable 5.2 · <a href="https://x.com/goncalo_canhoto/status/2120530199649432063">▶ X Post</a></sub><br>
+<sub>An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cozy-bakery"><b>✨ 無料プロンプト</b></a> · <a href="https://cozybakery.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cozy-bakery.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.pages.dev/pattinson-verse/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/382.gif" width="100%" alt="Pattinson-Verse"></a><br>
+<b><a href="https://noclipepe.pages.dev/pattinson-verse/">Pattinson-Verse</a></b><br>
+<sub>@noclipepe · ♥ 17 · Claude Fable 5.2 · <a href="https://x.com/noclipepe/status/2124204825294295250">▶ X Post</a></sub><br>
+<sub>An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-pattinson-verse"><b>✨ 無料プロンプト</b></a> · <a href="https://noclipepe.pages.dev/pattinson-verse/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-pattinson-verse.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://poke-jam.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/267.gif" width="100%" alt="Poke Dodge"></a><br>
+<b><a href="http://poke-jam.vercel.app">Poke Dodge</a></b><br>
+<sub>@crtvTeknologist · ♥ 14 · Claude Fable 5.2 · <a href="https://x.com/crtvTeknologist/status/2121319366830809285">▶ X Post</a></sub><br>
+<sub>A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-poke-dodge"><b>✨ 無料プロンプト</b></a> · <a href="http://poke-jam.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-poke-dodge.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://maple-run-fable.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/395.gif" width="100%" alt="Maple Run"></a><br>
+<b><a href="https://maple-run-fable.vercel.app">Maple Run</a></b><br>
+<sub>@nan_in_space · ♥ 14 · Claude Fable 5.2 · <a href="https://x.com/nan_in_space/status/2125041219244015900">▶ X Post</a></sub><br>
+<sub>A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; cha…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-maple-run"><b>✨ 無料プロンプト</b></a> · <a href="https://maple-run-fable.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-maple-run.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/234.gif" width="100%" alt="IGNITION fighting game"></a><br>
+<b><a href="https://fighting-game-ignition.saito-931.workers.dev">IGNITION fighting game</a></b><br>
+<sub>@s_shigel · ♥ 13 · Claude Fable 5.2 · <a href="https://x.com/s_shigel/status/2120895161890914336">▶ X Post</a></sub><br>
+<sub>A 2D fighting game with generated voices and sound, play logs and replays.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-ignition-fighting-game"><b>✨ 無料プロンプト</b></a> · <a href="https://fighting-game-ignition.saito-931.workers.dev"><b>🎮 Play</b></a> · <a href="./prompts/fable52-ignition-fighting-game.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://silicon-seduction.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
+<b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
+<sub>@ZryMiller · ♥ 12 · Claude Fable 5.2 · <a href="https://x.com/ZryMiller/status/2119918766691954691">▶ X Post</a></sub><br>
+<sub>Can you make it out without being seduced?</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-silicon-seduction"><b>✨ 無料プロンプト</b></a> · <a href="https://silicon-seduction.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-silicon-seduction.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/island-god-game?play=1&amp;mode=fullscreen"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/232.gif" width="100%" alt="Handful: Island God"></a><br>
+<b><a href="https://www.aigameshare.com/games/island-god-game?play=1&amp;mode=fullscreen">Handful: Island God</a></b><br>
+<sub>@_nilni · ♥ 11 · Claude Fable 5.2 · <a href="https://x.com/_nilni/status/2120639452146250153">▶ X Post</a></sub><br>
+<sub>Play a god and guide the little dots to the light.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-handful-island-god"><b>✨ 無料プロンプト</b></a> · <a href="https://www.aigameshare.com/games/island-god-game?play=1&amp;mode=fullscreen"><b>🎮 Play</b></a> · <a href="./prompts/fable52-handful-island-god.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wavedash.com/games/reef-dive"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
+<b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
+<sub>@boona11 · ♥ 11 · Claude Fable 5.2 · <a href="https://x.com/boona11/status/2120886837422195123">▶ X Post</a></sub><br>
+<sub>A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-reef-dive"><b>✨ 無料プロンプト</b></a> · <a href="https://wavedash.com/games/reef-dive"><b>🎮 Play</b></a> · <a href="./prompts/fable52-reef-dive.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://aashishgtbit.github.io/PaletteRider/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/275.gif" width="100%" alt="PaletteRider — cycle through famous paintings"></a><br>
+<b><a href="https://aashishgtbit.github.io/PaletteRider/">PaletteRider — cycle through famous paintings</a></b><br>
+<sub>@Aashish_Tiwari_ · ♥ 10 · Claude Fable 5.2 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ X Post</a></sub><br>
+<sub>Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 to…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-paletterider-cycle-through-famous-paintings"><b>✨ 無料プロンプト</b></a> · <a href="https://aashishgtbit.github.io/PaletteRider/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-paletterider-cycle-through-famous-paintings.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://napolehim.com"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/360.gif" width="100%" alt="Napoleon x Locke"></a><br>
+<b><a href="https://napolehim.com">Napoleon x Locke</a></b><br>
+<sub>@lockeorca · ♥ 9 · Claude Fable 5.2 · <a href="https://x.com/lockeorca/status/2123044026152890803">▶ X Post</a></sub><br>
+<sub>Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-napoleon-x-locke"><b>✨ 無料プロンプト</b></a> · <a href="https://napolehim.com"><b>🎮 Play</b></a> · <a href="./prompts/fable52-napoleon-x-locke.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://room13.srv1903550.hstgr.cloud"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/367.gif" width="100%" alt="Room 13"></a><br>
+<b><a href="https://room13.srv1903550.hstgr.cloud">Room 13</a></b><br>
+<sub>@MartinaBuilds · ♥ 9 · Claude Fable 5.2 · <a href="https://x.com/MartinaBuilds/status/2123424275462053893">▶ X Post</a></sub><br>
+<sub>An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-room-13"><b>✨ 無料プロンプト</b></a> · <a href="https://room13.srv1903550.hstgr.cloud"><b>🎮 Play</b></a> · <a href="./prompts/fable52-room-13.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&amp;mode=fullscreen"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/235.gif" width="100%" alt="Great Wave"></a><br>
+<b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&amp;mode=fullscreen">Great Wave</a></b><br>
+<sub>@_nilni · ♥ 7 · Claude Fable 5.2 · <a href="https://x.com/_nilni/status/2120797996610994355">▶ X Post</a></sub><br>
+<sub>Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-great-wave"><b>✨ 無料プロンプト</b></a> · <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&amp;mode=fullscreen"><b>🎮 Play</b></a> · <a href="./prompts/fable52-great-wave.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bistroschool.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/375.gif" width="100%" alt="Bistro School"></a><br>
+<b><a href="https://bistroschool.app/">Bistro School</a></b><br>
+<sub>@WilliamZhu3541 · ♥ 7 · Claude Fable 5.2 · <a href="https://x.com/WilliamZhu3541/status/2123173309286158597">▶ X Post</a></sub><br>
+<sub>You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three st…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-bistro-school"><b>✨ 無料プロンプト</b></a> · <a href="https://bistroschool.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-bistro-school.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/016.gif" width="100%" alt="Roost"></a><br>
+<b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost</a></b><br>
+<sub>@tejas3732 · ♥ 6 · Claude Fable 5.2 · <a href="https://x.com/tejas3732/status/2120091513657139549">▶ X Post</a></sub><br>
+<sub>3D dirt-bike racing in one chat: 5 prompts, 15 minutes, 3 tracks, AI rivals, nitro, handlebar cam.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-roost"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><b>🎮 Play</b></a> · <a href="./prompts/fable52-roost.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jello.sixfingerpunch.com/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/345.gif" width="100%" alt="Hello Jello — draggable jelly physics"></a><br>
+<b><a href="https://jello.sixfingerpunch.com/">Hello Jello — draggable jelly physics</a></b><br>
+<sub>@photonstorm · ♥ 6 · Claude Fable 5.2 · <a href="https://x.com/photonstorm/status/2122879821986627587">▶ X Post</a></sub><br>
+<sub>A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-hello-jello-draggable-jelly-physics"><b>✨ 無料プロンプト</b></a> · <a href="https://jello.sixfingerpunch.com/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-hello-jello-draggable-jelly-physics.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://clockendbader.github.io/fable-builds/go-for-launch/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/258.gif" width="100%" alt="Go for Launch"></a><br>
+<b><a href="https://clockendbader.github.io/fable-builds/go-for-launch/">Go for Launch</a></b><br>
+<sub>@clockendbader · ♥ 5 · Claude Fable 5.2 · <a href="https://x.com/clockendbader/status/2121251400533631304">▶ X Post</a></sub><br>
+<sub>A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission co…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-go-for-launch"><b>✨ 無料プロンプト</b></a> · <a href="https://clockendbader.github.io/fable-builds/go-for-launch/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-go-for-launch.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://raynos.github.io/showcase-zone-clean-room/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/419.gif" width="100%" alt="CRATEFALL — a brand-new MMO one-shot by Fable 5.2"></a><br>
+<b><a href="https://raynos.github.io/showcase-zone-clean-room/">CRATEFALL — a brand-new MMO one-shot by Fable 5.2</a></b><br>
+<sub>@Raynos · ♥ 5 · Claude Fable 5.2 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ X Post</a></sub><br>
+<sub>A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Play…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-cratefall-a-brand-new-mmo-one-shot-by-fable-5-2"><b>✨ 無料プロンプト</b></a> · <a href="https://raynos.github.io/showcase-zone-clean-room/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-cratefall-a-brand-new-mmo-one-shot-by-fable-5-2.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/021.gif" width="100%" alt="Four-character fighting game"></a><br>
+<b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">Four-character fighting game</a></b><br>
+<sub>@promodenstudio · ♥ 4 · Claude Fable 5.2 · <a href="https://x.com/promodenstudio/status/2120085977079107788">▶ X Post</a></sub><br>
+<sub>Fable 5.2 + ElevenLabs MCP for 39 voice and sound clips, including an announcer it designed. Desktop + keyboard.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-four-character-fighting-game"><b>✨ 無料プロンプト</b></a> · <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><b>🎮 Play</b></a> · <a href="./prompts/fable52-four-character-fighting-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://infall-game.vercel.app"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/268.gif" width="100%" alt="INFALL — you are the black hole"></a><br>
+<b><a href="https://infall-game.vercel.app">INFALL — you are the black hole</a></b><br>
+<sub>@AugustCastilIo · ♥ 4 · Claude Fable 5.2 · <a href="https://x.com/AugustCastilIo/status/2121350653037756557">▶ X Post</a></sub><br>
+<sub>The only instruction was &quot;go crazy and blow my mind&quot;; it went from idea to game in one shot.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-infall-you-are-the-black-hole"><b>✨ 無料プロンプト</b></a> · <a href="https://infall-game.vercel.app"><b>🎮 Play</b></a> · <a href="./prompts/fable52-infall-you-are-the-black-hole.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vippi.vercel.app/"><img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/020.gif" width="100%" alt="Vippi"></a><br>
+<b><a href="https://vippi.vercel.app/">Vippi</a></b><br>
+<sub>@Shrit1401 · ♥ 2 · Claude Fable 5.2 · <a href="https://x.com/Shrit1401/status/2120060593763926314">▶ X Post</a></sub><br>
+<sub>A COD-style shooter. The author's creepy-game benchmark is linked too.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=fable52-vippi"><b>✨ 無料プロンプト</b></a> · <a href="https://vippi.vercel.app/"><b>🎮 Play</b></a> · <a href="./prompts/fable52-vippi.md">MD</a></sub>
 </td>
 </tr>
 </table>
 
-### GPT-6.2 Astra Games (12) — [Run via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
+### GPT-6 / 6.2 Astra 3D & Browser Games (95) — [Run via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2117222592536789149"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2117222592536789149.webp" width="100%" alt="Four-model comparison creating a 3D open-world RPG"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2117222592536789149">Four-model comparison creating a 3D open-world RPG</a></b><br>
-<sub>@noclipepe · ♥ 222 · GPT-6.2 Astra · <a href="https://x.com/noclipepe/status/2117222592536789149">▶ X Post</a></sub><br>
-<sub>FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈 One…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2117222592536789149.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116895719248536032"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116895719248536032.webp" width="100%" alt="A 3D RPG game generated from one prompt"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116895719248536032">A 3D RPG game generated from one prompt</a></b><br>
-<sub>@karanC_12 · ♥ 93 · GPT-6.2 Astra · <a href="https://x.com/karanC_12/status/2116895719248536032">▶ X Post</a></sub><br>
-<sub>GPT-6.2 Astra just built a 3D RPG game in one shot. A semi-open…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2116895719248536032.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116902431451918603"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116902431451918603.webp" width="100%" alt="3D pelican render in Fable 5.5"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116902431451918603">3D pelican render in Fable 5.5</a></b><br>
-<sub>@Smlay_ero · ♥ 55 · GPT-6.2 Astra · <a href="https://x.com/Smlay_ero/status/2116902431451918603">▶ X Post</a></sub><br>
-<sub>Fable 5.5 is strong too. In the pelican gray test the feather…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2116902431451918603.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122788211735048348"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122788211735048348.webp" width="100%" alt="Realistic NPC gesture improvements in game scene"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122788211735048348">Realistic NPC gesture improvements in game scene</a></b><br>
+<a href="https://x.com/MrCollison/status/2122788211735048348"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122788211735048348.webp" width="100%" alt="Realistic NPC gesture improvements in game scene"></a><br>
+<b><a href="https://x.com/MrCollison/status/2122788211735048348">Realistic NPC gesture improvements in game scene</a></b><br>
 <sub>@MrCollison · ♥ 1.1k · GPT-6.2 Astra · <a href="https://x.com/MrCollison/status/2122788211735048348">▶ X Post</a></sub><br>
 <sub>This is just wrong. I just tried GPT-6.2 Astra. Here's a 1 shot…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122788211735048348.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122788211735048348"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122788211735048348.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753859281928626"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122753859281928626.webp" width="100%" alt="A full scale 3D map of Paris"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753859281928626">A full scale 3D map of Paris</a></b><br>
+<a href="https://x.com/Dimillian/status/2122753859281928626"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122753859281928626.webp" width="100%" alt="A full scale 3D map of Paris"></a><br>
+<b><a href="https://x.com/Dimillian/status/2122753859281928626">A full scale 3D map of Paris</a></b><br>
 <sub>@Dimillian · ♥ 882 · GPT-6.2 Astra · <a href="https://x.com/Dimillian/status/2122753859281928626">▶ X Post</a></sub><br>
 <sub>Here is my most ambitious demo to date, built with GPT-6.2…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122753859281928626.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753859281928626"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122753859281928626.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122790354781192518"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122790354781192518.webp" width="100%" alt="3D modelling and motion test in Blender"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122790354781192518">3D modelling and motion test in Blender</a></b><br>
+<a href="https://x.com/AmirMushich/status/2122790354781192518"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122790354781192518.webp" width="100%" alt="3D modelling and motion test in Blender"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2122790354781192518">3D modelling and motion test in Blender</a></b><br>
 <sub>@AmirMushich · ♥ 696 · GPT-6.2 Astra · <a href="https://x.com/AmirMushich/status/2122790354781192518">▶ X Post</a></sub><br>
 <sub>GPT-6.2 Astra + Blender / 3D modelling &amp; motion test Not as bad…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122790354781192518.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122790354781192518"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122790354781192518.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122797438326943962"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122797438326943962.webp" width="100%" alt="Playable open world game prototype"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122797438326943962">Playable open world game prototype</a></b><br>
+<a href="https://x.com/ericmaskfr/status/2122797438326943962"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122797438326943962.webp" width="100%" alt="Playable open world game prototype"></a><br>
+<b><a href="https://x.com/ericmaskfr/status/2122797438326943962">Playable open world game prototype</a></b><br>
 <sub>@ericmaskfr · ♥ 696 · GPT-6.2 Astra · <a href="https://x.com/ericmaskfr/status/2122797438326943962">▶ X Post</a></sub><br>
 <sub>this is f*cking insane... GTA 6 still isn't out, and GPT-6.2…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122797438326943962.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122797438326943962"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122797438326943962.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122755434758967623"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122755434758967623.webp" width="100%" alt="Interactive WebGPU 3D graphics demo"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122755434758967623">Interactive WebGPU 3D graphics demo</a></b><br>
+<a href="https://x.com/pvncher/status/2122755434758967623"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122755434758967623.webp" width="100%" alt="Interactive WebGPU 3D graphics demo"></a><br>
+<b><a href="https://x.com/pvncher/status/2122755434758967623">Interactive WebGPU 3D graphics demo</a></b><br>
 <sub>@pvncher · ♥ 625 · GPT-6.2 Astra · <a href="https://x.com/pvncher/status/2122755434758967623">▶ X Post</a></sub><br>
 <sub>Had a fun time making this demo with GPT-6.2 Astra! The model…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122755434758967623.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122755434758967623"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122755434758967623.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2121651873430052967"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2121651873430052967.webp" width="100%" alt="Game placeholder scene created from scratch"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2121651873430052967">Game placeholder scene created from scratch</a></b><br>
+<a href="https://x.com/TokenGremlin/status/2121651873430052967"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2121651873430052967.webp" width="100%" alt="Game placeholder scene created from scratch"></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2121651873430052967">Game placeholder scene created from scratch</a></b><br>
 <sub>@TokenGremlin · ♥ 438 · GPT-6.2 Astra · <a href="https://x.com/TokenGremlin/status/2121651873430052967">▶ X Post</a></sub><br>
 <sub>Another output from GPT-6.2 Astra in early access. Every single…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2121651873430052967.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2121651873430052967"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2121651873430052967.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122354002373619755"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122354002373619755.webp" width="100%" alt="A pelican riding a bicycle by the sea"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122354002373619755">A pelican riding a bicycle by the sea</a></b><br>
+<a href="https://x.com/noclipepe/status/2117222592536789149"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2117222592536789149.webp" width="100%" alt="Four-model comparison creating a 3D open-world RPG"></a><br>
+<b><a href="https://x.com/noclipepe/status/2117222592536789149">Four-model comparison creating a 3D open-world RPG</a></b><br>
+<sub>@noclipepe · ♥ 222 · GPT-6.2 Astra · <a href="https://x.com/noclipepe/status/2117222592536789149">▶ X Post</a></sub><br>
+<sub>FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈 One…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2117222592536789149"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2117222592536789149.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Yuziyyaa/status/2122354002373619755"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122354002373619755.webp" width="100%" alt="A pelican riding a bicycle by the sea"></a><br>
+<b><a href="https://x.com/Yuziyyaa/status/2122354002373619755">A pelican riding a bicycle by the sea</a></b><br>
 <sub>@Yuziyyaa · ♥ 190 · GPT-6.2 Astra · <a href="https://x.com/Yuziyyaa/status/2122354002373619755">▶ X Post</a></sub><br>
 <sub>卧槽！！大佬分享 GPT-6.2 Astra ➕ Three.js 和原生 WebGL➕UI➕ Canvas ➕Muse制作…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122354002373619755.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122354002373619755"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122354002373619755.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753176113688601"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122753176113688601.webp" width="100%" alt="Speed benchmark of five models playing Wikipedia game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753176113688601">Speed benchmark of five models playing Wikipedia game</a></b><br>
+<a href="https://x.com/nickbaumann_/status/2122753176113688601"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122753176113688601.webp" width="100%" alt="Speed benchmark of five models playing Wikipedia game"></a><br>
+<b><a href="https://x.com/nickbaumann_/status/2122753176113688601">Speed benchmark of five models playing Wikipedia game</a></b><br>
 <sub>@nickbaumann_ · ♥ 161 · GPT-6.2 Astra · <a href="https://x.com/nickbaumann_/status/2122753176113688601">▶ X Post</a></sub><br>
 <sub>GPT-6.2-Sol is really fast at computer use. I tested five…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122753176113688601.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122753176113688601"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122753176113688601.md">MD</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122779376769171510"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122779376769171510.webp" width="100%" alt="Interactive 3D New York City atlas in Blender"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122779376769171510">Interactive 3D New York City atlas in Blender</a></b><br>
+<a href="https://x.com/DeryaTR_/status/2122779376769171510"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2122779376769171510.webp" width="100%" alt="Interactive 3D New York City atlas in Blender"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2122779376769171510">Interactive 3D New York City atlas in Blender</a></b><br>
 <sub>@DeryaTR_ · ♥ 122 · GPT-6.2 Astra · <a href="https://x.com/DeryaTR_/status/2122779376769171510">▶ X Post</a></sub><br>
 <sub>Created this 3D New York City atlas with GPT-6.2 Astra using…</sub><br>
-<sub><a href="./prompts/gpt-6-2-astra-2122779376769171510.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2122779376769171510"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2122779376769171510.md">MD</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/karanC_12/status/2116895719248536032"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116895719248536032.webp" width="100%" alt="A 3D RPG game generated from one prompt"></a><br>
+<b><a href="https://x.com/karanC_12/status/2116895719248536032">A 3D RPG game generated from one prompt</a></b><br>
+<sub>@karanC_12 · ♥ 93 · GPT-6.2 Astra · <a href="https://x.com/karanC_12/status/2116895719248536032">▶ X Post</a></sub><br>
+<sub>GPT-6.2 Astra just built a 3D RPG game in one shot. A semi-open…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116895719248536032"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2116895719248536032.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Smlay_ero/status/2116902431451918603"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gpt-6-2-astra-2116902431451918603.webp" width="100%" alt="3D pelican render in Fable 5.5"></a><br>
+<b><a href="https://x.com/Smlay_ero/status/2116902431451918603">3D pelican render in Fable 5.5</a></b><br>
+<sub>@Smlay_ero · ♥ 55 · GPT-6.2 Astra · <a href="https://x.com/Smlay_ero/status/2116902431451918603">▶ X Post</a></sub><br>
+<sub>Fable 5.5 is strong too. In the pelican gray test the feather…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gpt-6-2-astra-2116902431451918603"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gpt-6-2-astra-2116902431451918603.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ashishthakur___/status/2096562462674079868"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-nuke-simulation-079868/poster-648175e481e6.webp" width="100%" alt="ı asked GPT-6 Astra to make Nuke Simulation"></a><br>
+<b><a href="https://x.com/ashishthakur___/status/2096562462674079868">ı asked GPT-6 Astra to make Nuke Simulation</a></b><br>
+<sub>@ashishthakur___ · GPT-6 Astra · <a href="https://x.com/ashishthakur___/status/2096562462674079868">▶ X Post</a></sub><br>
+<sub>ı asked GPT-6 Astra to make Nuke Simulation</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-asked-gpt-6-astra-to-make-nuke-simulation"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-asked-gpt-6-astra-to-make-nuke-simulation.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ASh466390/status/2096117245131063809"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/built-this-train-simulator-game-one-shot-prompt-063809/poster-0d80b4720301.webp" width="100%" alt="Built this Train simulator game one shot prompt"></a><br>
+<b><a href="https://x.com/ASh466390/status/2096117245131063809">Built this Train simulator game one shot prompt</a></b><br>
+<sub>@ASh466390 · GPT-6 Astra · <a href="https://x.com/ASh466390/status/2096117245131063809">▶ X Post</a></sub><br>
+<sub>Built this Train simulator game one shot prompt</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-built-this-train-simulator-game-one-shot-prompt"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-built-this-train-simulator-game-one-shot-prompt.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/monkincome/status/2097018257421025703"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/chat-gpt-6-astra-built-a-full-game-in-just-8-hours-025703/poster-9ef1da710c03.webp" width="100%" alt="Chat GPT-6 Astra built a full game in just 8 hours!"></a><br>
+<b><a href="https://x.com/monkincome/status/2097018257421025703">Chat GPT-6 Astra built a full game in just 8 hours!</a></b><br>
+<sub>@monkincome · GPT-6 Astra · <a href="https://x.com/monkincome/status/2097018257421025703">▶ X Post</a></sub><br>
+<sub>Chat GPT-6 Astra built a full game in just 8 hours!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-chat-gpt-6-astra-built-a-full-game-in-just-8-hou"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-chat-gpt-6-astra-built-a-full-game-in-just-8-hou.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0x0SojalSec/status/2096744284963983556"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/crazy-gpt-6-astra-just-built-fully-a-playable-taxi-style-game-983556/poster-ae8b4e81be8c.webp" width="100%" alt="Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one promp…"></a><br>
+<b><a href="https://x.com/0x0SojalSec/status/2096744284963983556">Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one promp…</a></b><br>
+<sub>@0x0SojalSec · GPT-6 Astra · <a href="https://x.com/0x0SojalSec/status/2096744284963983556">▶ X Post</a></sub><br>
+<sub>Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 😭</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-crazy-gpt-6-astra-just-built-fully-a-playable-ta"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-crazy-gpt-6-astra-just-built-fully-a-playable-ta.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wade_zhou/status/2096702586141200729"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-weird-scene-that-def-isnt-in-the-game-200729/poster-225a476fe710.webp" width="100%" alt="create a weird scene that def isnt in the game"></a><br>
+<b><a href="https://x.com/wade_zhou/status/2096702586141200729">create a weird scene that def isnt in the game</a></b><br>
+<sub>@wade_zhou · GPT-6 Astra · <a href="https://x.com/wade_zhou/status/2096702586141200729">▶ X Post</a></sub><br>
+<sub>create a weird scene that def isnt in the game</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-create-a-weird-scene-that-def-isnt-in-the-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-create-a-weird-scene-that-def-isnt-in-the-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dasepmochly/status/2096134318544568577"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/end-to-end-game-prototyping-with-1-prompt-is-officially-here-568577/poster-04f6d40198fe.webp" width="100%" alt="⚡ End-to-end game prototyping with 1 prompt is officially here."></a><br>
+<b><a href="https://x.com/dasepmochly/status/2096134318544568577">⚡ End-to-end game prototyping with 1 prompt is officially here.</a></b><br>
+<sub>@dasepmochly · GPT-6 Astra · <a href="https://x.com/dasepmochly/status/2096134318544568577">▶ X Post</a></sub><br>
+<sub>⚡ End-to-end game prototyping with 1 prompt is officially here.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-end-to-end-game-prototyping-with-1-prompt-is-off"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-end-to-end-game-prototyping-with-1-prompt-is-off.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gigabit_million/status/2097152946190663872"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ff14-3000-rpg-gpt-6-astra-663872/poster-955ec2a06975.webp" width="100%" alt="これは嬉しい...！泣きそう。FF14を3000時間超遊んだ自分、いずれ作れたらいいなと思ってた「オンラインRPGのタンクゲーム」をGPT-6 Astra…"></a><br>
+<b><a href="https://x.com/gigabit_million/status/2097152946190663872">これは嬉しい...！泣きそう。FF14を3000時間超遊んだ自分、いずれ作れたらいいなと思ってた「オンラインRPGのタンクゲーム」をGPT-6 Astra…</a></b><br>
+<sub>@gigabit_million · GPT-6 Astra · <a href="https://x.com/gigabit_million/status/2097152946190663872">▶ X Post</a></sub><br>
+<sub>これは嬉しい...！泣きそう。FF14を3000時間超遊んだ自分、いずれ作れたらいいなと思ってた「オンラインRPGのタンクゲーム」をGPT-6 Astraが願いを叶えてくれました。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-ff14-3000-rpg-gpt-6-astra"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-ff14-3000-rpg-gpt-6-astra.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/berrockx1/status/2095956053431296123"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-actually-crazy-at-building-games-296123/poster-2d93c43bd281.webp" width="100%" alt="GPT-6 Astra is actually crazy at building games"></a><br>
+<b><a href="https://x.com/berrockx1/status/2095956053431296123">GPT-6 Astra is actually crazy at building games</a></b><br>
+<sub>@berrockx1 · GPT-6 Astra · <a href="https://x.com/berrockx1/status/2095956053431296123">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra is actually crazy at building games</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-actually-crazy-at-building-games"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-actually-crazy-at-building-games.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Im_IrushiK/status/2096280064019353891"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-an-absolute-beast-at-building-3d-games-353891/poster-37b7c576df98.webp" width="100%" alt="GPT-6 Astra is an absolute beast at building 3D games"></a><br>
+<b><a href="https://x.com/Im_IrushiK/status/2096280064019353891">GPT-6 Astra is an absolute beast at building 3D games</a></b><br>
+<sub>@Im_IrushiK · GPT-6 Astra · <a href="https://x.com/Im_IrushiK/status/2096280064019353891">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra is an absolute beast at building 3D games</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-an-absolute-beast-at-building-3d"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-an-absolute-beast-at-building-3d.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Moonlitscrolls_/status/2095957460779725310"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-crazy-good-at-building-games-725310/poster-b6f206abac8c.webp" width="100%" alt="GPT-6 Astra is crazy good at building games"></a><br>
+<b><a href="https://x.com/Moonlitscrolls_/status/2095957460779725310">GPT-6 Astra is crazy good at building games</a></b><br>
+<sub>@Moonlitscrolls_ · GPT-6 Astra · <a href="https://x.com/Moonlitscrolls_/status/2095957460779725310">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra is crazy good at building games</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-crazy-good-at-building-games"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-crazy-good-at-building-games.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MozeTech/status/2095981655370666076"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-game-that-peaked-at-338-666076/poster-ea423954b5cd.webp" width="100%" alt="GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR"></a><br>
+<b><a href="https://x.com/MozeTech/status/2095981655370666076">GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR</a></b><br>
+<sub>@MozeTech · GPT-6 Astra · <a href="https://x.com/MozeTech/status/2095981655370666076">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-just-one-shotted-a-game-that-peaked"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-just-one-shotted-a-game-that-peaked.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/say_gm_/status/2095898198413922791"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-launched-the-white-house-shipped-an-arcade-same-week-922791/poster-5185eccee675.webp" width="100%" alt="GPT-6 Astra launched. The White House shipped an arcade. Same week."></a><br>
+<b><a href="https://x.com/say_gm_/status/2095898198413922791">GPT-6 Astra launched. The White House shipped an arcade. Same week.</a></b><br>
+<sub>@say_gm_ · GPT-6 Astra · <a href="https://x.com/say_gm_/status/2095898198413922791">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra launched. The White House shipped an arcade. Same week.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-launched-the-white-house-shipped-an"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-launched-the-white-house-shipped-an.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bbfu0382/status/2095772780692447578"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-looks-ready-to-shake-up-the-game-industry-447578/poster-ba5efac8a1b2.webp" width="100%" alt="GPT-6 Astra looks ready to shake up the game industry."></a><br>
+<b><a href="https://x.com/bbfu0382/status/2095772780692447578">GPT-6 Astra looks ready to shake up the game industry.</a></b><br>
+<sub>@bbfu0382 · GPT-6 Astra · <a href="https://x.com/bbfu0382/status/2095772780692447578">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra looks ready to shake up the game industry.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-looks-ready-to-shake-up-the-game-ind"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-looks-ready-to-shake-up-the-game-ind.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/enraje/status/2096964523118739953"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-chat-gpt-6-astra-to-make-me-a-zelda-video-739953/poster-ef5989f07cc0.webp" width="100%" alt="I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmeri…"></a><br>
+<b><a href="https://x.com/enraje/status/2096964523118739953">I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmeri…</a></b><br>
+<sub>@enraje · GPT-6 Astra · <a href="https://x.com/enraje/status/2096964523118739953">▶ X Post</a></sub><br>
+<sub>I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizing, we are cooked…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-chat-gpt-6-astra-to-make-me-a-zelda-vide"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-chat-gpt-6-astra-to-make-me-a-zelda-vide.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wrzemieniuk/status/2096005621115969684"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-pro-to-build-a-cinematic-game-of-969684/image-70d07ee4ebe2.webp" width="100%" alt="I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey"></a><br>
+<b><a href="https://x.com/wrzemieniuk/status/2096005621115969684">I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey</a></b><br>
+<sub>@wrzemieniuk · GPT-6 Astra · <a href="https://x.com/wrzemieniuk/status/2096005621115969684">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-pro-to-build-a-cinematic-gam"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-pro-to-build-a-cinematic-gam.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DevGuyRash/status/2096340625126048074"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-feature-complete-3d-game-048074/poster-3ae18badfbdf.webp" width="100%" alt="I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no…"></a><br>
+<b><a href="https://x.com/DevGuyRash/status/2096340625126048074">I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no…</a></b><br>
+<sub>@DevGuyRash · GPT-6 Astra · <a href="https://x.com/DevGuyRash/status/2096340625126048074">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no other guidance, sug</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-build-a-feature-complete"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-build-a-feature-complete.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/karankendre/status/2096577524855963729"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-ghost-of-tsushima-game-963729/poster-c429192b27d2.webp" width="100%" alt="I asked Gpt 6 Astra to build me &quot;Ghost of Tsushima&quot; game"></a><br>
+<b><a href="https://x.com/karankendre/status/2096577524855963729">I asked Gpt 6 Astra to build me &quot;Ghost of Tsushima&quot; game</a></b><br>
+<sub>@karankendre · GPT-6 Astra · <a href="https://x.com/karankendre/status/2096577524855963729">▶ X Post</a></sub><br>
+<sub>I asked Gpt 6 Astra to build me &quot;Ghost of Tsushima&quot; game</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-build-me-ghost-of-tsushim"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-build-me-ghost-of-tsushim.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yumigoeszoomi/status/2096793546003239093"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-character-that-239093/image-fe0f3e5e3ac4.webp" width="100%" alt="I asked GPT-6 Astra to create a fighting game character that is 'skillful' an…"></a><br>
+<b><a href="https://x.com/yumigoeszoomi/status/2096793546003239093">I asked GPT-6 Astra to create a fighting game character that is 'skillful' an…</a></b><br>
+<sub>@yumigoeszoomi · GPT-6 Astra · <a href="https://x.com/yumigoeszoomi/status/2096793546003239093">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a fighting game character that is 'skillful' and 'has to think abo</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-fighting-game-ch"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-fighting-game-ch.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/NhelvUsername/status/2096680473644699721"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-character-using-699721/image-31b0f054f55d.webp" width="100%" alt="I asked GPT-6 Astra to create a fighting game character using computer use, t…"></a><br>
+<b><a href="https://x.com/NhelvUsername/status/2096680473644699721">I asked GPT-6 Astra to create a fighting game character using computer use, t…</a></b><br>
+<sub>@NhelvUsername · GPT-6 Astra · <a href="https://x.com/NhelvUsername/status/2096680473644699721">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a fighting game character using computer use, then went to sleep.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-fighting-game-ch-2"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-fighting-game-ch-2.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ACE_0F_ACES_22/status/2097156835761672703"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-using-computer-672703/image-9c2ba05e342b.webp" width="100%" alt="I asked GPT-6 Astra to create a fighting game using computer use, then went t…"></a><br>
+<b><a href="https://x.com/ACE_0F_ACES_22/status/2097156835761672703">I asked GPT-6 Astra to create a fighting game using computer use, then went t…</a></b><br>
+<sub>@ACE_0F_ACES_22 · GPT-6 Astra · <a href="https://x.com/ACE_0F_ACES_22/status/2097156835761672703">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a fighting game using computer use, then went to sleep.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-fighting-game-us"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-fighting-game-us.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CherryCharIotte/status/2097081641940271270"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-mario-game-and-the-271270/poster-3fecf7622156.webp" width="100%" alt="I asked GPT-6 Astra to create a Mario game, and the results are stunning!"></a><br>
+<b><a href="https://x.com/CherryCharIotte/status/2097081641940271270">I asked GPT-6 Astra to create a Mario game, and the results are stunning!</a></b><br>
+<sub>@CherryCharIotte · GPT-6 Astra · <a href="https://x.com/CherryCharIotte/status/2097081641940271270">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a Mario game, and the results are stunning!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-mario-game-and-t"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-mario-game-and-t.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/H3LLSLAYER/status/2097156068631838812"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-sonic-game-and-the-838812/poster-3a354788b010.webp" width="100%" alt="I asked GPT-6 Astra to create a sonic game, and the results are horrible!"></a><br>
+<b><a href="https://x.com/H3LLSLAYER/status/2097156068631838812">I asked GPT-6 Astra to create a sonic game, and the results are horrible!</a></b><br>
+<sub>@H3LLSLAYER · GPT-6 Astra · <a href="https://x.com/H3LLSLAYER/status/2097156068631838812">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a sonic game, and the results are horrible!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-sonic-game-and-t"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-sonic-game-and-t.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ACRIDDOGGO/status/2096940861376401747"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-video-game-character-using-401747/image-744561e2efdc.webp" width="100%" alt="I asked GPT-6 Astra to create a video game character using computer use, then…"></a><br>
+<b><a href="https://x.com/ACRIDDOGGO/status/2096940861376401747">I asked GPT-6 Astra to create a video game character using computer use, then…</a></b><br>
+<sub>@ACRIDDOGGO · GPT-6 Astra · <a href="https://x.com/ACRIDDOGGO/status/2096940861376401747">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to create a video game character using computer use, then went to sleep.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-a-video-game-chara"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-a-video-game-chara.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MetalGear_QWC/status/2097081249257152937"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-the-best-metal-gear-game-152937/image-edce76ae9367.webp" width="100%" alt="I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result…"></a><br>
+<b><a href="https://x.com/MetalGear_QWC/status/2097081249257152937">I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result…</a></b><br>
+<sub>@MetalGear_QWC · GPT-6 Astra · <a href="https://x.com/MetalGear_QWC/status/2097081249257152937">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result after 24 hours!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-create-the-best-metal-gea"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-create-the-best-metal-gea.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ninjaswebcom/status/2096277340418458014"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-a-parqu-s-game-458014/poster-6f6153c3bd84.webp" width="100%" alt="I asked GPT-6 Astra to make a Parqués game"></a><br>
+<b><a href="https://x.com/ninjaswebcom/status/2096277340418458014">I asked GPT-6 Astra to make a Parqués game</a></b><br>
+<sub>@ninjaswebcom · GPT-6 Astra · <a href="https://x.com/ninjaswebcom/status/2096277340418458014">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to make a Parqués game</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-make-a-parqu-s-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-make-a-parqu-s-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arrakis_ai/status/2097124880999481639"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-f1-game-481639/poster-aa4954bc3696.webp" width="100%" alt="I asked GPT-6 Astra to make me an F1 game."></a><br>
+<b><a href="https://x.com/arrakis_ai/status/2097124880999481639">I asked GPT-6 Astra to make me an F1 game.</a></b><br>
+<sub>@arrakis_ai · GPT-6 Astra · <a href="https://x.com/arrakis_ai/status/2097124880999481639">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to make me an F1 game.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-make-me-an-f1-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-make-me-an-f1-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/StackedTimes/status/2096533017556594954"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-make-an-ultra-realistic-zombie-594954/poster-f446371993ef.webp" width="100%" alt="I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game…"></a><br>
+<b><a href="https://x.com/StackedTimes/status/2096533017556594954">I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game…</a></b><br>
+<sub>@StackedTimes · GPT-6 Astra · <a href="https://x.com/StackedTimes/status/2096533017556594954">▶ X Post</a></sub><br>
+<sub>I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game and this is all th</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-openai-gpt-6-astra-to-make-an-ultra-real"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-openai-gpt-6-astra-to-make-an-ultra-real.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JHereM/status/2097064964859035759"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-to-gpt-6-astra-build-a-racing-game-inspired-on-035759/poster-ccd60a11f4ad.webp" width="100%" alt="I asked to GPT-6 Astra build a racing game inspired on Slingshot Racing, and…"></a><br>
+<b><a href="https://x.com/JHereM/status/2097064964859035759">I asked to GPT-6 Astra build a racing game inspired on Slingshot Racing, and…</a></b><br>
+<sub>@JHereM · GPT-6 Astra · <a href="https://x.com/JHereM/status/2097064964859035759">▶ X Post</a></sub><br>
+<sub>I asked to GPT-6 Astra build a racing game inspired on Slingshot Racing, and this was the result</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-to-gpt-6-astra-build-a-racing-game-inspi"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-to-gpt-6-astra-build-a-racing-game-inspi.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/codestantine/status/2095598327115260368"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-flight-sim-where-i-can-fly-over-tbilisi-and-260368/poster-3f5e5d769e19.webp" width="100%" alt="I built this flight sim where I can fly over Tbilisi, and 95% of this game wa…"></a><br>
+<b><a href="https://x.com/codestantine/status/2095598327115260368">I built this flight sim where I can fly over Tbilisi, and 95% of this game wa…</a></b><br>
+<sub>@codestantine · GPT-6 Astra · <a href="https://x.com/codestantine/status/2095598327115260368">▶ X Post</a></sub><br>
+<sub>I built this flight sim where I can fly over Tbilisi, and 95% of this game was built in a SINGLE</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-built-this-flight-sim-where-i-can-fly-over-tbi"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-built-this-flight-sim-where-i-can-fly-over-tbi.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gugufinalboss/status/2096137313495478475"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-zombie-survivor-style-game-with-endless-weapon-combinations-using-478475/poster-bf15d4a33be9.webp" width="100%" alt="I built this zombie survivor style game with endless weapon combinations usin…"></a><br>
+<b><a href="https://x.com/gugufinalboss/status/2096137313495478475">I built this zombie survivor style game with endless weapon combinations usin…</a></b><br>
+<sub>@gugufinalboss · GPT-6 Astra · <a href="https://x.com/gugufinalboss/status/2096137313495478475">▶ X Post</a></sub><br>
+<sub>I built this zombie survivor style game with endless weapon combinations using GPT6 Astra in jus</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-built-this-zombie-survivor-style-game-with-end"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-built-this-zombie-survivor-style-game-with-end.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/made_by_hossein/status/2096454262817534111"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-build-a-playable-3d-persepolis-534111/poster-031e98c0aba8.webp" width="100%" alt="I gave GPT-6 Astra one prompt: build a playable 3D Persepolis."></a><br>
+<b><a href="https://x.com/made_by_hossein/status/2096454262817534111">I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.</a></b><br>
+<sub>@made_by_hossein · GPT-6 Astra · <a href="https://x.com/made_by_hossein/status/2096454262817534111">▶ X Post</a></sub><br>
+<sub>I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-gave-gpt-6-astra-one-prompt-build-a-playable-3"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-gave-gpt-6-astra-one-prompt-build-a-playable-3.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arthurdisper/status/2096019292433404400"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-404400/poster-d1490ca0d8b6.webp" width="100%" alt="i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build…"></a><br>
+<b><a href="https://x.com/arthurdisper/status/2096019292433404400">i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build…</a></b><br>
+<sub>@arthurdisper · GPT-6 Astra · <a href="https://x.com/arthurdisper/status/2096019292433404400">▶ X Post</a></sub><br>
+<sub>i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a native macOS game</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-t"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-t.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Aryvyo/status/2095826582006874206"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-just-asked-gpt-6-astra-to-write-a-full-game-and-874206/image-3aa85584c37e.webp" width="100%" alt="I just asked gpt-6 astra to write a full game, and it made this all in one-sh…"></a><br>
+<b><a href="https://x.com/Aryvyo/status/2095826582006874206">I just asked gpt-6 astra to write a full game, and it made this all in one-sh…</a></b><br>
+<sub>@Aryvyo · GPT-6 Astra · <a href="https://x.com/Aryvyo/status/2095826582006874206">▶ X Post</a></sub><br>
+<sub>I just asked gpt-6 astra to write a full game, and it made this all in one-shot!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-just-asked-gpt-6-astra-to-write-a-full-game-an"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-just-asked-gpt-6-astra-to-write-a-full-game-an.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sleazer74/status/2097218512376811819"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-alien-stealth-game-inspired-by-games-like-splinter-cell-811819/poster-9945435cba1c.webp" width="100%" alt="I made an alien stealth game inspired by games like Splinter Cell, the Batman…"></a><br>
+<b><a href="https://x.com/sleazer74/status/2097218512376811819">I made an alien stealth game inspired by games like Splinter Cell, the Batman…</a></b><br>
+<sub>@sleazer74 · GPT-6 Astra · <a href="https://x.com/sleazer74/status/2097218512376811819">▶ X Post</a></sub><br>
+<sub>I made an alien stealth game inspired by games like Splinter Cell, the Batman: Arkham series, th</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-made-an-alien-stealth-game-inspired-by-games-l"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-made-an-alien-stealth-game-inspired-by-games-l.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2096791759166595130"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-start-a-completely-new-game-figure-everything-out-595130/poster-68e9bbc1ce83.webp" width="100%" alt="I told it to start a completely new game, figure everything out on its own, a…"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2096791759166595130">I told it to start a completely new game, figure everything out on its own, a…</a></b><br>
+<sub>@DeryaTR_ · GPT-6 Astra · <a href="https://x.com/DeryaTR_/status/2096791759166595130">▶ X Post</a></sub><br>
+<sub>I told it to start a completely new game, figure everything out on its own, and just play</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-told-it-to-start-a-completely-new-game-figure"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-told-it-to-start-a-completely-new-game-figure.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xCharlota/status/2096641816820957217"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-finally-build-the-nerdy-design-game-957217/poster-d5befd93efa6.webp" width="100%" alt="i used GPT-6 Astra to finally build the nerdy design game I always wanted to…"></a><br>
+<b><a href="https://x.com/0xCharlota/status/2096641816820957217">i used GPT-6 Astra to finally build the nerdy design game I always wanted to…</a></b><br>
+<sub>@0xCharlota · GPT-6 Astra · <a href="https://x.com/0xCharlota/status/2096641816820957217">▶ X Post</a></sub><br>
+<sub>i used GPT-6 Astra to finally build the nerdy design game I always wanted to play: match the col</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-used-gpt-6-astra-to-finally-build-the-nerdy-de"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-used-gpt-6-astra-to-finally-build-the-nerdy-de.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AGTPinsights/status/2096422381560476021"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ibrahim-says-he-simply-asked-astra-to-build-something-like-crossover-specifically-476021/image-afaef50dc7d1.webp" width="100%" alt="Ibrahim says he simply asked Astra to build something like CrossOver specific…"></a><br>
+<b><a href="https://x.com/AGTPinsights/status/2096422381560476021">Ibrahim says he simply asked Astra to build something like CrossOver specific…</a></b><br>
+<sub>@AGTPinsights · GPT-6 Astra · <a href="https://x.com/AGTPinsights/status/2096422381560476021">▶ X Post</a></sub><br>
+<sub>Ibrahim says he simply asked Astra to build something like CrossOver specifically to run AoE4 on</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-ibrahim-says-he-simply-asked-astra-to-build-some"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-ibrahim-says-he-simply-asked-astra-to-build-some.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VikiingAI/status/2095598026916049024"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/it-created-this-10v10-halo-multiplayer-game-in-one-prompt-049024/poster-6d6989bf30dd.webp" width="100%" alt="It Created this 10v10 Halo multiplayer game in one prompt"></a><br>
+<b><a href="https://x.com/VikiingAI/status/2095598026916049024">It Created this 10v10 Halo multiplayer game in one prompt</a></b><br>
+<sub>@VikiingAI · GPT-6 Astra · <a href="https://x.com/VikiingAI/status/2095598026916049024">▶ X Post</a></sub><br>
+<sub>It Created this 10v10 Halo multiplayer game in one prompt</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-it-created-this-10v10-halo-multiplayer-game-in-o"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-it-created-this-10v10-halo-multiplayer-game-in-o.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Reagent_Sparky/status/2097093863966122272"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/lukecb14-gpt-6-astra-just-made-a-destiny-3-game-in-one-122272/image-e6dbdfa95a24.webp" width="100%" alt="@LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt!"></a><br>
+<b><a href="https://x.com/Reagent_Sparky/status/2097093863966122272">@LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt!</a></b><br>
+<sub>@Reagent_Sparky · GPT-6 Astra · <a href="https://x.com/Reagent_Sparky/status/2097093863966122272">▶ X Post</a></sub><br>
+<sub>@LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt!</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-lukecb14-gpt-6-astra-just-made-a-destiny-3-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-lukecb14-gpt-6-astra-just-made-a-destiny-3-game.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/imoutoftokensFR/status/2096202083561054342"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-27-minutes-a-game-for-my-kid-054342/poster-d07441f85b47.webp" width="100%" alt="One prompt. 27 minutes. A game for my kid"></a><br>
+<b><a href="https://x.com/imoutoftokensFR/status/2096202083561054342">One prompt. 27 minutes. A game for my kid</a></b><br>
+<sub>@imoutoftokensFR · GPT-6 Astra · <a href="https://x.com/imoutoftokensFR/status/2096202083561054342">▶ X Post</a></sub><br>
+<sub>One prompt. 27 minutes. A game for my kid</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-one-prompt-27-minutes-a-game-for-my-kid"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-one-prompt-27-minutes-a-game-for-my-kid.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AnanyaK90791/status/2096392863496171825"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-an-entire-playable-game-171825/poster-7eda8bfb7f7e.webp" width="100%" alt="One prompt → an entire playable game? 🎮"></a><br>
+<b><a href="https://x.com/AnanyaK90791/status/2096392863496171825">One prompt → an entire playable game? 🎮</a></b><br>
+<sub>@AnanyaK90791 · GPT-6 Astra · <a href="https://x.com/AnanyaK90791/status/2096392863496171825">▶ X Post</a></sub><br>
+<sub>One prompt → an entire playable game? 🎮</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-one-prompt-an-entire-playable-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-one-prompt-an-entire-playable-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0x0SojalSec/status/2095642771193553000"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-gpt-6-astra-generated-a-complete-3d-underwater-exploration-game-553000/poster-28d2b878b123.webp" width="100%" alt="One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: s…"></a><br>
+<b><a href="https://x.com/0x0SojalSec/status/2095642771193553000">One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: s…</a></b><br>
+<sub>@0x0SojalSec · GPT-6 Astra · <a href="https://x.com/0x0SojalSec/status/2095642771193553000">▶ X Post</a></sub><br>
+<sub>One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swimming, ruins, obj</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-one-prompt-gpt-6-astra-generated-a-complete-3d-u"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-one-prompt-gpt-6-astra-generated-a-complete-3d-u.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/RoundtableSpace/status/2096421878931882002"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-high-reasoning-complete-and-playable-result-882002/poster-90f535465cba.webp" width="100%" alt="→ One shot, high reasoning, complete and playable result"></a><br>
+<b><a href="https://x.com/RoundtableSpace/status/2096421878931882002">→ One shot, high reasoning, complete and playable result</a></b><br>
+<sub>@RoundtableSpace · GPT-6 Astra · <a href="https://x.com/RoundtableSpace/status/2096421878931882002">▶ X Post</a></sub><br>
+<sub>→ One shot, high reasoning, complete and playable result</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-one-shot-high-reasoning-complete-and-playable-re"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-one-shot-high-reasoning-complete-and-playable-re.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/weijianzhang_/status/2096641728497275011"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-mini-world-game-with-gpt-6-astra-extra-high-on-275011/image-19d8802bfd75.webp" width="100%" alt="One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the pr…"></a><br>
+<b><a href="https://x.com/weijianzhang_/status/2096641728497275011">One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the pr…</a></b><br>
+<sub>@weijianzhang_ · GPT-6 Astra · <a href="https://x.com/weijianzhang_/status/2096641728497275011">▶ X Post</a></sub><br>
+<sub>One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the prompt</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-one-shot-mini-world-game-with-gpt-6-astra-extra"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-one-shot-mini-world-game-with-gpt-6-astra-extra.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sahilvermaai/status/2097005275404275996"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/type-one-prompt-get-a-multiplayer-open-world-game-you-can-actually-275996/poster-29de2ce43f81.webp" width="100%" alt="Type one prompt, get a multiplayer open-world game you can actually deploy."></a><br>
+<b><a href="https://x.com/sahilvermaai/status/2097005275404275996">Type one prompt, get a multiplayer open-world game you can actually deploy.</a></b><br>
+<sub>@sahilvermaai · GPT-6 Astra · <a href="https://x.com/sahilvermaai/status/2097005275404275996">▶ X Post</a></sub><br>
+<sub>Type one prompt, get a multiplayer open-world game you can actually deploy.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-type-one-prompt-get-a-multiplayer-open-world-gam"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-type-one-prompt-get-a-multiplayer-open-world-gam.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bytesworms/status/2096649912066650168"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-an-f1-game-with-online-multiplayer-make-the-models-in-blender-650168/image-2e66dbfd5d8b.webp" width="100%" alt="Build an F1 game with online multiplayer. Make the models in Blender"></a><br>
+<b><a href="https://x.com/bytesworms/status/2096649912066650168">Build an F1 game with online multiplayer. Make the models in Blender</a></b><br>
+<sub>@bytesworms · GPT-6 Astra · <a href="https://x.com/bytesworms/status/2096649912066650168">▶ X Post</a></sub><br>
+<sub>Build an F1 game with online multiplayer. Make the models in Blender</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-build-an-f1-game-with-online-multiplayer-make-th"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-build-an-f1-game-with-online-multiplayer-make-th.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jackzhj/status/2097216210433880370"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-with-https-t-co-aqgyszi3dy-unreal5-blender-one-shot-880370/poster-2fbce8e916c9.webp" width="100%" alt="GPT-6 Astra with + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in"></a><br>
+<b><a href="https://x.com/jackzhj/status/2097216210433880370">GPT-6 Astra with + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in</a></b><br>
+<sub>@jackzhj · GPT-6 Astra · <a href="https://x.com/jackzhj/status/2097216210433880370">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra with + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-with-unreal5-blender-one-shot-a-play"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-with-unreal5-blender-one-shot-a-play.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kayf2010/status/2096372028752240765"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-photo-of-the-houses-of-parliament-and-a-240765/image-c77041557d9b.webp" width="100%" alt="I gave it one photo of the Houses of Parliament and a simple prompt, and 10 m…"></a><br>
+<b><a href="https://x.com/kayf2010/status/2096372028752240765">I gave it one photo of the Houses of Parliament and a simple prompt, and 10 m…</a></b><br>
+<sub>@kayf2010 · GPT-6 Astra · <a href="https://x.com/kayf2010/status/2096372028752240765">▶ X Post</a></sub><br>
+<sub>I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minutes later it pro</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-gave-it-one-photo-of-the-houses-of-parliament"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-gave-it-one-photo-of-the-houses-of-parliament.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Nozelcode/status/2097006404582457627"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-myself-a-simple-challenge-take-an-ai-built-clay-model-457627/poster-dfa99ef33c14.webp" width="100%" alt="I gave myself a simple challenge: take an AI-built clay model and turn it int…"></a><br>
+<b><a href="https://x.com/Nozelcode/status/2097006404582457627">I gave myself a simple challenge: take an AI-built clay model and turn it int…</a></b><br>
+<sub>@Nozelcode · GPT-6 Astra · <a href="https://x.com/Nozelcode/status/2097006404582457627">▶ X Post</a></sub><br>
+<sub>I gave myself a simple challenge: take an AI-built clay model and turn it into finished footage.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-gave-myself-a-simple-challenge-take-an-ai-buil"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-gave-myself-a-simple-challenge-take-an-ai-buil.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/berman_to/status/2097071876015071676"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-toronto-s-nathan-phillips-square-and-made-a-bmx-game-071676/poster-5f1da4663104.webp" width="100%" alt="I recreated Toronto's Nathan Phillips Square and made a BMX game in it using…"></a><br>
+<b><a href="https://x.com/berman_to/status/2097071876015071676">I recreated Toronto's Nathan Phillips Square and made a BMX game in it using…</a></b><br>
+<sub>@berman_to · GPT-6 Astra · <a href="https://x.com/berman_to/status/2097071876015071676">▶ X Post</a></sub><br>
+<sub>I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT 6 Astra + Blender</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-recreated-toronto-s-nathan-phillips-square-and"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-recreated-toronto-s-nathan-phillips-square-and.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_simonsmith/status/2096766465730847059"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/use-the-blender-mcp-to-make-a-lego-minifig-version-of-donald-847059/poster-cb8eb022f18f.webp" width="100%" alt="Use the Blender MCP to make a LEGO minifig version of Donald Trump that I can…"></a><br>
+<b><a href="https://x.com/_simonsmith/status/2096766465730847059">Use the Blender MCP to make a LEGO minifig version of Donald Trump that I can…</a></b><br>
+<sub>@_simonsmith · GPT-6 Astra · <a href="https://x.com/_simonsmith/status/2096766465730847059">▶ X Post</a></sub><br>
+<sub>Use the Blender MCP to make a LEGO minifig version of Donald Trump that I can use as a game asse</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-use-the-blender-mcp-to-make-a-lego-minifig-versi"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-use-the-blender-mcp-to-make-a-lego-minifig-versi.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2096062355692048605"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-with-blender-i-just-made-something-that-made-048605/poster-946a6367b8de.webp" width="100%" alt="Using GPT-6 Astra with Blender, I just made something that made me very emoti…"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2096062355692048605">Using GPT-6 Astra with Blender, I just made something that made me very emoti…</a></b><br>
+<sub>@DeryaTR_ · GPT-6 Astra · <a href="https://x.com/DeryaTR_/status/2096062355692048605">▶ X Post</a></sub><br>
+<sub>Using GPT-6 Astra with Blender, I just made something that made me very emotional: a Mac app sim</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-using-gpt-6-astra-with-blender-i-just-made-somet"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-using-gpt-6-astra-with-blender-i-just-made-somet.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/higgsfield_ai/status/2097194685957877787"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-explain-aerodynamics-of-a-racing-car-877787/poster-f253102fc866.webp" width="100%" alt="We asked GPT-6 Astra to explain 'aerodynamics' of a racing car."></a><br>
+<b><a href="https://x.com/higgsfield_ai/status/2097194685957877787">We asked GPT-6 Astra to explain 'aerodynamics' of a racing car.</a></b><br>
+<sub>@higgsfield_ai · GPT-6 Astra · <a href="https://x.com/higgsfield_ai/status/2097194685957877787">▶ X Post</a></sub><br>
+<sub>We asked GPT-6 Astra to explain 'aerodynamics' of a racing car.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-we-asked-gpt-6-astra-to-explain-aerodynamics-of"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-we-asked-gpt-6-astra-to-explain-aerodynamics-of.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeRonin_/status/2096567918859354155"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/poster-89bd3b9075e3.webp" width="100%" alt="everyone is using GPT-6 Astra to make games... i had it build me a robot prot…"></a><br>
+<b><a href="https://x.com/DeRonin_/status/2096567918859354155">everyone is using GPT-6 Astra to make games... i had it build me a robot prot…</a></b><br>
+<sub>@DeRonin_ · GPT-6 Astra · <a href="https://x.com/DeRonin_/status/2096567918859354155">▶ X Post</a></sub><br>
+<sub>everyone is using GPT-6 Astra to make games... i had it build me a robot prototyper</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-everyone-is-using-gpt-6-astra-to-make-games-i-ha"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-everyone-is-using-gpt-6-astra-to-make-games-i-ha.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pankajkumar_dev/status/2096795601828536826"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/poster-d3efcacb8d84.webp" width="100%" alt="Asked GPT-6 Astra to build The City Above in Three.js."></a><br>
+<b><a href="https://x.com/pankajkumar_dev/status/2096795601828536826">Asked GPT-6 Astra to build The City Above in Three.js.</a></b><br>
+<sub>@pankajkumar_dev · GPT-6 Astra · <a href="https://x.com/pankajkumar_dev/status/2096795601828536826">▶ X Post</a></sub><br>
+<sub>Asked GPT-6 Astra to build The City Above in Three.js.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-asked-gpt-6-astra-to-build-the-city-above-in-thr"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-asked-gpt-6-astra-to-build-the-city-above-in-thr.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rimtoln/status/2096937327645929938"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/poster-6330a30bfe7b.webp" width="100%" alt="ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY."></a><br>
+<b><a href="https://x.com/rimtoln/status/2096937327645929938">ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.</a></b><br>
+<sub>@rimtoln · GPT-6 Astra · <a href="https://x.com/rimtoln/status/2096937327645929938">▶ X Post</a></sub><br>
+<sub>ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-astra-writes-the-game-higgsfield-dresses-it-you"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-astra-writes-the-game-higgsfield-dresses-it-you.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AndrewWalko/status/2095987508475834641"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/poster-c31bc1cfb314.webp" width="100%" alt="Build a new 3D city scene for me. I want several type of buildings (diff heig…"></a><br>
+<b><a href="https://x.com/AndrewWalko/status/2095987508475834641">Build a new 3D city scene for me. I want several type of buildings (diff heig…</a></b><br>
+<sub>@AndrewWalko · GPT-6 Astra · <a href="https://x.com/AndrewWalko/status/2095987508475834641">▶ X Post</a></sub><br>
+<sub>Build a new 3D city scene for me. I want several type of buildings (diff heights) and cars there</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-build-a-new-3d-city-scene-for-me-i-want-several"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-build-a-new-3d-city-scene-for-me-i-want-several.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AiBattle_/status/2096056285896536086"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086/image-9d273ba9580a.webp" width="100%" alt="Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical…"></a><br>
+<b><a href="https://x.com/AiBattle_/status/2096056285896536086">Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical…</a></b><br>
+<sub>@AiBattle_ · GPT-6 Astra · <a href="https://x.com/AiBattle_/status/2096056285896536086">▶ X Post</a></sub><br>
+<sub>Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-create-a-visually-spectacular-highly-polished-3d"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-create-a-visually-spectacular-highly-polished-3d.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Nin19536/status/2097163153276796943"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/poster-ecdb7271beb2.webp" width="100%" alt="我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。"></a><br>
+<b><a href="https://x.com/Nin19536/status/2097163153276796943">我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。</a></b><br>
+<sub>@Nin19536 · GPT-6 Astra · <a href="https://x.com/Nin19536/status/2097163153276796943">▶ X Post</a></sub><br>
+<sub>我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jaykhan/status/2096775247328608401"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-truly-insane-608401/poster-4e47177f95a6.webp" width="100%" alt="GPT-6 Astra is truly insane"></a><br>
+<b><a href="https://x.com/jaykhan/status/2096775247328608401">GPT-6 Astra is truly insane</a></b><br>
+<sub>@jaykhan · GPT-6 Astra · <a href="https://x.com/jaykhan/status/2096775247328608401">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra is truly insane</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-truly-insane"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-truly-insane.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/suleymandolaev/status/2097059667931172965"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-unreal-i-modeled-my-apartment-and-made-it-172965/image-3e517b7e4630.webp" width="100%" alt="GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game"></a><br>
+<b><a href="https://x.com/suleymandolaev/status/2097059667931172965">GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game</a></b><br>
+<sub>@suleymandolaev · GPT-6 Astra · <a href="https://x.com/suleymandolaev/status/2097059667931172965">▶ X Post</a></sub><br>
+<sub>GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-unreal-i-modeled-my-apartment-and"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-unreal-i-modeled-my-apartment-and.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AGTPinsights/status/2096067071670972566"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hakm-built-an-attack-on-titan-game-tim-jayas-built-a-colossus-972566/image-6944458c20ef.webp" width="100%" alt="Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, a…"></a><br>
+<b><a href="https://x.com/AGTPinsights/status/2096067071670972566">Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, a…</a></b><br>
+<sub>@AGTPinsights · GPT-6 Astra · <a href="https://x.com/AGTPinsights/status/2096067071670972566">▶ X Post</a></sub><br>
+<sub>Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and Aniket J used As</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-hakm-built-an-attack-on-titan-game-tim-jayas-bui"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-hakm-built-an-attack-on-titan-game-tim-jayas-bui.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/oddjolt/status/2096499208845197445"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-goku-in-blender-and-bring-197445/poster-455f1d210250.webp" width="100%" alt="I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡"></a><br>
+<b><a href="https://x.com/oddjolt/status/2096499208845197445">I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡</a></b><br>
+<sub>@oddjolt · GPT-6 Astra · <a href="https://x.com/oddjolt/status/2096499208845197445">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-build-goku-in-blender-and"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-build-goku-in-blender-and.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/emmanuelguillo/status/2096265936294584788"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-les-invalides-in-paris-using-584788/poster-1d9bc4d6e70c.webp" width="100%" alt="I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then br…"></a><br>
+<b><a href="https://x.com/emmanuelguillo/status/2096265936294584788">I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then br…</a></b><br>
+<sub>@emmanuelguillo · GPT-6 Astra · <a href="https://x.com/emmanuelguillo/status/2096265936294584788">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring it into Unreal</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-recreate-les-invalides-in"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-recreate-les-invalides-in.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pallavmac/status/2097016391903657991"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-it-to-render-a-lightcycle-battle-from-tron-legacy-in-657991/poster-8f3edbb33da7.webp" width="100%" alt="I asked it to render a lightcycle battle from Tron Legacy in Blender"></a><br>
+<b><a href="https://x.com/pallavmac/status/2097016391903657991">I asked it to render a lightcycle battle from Tron Legacy in Blender</a></b><br>
+<sub>@pallavmac · GPT-6 Astra · <a href="https://x.com/pallavmac/status/2097016391903657991">▶ X Post</a></sub><br>
+<sub>I asked it to render a lightcycle battle from Tron Legacy in Blender</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-it-to-render-a-lightcycle-battle-from-tr"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-it-to-render-a-lightcycle-battle-from-tr.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sir_franco_/status/2096793896906830124"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-that-i-was-working-on-a-train-830124/image-358cd272a891.webp" width="100%" alt="I told GPT-6 Astra that I was working on a train video game in Unreal Engine…"></a><br>
+<b><a href="https://x.com/sir_franco_/status/2096793896906830124">I told GPT-6 Astra that I was working on a train video game in Unreal Engine…</a></b><br>
+<sub>@sir_franco_ · GPT-6 Astra · <a href="https://x.com/sir_franco_/status/2096793896906830124">▶ X Post</a></sub><br>
+<sub>I told GPT-6 Astra that I was working on a train video game in Unreal Engine and needed it to cr</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-told-gpt-6-astra-that-i-was-working-on-a-train"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-told-gpt-6-astra-that-i-was-working-on-a-train.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DarioVillescass/status/2097175638012539085"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-turn-photos-videos-into-a-blender-539085/poster-808398d80350.webp" width="100%" alt="I used GPT-6 Astra to turn photos + videos into a Blender layout for the tire…"></a><br>
+<b><a href="https://x.com/DarioVillescass/status/2097175638012539085">I used GPT-6 Astra to turn photos + videos into a Blender layout for the tire…</a></b><br>
+<sub>@DarioVillescass · GPT-6 Astra · <a href="https://x.com/DarioVillescass/status/2097175638012539085">▶ X Post</a></sub><br>
+<sub>I used GPT-6 Astra to turn photos + videos into a Blender layout for the tire shop my dad and I</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-used-gpt-6-astra-to-turn-photos-videos-into-a"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-used-gpt-6-astra-to-turn-photos-videos-into-a.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/adamlyttleapps/status/2096558995494543454"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-ve-had-a-bunch-of-people-ask-me-how-i-made-543454/image-248c6326df69.webp" width="100%" alt="I've had a bunch of people ask me how I made this"></a><br>
+<b><a href="https://x.com/adamlyttleapps/status/2096558995494543454">I've had a bunch of people ask me how I made this</a></b><br>
+<sub>@adamlyttleapps · GPT-6 Astra · <a href="https://x.com/adamlyttleapps/status/2096558995494543454">▶ X Post</a></sub><br>
+<sub>I've had a bunch of people ask me how I made this</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-ve-had-a-bunch-of-people-ask-me-how-i-made-thi"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-ve-had-a-bunch-of-people-ask-me-how-i-made-thi.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rewind02/status/2096660367489298509"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-built-this-entire-3d-city-scene-in-unity-with-one-prompt-298509/poster-76f161510b4b.webp" width="100%" alt="someone built this entire 3D city scene in Unity with one prompt to GPT-6 Ast…"></a><br>
+<b><a href="https://x.com/rewind02/status/2096660367489298509">someone built this entire 3D city scene in Unity with one prompt to GPT-6 Ast…</a></b><br>
+<sub>@rewind02 · GPT-6 Astra · <a href="https://x.com/rewind02/status/2096660367489298509">▶ X Post</a></sub><br>
+<sub>someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-someone-built-this-entire-3d-city-scene-in-unity"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-someone-built-this-entire-3d-city-scene-in-unity.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/givros/status/2096219700879331665"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/poster-d1c280380f15.webp" width="100%" alt="Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create…"></a><br>
+<b><a href="https://x.com/givros/status/2096219700879331665">Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create…</a></b><br>
+<sub>@givros · GPT-6 Astra · <a href="https://x.com/givros/status/2096219700879331665">▶ X Post</a></sub><br>
+<sub>Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create cohesive, detailed</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-build-a-finished-polished-kart-racer-in-roblox-s"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-build-a-finished-polished-kart-racer-in-roblox-s.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MargiShah_18/status/2096757175389483230"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/poster-e618c35140b5.webp" width="100%" alt="Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt."></a><br>
+<b><a href="https://x.com/MargiShah_18/status/2096757175389483230">Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.</a></b><br>
+<sub>@MargiShah_18 · GPT-6 Astra · <a href="https://x.com/MargiShah_18/status/2096757175389483230">▶ X Post</a></sub><br>
+<sub>Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-can-t-believe-gpt-6-astra-made-this-game-in-10-m"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-can-t-believe-gpt-6-astra-made-this-game-in-10-m.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yume_arasaki/status/2096040448477515874"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/poster-7167219dd34e.webp" width="100%" alt="Create a single-file HTML simulation of abiogenesis and evolution — life emer…"></a><br>
+<b><a href="https://x.com/yume_arasaki/status/2096040448477515874">Create a single-file HTML simulation of abiogenesis and evolution — life emer…</a></b><br>
+<sub>@yume_arasaki · GPT-6 Astra · <a href="https://x.com/yume_arasaki/status/2096040448477515874">▶ X Post</a></sub><br>
+<sub>Create a single-file HTML simulation of abiogenesis and evolution — life emerging from a primord</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-create-a-single-file-html-simulation-of-abiogene"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-create-a-single-file-html-simulation-of-abiogene.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/naveedullah600/status/2095809708712198478"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/poster-27f9d325d9bf.webp" width="100%" alt="GPT-6 Astra built a playable 3D game from one prompt."></a><br>
+<b><a href="https://x.com/naveedullah600/status/2095809708712198478">GPT-6 Astra built a playable 3D game from one prompt.</a></b><br>
+<sub>@naveedullah600 · GPT-6 Astra · <a href="https://x.com/naveedullah600/status/2095809708712198478">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra built a playable 3D game from one prompt.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-built-a-playable-3d-game-from-one-pr"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-built-a-playable-3d-game-from-one-pr.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/timourxyz/status/2096379521926840339"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/poster-8caffc6a68cf.webp" width="100%" alt="GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs an…"></a><br>
+<b><a href="https://x.com/timourxyz/status/2096379521926840339">GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs an…</a></b><br>
+<sub>@timourxyz · GPT-6 Astra · <a href="https://x.com/timourxyz/status/2096379521926840339">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and quests.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-is-bonkers-it-made-a-fully-playable"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-is-bonkers-it-made-a-fully-playable.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielgdutra/status/2096713342731600240"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/poster-f2363af34923.webp" width="100%" alt="GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt"></a><br>
+<b><a href="https://x.com/gabrielgdutra/status/2096713342731600240">GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt</a></b><br>
+<sub>@gabrielgdutra · GPT-6 Astra · <a href="https://x.com/gabrielgdutra/status/2096713342731600240">▶ X Post</a></sub><br>
+<sub>GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-just-built-a-playable-pok-mon-tibia"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-just-built-a-playable-pok-mon-tibia.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zeuuss_01/status/2096337879173591171"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/poster-aa1fce33273b.webp" width="100%" alt="GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES."></a><br>
+<b><a href="https://x.com/zeuuss_01/status/2096337879173591171">GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.</a></b><br>
+<sub>@zeuuss_01 · GPT-6 Astra · <a href="https://x.com/zeuuss_01/status/2096337879173591171">▶ X Post</a></sub><br>
+<sub>GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-one-shotted-this-game-in-43-minutes"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-one-shotted-this-game-in-43-minutes.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zeuuss_01/status/2097004192627933279"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-robot-game-933279/poster-9d8e10501b26.webp" width="100%" alt="GPT-6 ASTRA ONE-SHOTTED THIS ROBOT GAME"></a><br>
+<b><a href="https://x.com/zeuuss_01/status/2097004192627933279">GPT-6 ASTRA ONE-SHOTTED THIS ROBOT GAME</a></b><br>
+<sub>@zeuuss_01 · GPT-6 Astra · <a href="https://x.com/zeuuss_01/status/2097004192627933279">▶ X Post</a></sub><br>
+<sub>GPT-6 ASTRA ONE-SHOTTED THIS ROBOT GAME</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-one-shotted-this-robot-game"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-one-shotted-this-robot-game.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/adxtyahq/status/2096236137266512181"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/poster-8005a1b84096.webp" width="100%" alt="GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭"></a><br>
+<b><a href="https://x.com/adxtyahq/status/2096236137266512181">GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭</a></b><br>
+<sub>@adxtyahq · GPT-6 Astra · <a href="https://x.com/adxtyahq/status/2096236137266512181">▶ X Post</a></sub><br>
+<sub>GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-struggles-with-a-flight-simulator"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-gpt-6-astra-struggles-with-a-flight-simulator.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DemetriusZhomir/status/2096723280186986744"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/poster-78c738c49300.webp" width="100%" alt="HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And…"></a><br>
+<b><a href="https://x.com/DemetriusZhomir/status/2096723280186986744">HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And…</a></b><br>
+<sub>@DemetriusZhomir · GPT-6 Astra · <a href="https://x.com/DemetriusZhomir/status/2096723280186986744">▶ X Post</a></sub><br>
+<sub>HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And here's the result</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/yusucase/status/2097144156506525952"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/poster-5dcc1a17b27f.webp" width="100%" alt="I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a…"></a><br>
+<b><a href="https://x.com/yusucase/status/2097144156506525952">I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a…</a></b><br>
+<sub>@yusucase · GPT-6 Astra · <a href="https://x.com/yusucase/status/2097144156506525952">▶ X Post</a></sub><br>
+<sub>I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-codex-gpt-6-astra-to-make-a-3d-version-o"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-codex-gpt-6-astra-to-make-a-3d-version-o.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AVachaspat92841/status/2096156244180664627"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/poster-09dab5911806.webp" width="100%" alt="I asked GPT-6 Astra to build a game where I'm a fish."></a><br>
+<b><a href="https://x.com/AVachaspat92841/status/2096156244180664627">I asked GPT-6 Astra to build a game where I'm a fish.</a></b><br>
+<sub>@AVachaspat92841 · GPT-6 Astra · <a href="https://x.com/AVachaspat92841/status/2096156244180664627">▶ X Post</a></sub><br>
+<sub>I asked GPT-6 Astra to build a game where I'm a fish.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-asked-gpt-6-astra-to-build-a-game-where-i-m-a"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-asked-gpt-6-astra-to-build-a-game-where-i-m-a.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/thomasunise/status/2097121832159609145"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145/poster-5854c1f91585.webp" width="100%" alt="I jumped on the bandwagon for making a GPT-6 Astra game using three.JS"></a><br>
+<b><a href="https://x.com/thomasunise/status/2097121832159609145">I jumped on the bandwagon for making a GPT-6 Astra game using three.JS</a></b><br>
+<sub>@thomasunise · GPT-6 Astra · <a href="https://x.com/thomasunise/status/2097121832159609145">▶ X Post</a></sub><br>
+<sub>I jumped on the bandwagon for making a GPT-6 Astra game using three.JS</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-jumped-on-the-bandwagon-for-making-a-gpt-6-ast"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-jumped-on-the-bandwagon-for-making-a-gpt-6-ast.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/captainvacuum/status/2096073167127412890"><img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890/image-bb32c65912cc.webp" width="100%" alt="I told GPT 6 Astra to create a game in a 3D world using my custom Rust game l…"></a><br>
+<b><a href="https://x.com/captainvacuum/status/2096073167127412890">I told GPT 6 Astra to create a game in a 3D world using my custom Rust game l…</a></b><br>
+<sub>@captainvacuum · GPT-6 Astra · <a href="https://x.com/captainvacuum/status/2096073167127412890">▶ X Post</a></sub><br>
+<sub>I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-told-gpt-6-astra-to-create-a-game-in-a-3d-worl"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/astra-i-told-gpt-6-astra-to-create-a-game-in-a-3d-worl.md">MD</a></sub>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-### Gemini 4 Neon / Carbon Games (12) — [Run via BeatAPI](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
+### Gemini 4 Neon / Carbon / Argon Games (33) — [Run via BeatAPI](https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123178088439959750"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123178088439959750.webp" width="100%" alt="An endless expressionist world art game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123178088439959750">An endless expressionist world art game</a></b><br>
-<sub>@GeokenAI · ♥ 75 · Gemini 4 Neon / Carbon · <a href="https://x.com/GeokenAI/status/2123178088439959750">▶ X Post</a></sub><br>
-<sub>Take a break from scrolling and try this chill JavaScript art…</sub><br>
-<sub><a href="./prompts/gemini-4-2123178088439959750.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123189427249742292"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123189427249742292.webp" width="100%" alt="A game test demonstration"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123189427249742292">A game test demonstration</a></b><br>
-<sub>@AdamHoltererer · ♥ 22 · Gemini 4 Neon / Carbon · <a href="https://x.com/AdamHoltererer/status/2123189427249742292">▶ X Post</a></sub><br>
-<sub>Gemini 4 Neon: Game Test</sub><br>
-<sub><a href="./prompts/gemini-4-2123189427249742292.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123169783038235033"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123169783038235033.webp" width="100%" alt="Platformer game flipping between Sol and Luna"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123169783038235033">Platformer game flipping between Sol and Luna</a></b><br>
-<sub>@OzanTRAI · ♥ 19 · Gemini 4 Neon / Carbon · <a href="https://x.com/OzanTRAI/status/2123169783038235033">▶ X Post</a></sub><br>
-<sub>Tested Gemini 4 Neon by asking it to build a game. It made…</sub><br>
-<sub><a href="./prompts/gemini-4-2123169783038235033.md"><b>✨ 無料プロンプト</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125157673448677586"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125157673448677586.webp" width="100%" alt="A futuristic six-wheel armored monster truck with physics"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125157673448677586">A futuristic six-wheel armored monster truck with physics</a></b><br>
+<a href="https://x.com/thebuggeddev/status/2125157673448677586"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125157673448677586.webp" width="100%" alt="A futuristic six-wheel armored monster truck with physics"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2125157673448677586">A futuristic six-wheel armored monster truck with physics</a></b><br>
 <sub>@thebuggeddev · ♥ 2.1k · Gemini 4 Neon / Carbon · <a href="https://x.com/thebuggeddev/status/2125157673448677586">▶ X Post</a></sub><br>
 <sub>I put Gemini 4 Neon through one of the hardest 3D engineering…</sub><br>
-<sub><a href="./prompts/gemini-4-2125157673448677586.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125157673448677586"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2125157673448677586.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126145225965863286"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2126145225965863286.webp" width="100%" alt="Game spell visual effects in Three.js"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126145225965863286">Game spell visual effects in Three.js</a></b><br>
+<a href="https://x.com/majidmanzarpour/status/2126145225965863286"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2126145225965863286.webp" width="100%" alt="Game spell visual effects in Three.js"></a><br>
+<b><a href="https://x.com/majidmanzarpour/status/2126145225965863286">Game spell visual effects in Three.js</a></b><br>
 <sub>@majidmanzarpour · ♥ 1.6k · Gemini 4 Neon / Carbon · <a href="https://x.com/majidmanzarpour/status/2126145225965863286">▶ X Post</a></sub><br>
 <sub>can Gemini 4 Neon cook game VFX in @threejs? let's try 20…</sub><br>
-<sub><a href="./prompts/gemini-4-2126145225965863286.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126145225965863286"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2126145225965863286.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125001629850345678"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125001629850345678.webp" width="100%" alt="A shader rendered game in HTML"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125001629850345678">A shader rendered game in HTML</a></b><br>
+<a href="https://x.com/kevin_t_ngo/status/2125001629850345678"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125001629850345678.webp" width="100%" alt="A shader rendered game in HTML"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2125001629850345678">A shader rendered game in HTML</a></b><br>
 <sub>@kevin_t_ngo · ♥ 603 · Gemini 4 Neon / Carbon · <a href="https://x.com/kevin_t_ngo/status/2125001629850345678">▶ X Post</a></sub><br>
 <sub>Shader-rendered game in a 100KB HTML file, playable in the…</sub><br>
-<sub><a href="./prompts/gemini-4-2125001629850345678.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125001629850345678"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2125001629850345678.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125706215699460335"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125706215699460335.webp" width="100%" alt="A tower defense game playable in browser"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125706215699460335">A tower defense game playable in browser</a></b><br>
+<a href="https://x.com/kevin_t_ngo/status/2125706215699460335"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125706215699460335.webp" width="100%" alt="A tower defense game playable in browser"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2125706215699460335">A tower defense game playable in browser</a></b><br>
 <sub>@kevin_t_ngo · ♥ 594 · Gemini 4 Neon / Carbon · <a href="https://x.com/kevin_t_ngo/status/2125706215699460335">▶ X Post</a></sub><br>
 <sub>I asked Gemini 4 Neon to make a tower defense game, playable in…</sub><br>
-<sub><a href="./prompts/gemini-4-2125706215699460335.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125706215699460335"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2125706215699460335.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125938305430688004"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125938305430688004.webp" width="100%" alt="A frog delivery game in Three.js"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125938305430688004">A frog delivery game in Three.js</a></b><br>
+<a href="https://x.com/chirovisuals/status/2125938305430688004"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125938305430688004.webp" width="100%" alt="A frog delivery game in Three.js"></a><br>
+<b><a href="https://x.com/chirovisuals/status/2125938305430688004">A frog delivery game in Three.js</a></b><br>
 <sub>@chirovisuals · ♥ 543 · Gemini 4 Neon / Carbon · <a href="https://x.com/chirovisuals/status/2125938305430688004">▶ X Post</a></sub><br>
 <sub>I decided to take a break and leave Gemini 4 Neon cooking a…</sub><br>
-<sub><a href="./prompts/gemini-4-2125938305430688004.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125938305430688004"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2125938305430688004.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126186809902440836"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2126186809902440836.webp" width="100%" alt="Progression clip for a Dragon Ball fan game"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126186809902440836">Progression clip for a Dragon Ball fan game</a></b><br>
+<a href="https://x.com/aniketjart/status/2126186809902440836"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2126186809902440836.webp" width="100%" alt="Progression clip for a Dragon Ball fan game"></a><br>
+<b><a href="https://x.com/aniketjart/status/2126186809902440836">Progression clip for a Dragon Ball fan game</a></b><br>
 <sub>@aniketjart · ♥ 514 · Gemini 4 Neon / Carbon · <a href="https://x.com/aniketjart/status/2126186809902440836">▶ X Post</a></sub><br>
 <sub>Progression clip for my Dragon Ball: Red Ribbon fan game. Asked…</sub><br>
-<sub><a href="./prompts/gemini-4-2126186809902440836.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2126186809902440836"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2126186809902440836.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123226306351661099"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123226306351661099.webp" width="100%" alt="Fantasy voxel castle scene"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123226306351661099">Fantasy voxel castle scene</a></b><br>
+<a href="https://x.com/Lentils80/status/2123226306351661099"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123226306351661099.webp" width="100%" alt="Fantasy voxel castle scene"></a><br>
+<b><a href="https://x.com/Lentils80/status/2123226306351661099">Fantasy voxel castle scene</a></b><br>
 <sub>@Lentils80 · ♥ 190 · Gemini 4 Neon / Carbon · <a href="https://x.com/Lentils80/status/2123226306351661099">▶ X Post</a></sub><br>
 <sub>Fantasy castle voxel by Gemini 4 Neon using xhigh thinking…</sub><br>
-<sub><a href="./prompts/gemini-4-2123226306351661099.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123226306351661099"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2123226306351661099.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2124568183902449764"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2124568183902449764.webp" width="100%" alt="First-person mystery game set in Golden Gai"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2124568183902449764">First-person mystery game set in Golden Gai</a></b><br>
+<a href="https://x.com/venturetwins/status/2124568183902449764"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2124568183902449764.webp" width="100%" alt="First-person mystery game set in Golden Gai"></a><br>
+<b><a href="https://x.com/venturetwins/status/2124568183902449764">First-person mystery game set in Golden Gai</a></b><br>
 <sub>@venturetwins · ♥ 164 · Gemini 4 Neon / Carbon · <a href="https://x.com/venturetwins/status/2124568183902449764">▶ X Post</a></sub><br>
 <sub>Gemini 4 Neon is a really impressive model. We made a…</sub><br>
-<sub><a href="./prompts/gemini-4-2124568183902449764.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2124568183902449764"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2124568183902449764.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125895935184240784"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125895935184240784.webp" width="100%" alt="A monochrome exploration game beneath a black hole"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125895935184240784">A monochrome exploration game beneath a black hole</a></b><br>
+<a href="https://x.com/sonuv_dev/status/2125895935184240784"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2125895935184240784.webp" width="100%" alt="A monochrome exploration game beneath a black hole"></a><br>
+<b><a href="https://x.com/sonuv_dev/status/2125895935184240784">A monochrome exploration game beneath a black hole</a></b><br>
 <sub>@sonuv_dev · ♥ 118 · Gemini 4 Neon / Carbon · <a href="https://x.com/sonuv_dev/status/2125895935184240784">▶ X Post</a></sub><br>
 <sub>Gemini 4 Neon built an entire explorable world beneath a black…</sub><br>
-<sub><a href="./prompts/gemini-4-2125895935184240784.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2125895935184240784"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2125895935184240784.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GeokenAI/status/2123178088439959750"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123178088439959750.webp" width="100%" alt="An endless expressionist world art game"></a><br>
+<b><a href="https://x.com/GeokenAI/status/2123178088439959750">An endless expressionist world art game</a></b><br>
+<sub>@GeokenAI · ♥ 75 · Gemini 4 Neon / Carbon · <a href="https://x.com/GeokenAI/status/2123178088439959750">▶ X Post</a></sub><br>
+<sub>Take a break from scrolling and try this chill JavaScript art…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123178088439959750"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2123178088439959750.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AdamHoltererer/status/2123189427249742292"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123189427249742292.webp" width="100%" alt="A game test demonstration"></a><br>
+<b><a href="https://x.com/AdamHoltererer/status/2123189427249742292">A game test demonstration</a></b><br>
+<sub>@AdamHoltererer · ♥ 22 · Gemini 4 Neon / Carbon · <a href="https://x.com/AdamHoltererer/status/2123189427249742292">▶ X Post</a></sub><br>
+<sub>Gemini 4 Neon: Game Test</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123189427249742292"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2123189427249742292.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OzanTRAI/status/2123169783038235033"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/gemini-4-2123169783038235033.webp" width="100%" alt="Platformer game flipping between Sol and Luna"></a><br>
+<b><a href="https://x.com/OzanTRAI/status/2123169783038235033">Platformer game flipping between Sol and Luna</a></b><br>
+<sub>@OzanTRAI · ♥ 19 · Gemini 4 Neon / Carbon · <a href="https://x.com/OzanTRAI/status/2123169783038235033">▶ X Post</a></sub><br>
+<sub>Tested Gemini 4 Neon by asking it to build a game. It made…</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini-4-2123169783038235033"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini-4-2123169783038235033.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/IshanJX/status/2123256843313270910"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2123256843313270910.webp" width="100%" alt="Procedural motion graphics code showreel"></a><br>
+<b><a href="https://x.com/IshanJX/status/2123256843313270910">Procedural motion graphics code showreel</a></b><br>
+<sub>@IshanJX · Gemini 4 Neon · <a href="https://x.com/IshanJX/status/2123256843313270910">▶ X Post</a></sub><br>
+<sub>Procedural motion graphics code showreel</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-procedural-motion-graphics-code-showreel"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-procedural-motion-graphics-code-showreel.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DesignArena/status/2123220446074253768"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2123220446074253768.webp" width="100%" alt="Comparison of an Alps mountain hut scene"></a><br>
+<b><a href="https://x.com/DesignArena/status/2123220446074253768">Comparison of an Alps mountain hut scene</a></b><br>
+<sub>@DesignArena · Gemini 4 Neon · <a href="https://x.com/DesignArena/status/2123220446074253768">▶ X Post</a></sub><br>
+<sub>Comparison of an Alps mountain hut scene</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-comparison-of-an-alps-mountain-hut-scene"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-comparison-of-an-alps-mountain-hut-scene.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/analogalok/status/2123183353436475636"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2123183353436475636.webp" width="100%" alt="Earth visualization comparison in Three.js"></a><br>
+<b><a href="https://x.com/analogalok/status/2123183353436475636">Earth visualization comparison in Three.js</a></b><br>
+<sub>@analogalok · Gemini 4 Neon · <a href="https://x.com/analogalok/status/2123183353436475636">▶ X Post</a></sub><br>
+<sub>Earth visualization comparison in Three.js</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-earth-visualization-comparison-in-three-js"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-earth-visualization-comparison-in-three-js.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/learnwithcheer/status/2123868990720410043"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2123868990720410043.webp" width="100%" alt="Anime character reveal trailer with motion graphics"></a><br>
+<b><a href="https://x.com/learnwithcheer/status/2123868990720410043">Anime character reveal trailer with motion graphics</a></b><br>
+<sub>@learnwithcheer · Gemini 4 Neon · <a href="https://x.com/learnwithcheer/status/2123868990720410043">▶ X Post</a></sub><br>
+<sub>Anime character reveal trailer with motion graphics</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-anime-character-reveal-trailer-with-motion-graph"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-anime-character-reveal-trailer-with-motion-graph.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/niachito/status/2124558621782495548"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2124558621782495548.webp" width="100%" alt="Landing page with animations and microinteractions"></a><br>
+<b><a href="https://x.com/niachito/status/2124558621782495548">Landing page with animations and microinteractions</a></b><br>
+<sub>@niachito · Gemini 4 Neon · <a href="https://x.com/niachito/status/2124558621782495548">▶ X Post</a></sub><br>
+<sub>Landing page with animations and microinteractions</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-landing-page-with-animations-and-microinteractio"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-landing-page-with-animations-and-microinteractio.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ediz_mercan/status/2125602472022393242"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125602472022393242.webp" width="100%" alt="A dot expanding into a visual universe"></a><br>
+<b><a href="https://x.com/ediz_mercan/status/2125602472022393242">A dot expanding into a visual universe</a></b><br>
+<sub>@ediz_mercan · Gemini 4 Neon · <a href="https://x.com/ediz_mercan/status/2125602472022393242">▶ X Post</a></sub><br>
+<sub>A dot expanding into a visual universe</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-a-dot-expanding-into-a-visual-universe"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-a-dot-expanding-into-a-visual-universe.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2125132741427507214"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125132741427507214.webp" width="100%" alt="Volcanic island eruption simulation comparison"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2125132741427507214">Volcanic island eruption simulation comparison</a></b><br>
+<sub>@BreezeOg1 · Gemini 4 Neon · <a href="https://x.com/BreezeOg1/status/2125132741427507214">▶ X Post</a></sub><br>
+<sub>Volcanic island eruption simulation comparison</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-volcanic-island-eruption-simulation-comparison"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-volcanic-island-eruption-simulation-comparison.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fekdaoui/status/2125247620667105761"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125247620667105761.webp" width="100%" alt="Playable 3D police chase game comparison"></a><br>
+<b><a href="https://x.com/fekdaoui/status/2125247620667105761">Playable 3D police chase game comparison</a></b><br>
+<sub>@fekdaoui · Gemini 4 Neon · <a href="https://x.com/fekdaoui/status/2125247620667105761">▶ X Post</a></sub><br>
+<sub>Playable 3D police chase game comparison</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-playable-3d-police-chase-game-comparison"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-playable-3d-police-chase-game-comparison.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lbang_2580/status/2125774501925556373"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125774501925556373.webp" width="100%" alt="An 80s arcade machine with physics simulation"></a><br>
+<b><a href="https://x.com/lbang_2580/status/2125774501925556373">An 80s arcade machine with physics simulation</a></b><br>
+<sub>@lbang_2580 · Gemini 4 Neon · <a href="https://x.com/lbang_2580/status/2125774501925556373">▶ X Post</a></sub><br>
+<sub>An 80s arcade machine with physics simulation</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-an-80s-arcade-machine-with-physics-simulation"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-an-80s-arcade-machine-with-physics-simulation.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/defileo/status/2125680336944402750"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125680336944402750.webp" width="100%" alt="A 3D action game with boss fight"></a><br>
+<b><a href="https://x.com/defileo/status/2125680336944402750">A 3D action game with boss fight</a></b><br>
+<sub>@defileo · Gemini 4 Neon · <a href="https://x.com/defileo/status/2125680336944402750">▶ X Post</a></sub><br>
+<sub>A 3D action game with boss fight</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-a-3d-action-game-with-boss-fight"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-a-3d-action-game-with-boss-fight.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/scryxnda/status/2125980828572234161"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2125980828572234161.webp" width="100%" alt="Multi-Agent Workflow with Grok and Gemini Neon"></a><br>
+<b><a href="https://x.com/scryxnda/status/2125980828572234161">Multi-Agent Workflow with Grok and Gemini Neon</a></b><br>
+<sub>@scryxnda · Gemini 4 Neon · <a href="https://x.com/scryxnda/status/2125980828572234161">▶ X Post</a></sub><br>
+<sub>Multi-Agent Workflow with Grok and Gemini Neon</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-multi-agent-workflow-with-grok-and-gemini-neon"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-multi-agent-workflow-with-grok-and-gemini-neon.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qspro_ai/status/2126036406372082082"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126036406372082082.webp" width="100%" alt="One button ski game code comparison"></a><br>
+<b><a href="https://x.com/qspro_ai/status/2126036406372082082">One button ski game code comparison</a></b><br>
+<sub>@qspro_ai · Gemini 4 Neon · <a href="https://x.com/qspro_ai/status/2126036406372082082">▶ X Post</a></sub><br>
+<sub>One button ski game code comparison</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-one-button-ski-game-code-comparison"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-one-button-ski-game-code-comparison.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2126033985226805250"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126033985226805250.webp" width="100%" alt="Snow day bedroom scene comparison"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2126033985226805250">Snow day bedroom scene comparison</a></b><br>
+<sub>@0xOrionVega · Gemini 4 Neon · <a href="https://x.com/0xOrionVega/status/2126033985226805250">▶ X Post</a></sub><br>
+<sub>Snow day bedroom scene comparison</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-snow-day-bedroom-scene-comparison"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-snow-day-bedroom-scene-comparison.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noisyb0y1/status/2126290568418406844"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126290568418406844.webp" width="100%" alt="Generating high frame rate gameplay in GTA 6"></a><br>
+<b><a href="https://x.com/noisyb0y1/status/2126290568418406844">Generating high frame rate gameplay in GTA 6</a></b><br>
+<sub>@noisyb0y1 · Gemini 4 Neon · <a href="https://x.com/noisyb0y1/status/2126290568418406844">▶ X Post</a></sub><br>
+<sub>Generating high frame rate gameplay in GTA 6</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-generating-high-frame-rate-gameplay-in-gta-6"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-generating-high-frame-rate-gameplay-in-gta-6.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Vexo200/status/2126747785533780311"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126747785533780311.webp" width="100%" alt="Procedural game spell effects in Three.js"></a><br>
+<b><a href="https://x.com/Vexo200/status/2126747785533780311">Procedural game spell effects in Three.js</a></b><br>
+<sub>@Vexo200 · Gemini 4 Neon · <a href="https://x.com/Vexo200/status/2126747785533780311">▶ X Post</a></sub><br>
+<sub>Procedural game spell effects in Three.js</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-procedural-game-spell-effects-in-three-js"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-procedural-game-spell-effects-in-three-js.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2126387773015810285"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126387773015810285.webp" width="100%" alt="Comparison of 3D plague doctor mask models"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2126387773015810285">Comparison of 3D plague doctor mask models</a></b><br>
+<sub>@0xOrionVega · Gemini 4 Neon · <a href="https://x.com/0xOrionVega/status/2126387773015810285">▶ X Post</a></sub><br>
+<sub>Comparison of 3D plague doctor mask models</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-comparison-of-3d-plague-doctor-mask-models"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-comparison-of-3d-plague-doctor-mask-models.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmidtqq/status/2126744146434269381"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2126744146434269381.webp" width="100%" alt="A launch film rendered from code at sixty fps"></a><br>
+<b><a href="https://x.com/shmidtqq/status/2126744146434269381">A launch film rendered from code at sixty fps</a></b><br>
+<sub>@shmidtqq · Gemini 4 Neon · <a href="https://x.com/shmidtqq/status/2126744146434269381">▶ X Post</a></sub><br>
+<sub>A launch film rendered from code at sixty fps</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-a-launch-film-rendered-from-code-at-sixty-fps"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-a-launch-film-rendered-from-code-at-sixty-fps.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarshithLucky3/status/2110045402544341180"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2110045402544341180.webp" width="100%" alt="Voxel Dragon Flying over a Temple"></a><br>
+<b><a href="https://x.com/HarshithLucky3/status/2110045402544341180">Voxel Dragon Flying over a Temple</a></b><br>
+<sub>@HarshithLucky3 · Gemini 4 Argon · <a href="https://x.com/HarshithLucky3/status/2110045402544341180">▶ X Post</a></sub><br>
+<sub>Voxel Dragon Flying over a Temple</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-voxel-dragon-flying-over-a-temple"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-voxel-dragon-flying-over-a-temple.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/HarshithLucky3/status/2110048102321365205"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2110048102321365205.webp" width="100%" alt="Voxel Mercedes AMG F1 Car"></a><br>
+<b><a href="https://x.com/HarshithLucky3/status/2110048102321365205">Voxel Mercedes AMG F1 Car</a></b><br>
+<sub>@HarshithLucky3 · Gemini 4 Argon · <a href="https://x.com/HarshithLucky3/status/2110048102321365205">▶ X Post</a></sub><br>
+<sub>Voxel Mercedes AMG F1 Car</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-voxel-mercedes-amg-f1-car"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-voxel-mercedes-amg-f1-car.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fanxing321/status/2110049836204687857"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2110049836204687857.webp" width="100%" alt="3D Animation Principles Loop"></a><br>
+<b><a href="https://x.com/fanxing321/status/2110049836204687857">3D Animation Principles Loop</a></b><br>
+<sub>@fanxing321 · Gemini 4 Argon · <a href="https://x.com/fanxing321/status/2110049836204687857">▶ X Post</a></sub><br>
+<sub>3D Animation Principles Loop</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-3d-animation-principles-loop"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-3d-animation-principles-loop.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/njmarko/status/2110074371545223273"><img src="https://media.beatapi.io/showcase/awesome-ai-games/g4/g4-2110074371545223273.webp" width="100%" alt="Trojan horse chess"></a><br>
+<b><a href="https://x.com/njmarko/status/2110074371545223273">Trojan horse chess</a></b><br>
+<sub>@njmarko · Gemini 4 Argon · <a href="https://x.com/njmarko/status/2110074371545223273">▶ X Post</a></sub><br>
+<sub>Trojan horse chess</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=gemini4-trojan-horse-chess"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/gemini4-trojan-horse-chess.md">MD</a></sub>
 </td>
 </tr>
 </table>
 
-### Claude Opus 5.5 → 5.6 Games (6) — [Run via BeatAPI](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
+### Claude Opus 5.5 → 5.6 Games (14) — [Run via BeatAPI](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-games)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103835273813496100"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103835273813496100.webp" width="100%" alt="3D scene · @twoclipping · 496100"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103835273813496100">3D scene · @twoclipping · 496100</a></b><br>
+<a href="https://x.com/twoclipping/status/2103835273813496100"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103835273813496100.webp" width="100%" alt="3D scene · @twoclipping · 496100"></a><br>
+<b><a href="https://x.com/twoclipping/status/2103835273813496100">3D scene · @twoclipping · 496100</a></b><br>
 <sub>@twoclipping · ♥ 2.2k · Claude Opus 5.5 · <a href="https://x.com/twoclipping/status/2103835273813496100">▶ X Post</a></sub><br>
 <sub>A source-linked 3d scene case tagged canvas. Open the creator…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2103835273813496100.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103835273813496100"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2103835273813496100.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2102919394775220530"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2102919394775220530.webp" width="100%" alt="1990s demoscene"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2102919394775220530">1990s demoscene</a></b><br>
+<a href="https://x.com/gandamu_ml/status/2102919394775220530"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2102919394775220530.webp" width="100%" alt="1990s demoscene"></a><br>
+<b><a href="https://x.com/gandamu_ml/status/2102919394775220530">1990s demoscene</a></b><br>
 <sub>@gandamu_ml · ♥ 770 · Claude Opus 5.5 · <a href="https://x.com/gandamu_ml/status/2102919394775220530">▶ X Post</a></sub><br>
 <sub>An interactive graphics demo brief driven by a music track and…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2102919394775220530.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2102919394775220530"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2102919394775220530.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103485566570369333"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103485566570369333.webp" width="100%" alt="3D scene · @__morse · 369333"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103485566570369333">3D scene · @__morse · 369333</a></b><br>
+<a href="https://x.com/__morse/status/2103485566570369333"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103485566570369333.webp" width="100%" alt="3D scene · @__morse · 369333"></a><br>
+<b><a href="https://x.com/__morse/status/2103485566570369333">3D scene · @__morse · 369333</a></b><br>
 <sub>@__morse · ♥ 287 · Claude Opus 5.5 · <a href="https://x.com/__morse/status/2103485566570369333">▶ X Post</a></sub><br>
 <sub>A source-linked 3d scene case tagged svg. Open the creator post…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2103485566570369333.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103485566570369333"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2103485566570369333.md">MD</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103789415323562325"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103789415323562325.webp" width="100%" alt="Interactive scene · @froessell · 562325"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103789415323562325">Interactive scene · @froessell · 562325</a></b><br>
+<a href="https://x.com/froessell/status/2103789415323562325"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103789415323562325.webp" width="100%" alt="Interactive scene · @froessell · 562325"></a><br>
+<b><a href="https://x.com/froessell/status/2103789415323562325">Interactive scene · @froessell · 562325</a></b><br>
 <sub>@froessell · ♥ 226 · Claude Opus 5.5 · <a href="https://x.com/froessell/status/2103789415323562325">▶ X Post</a></sub><br>
 <sub>A source-linked interactive scene case tagged threejs, canvas…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2103789415323562325.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103789415323562325"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2103789415323562325.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103808699466944604"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103808699466944604.webp" width="100%" alt="Pixel wizard in one HTML file"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103808699466944604">Pixel wizard in one HTML file</a></b><br>
+<a href="https://x.com/zacxbt/status/2103808699466944604"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103808699466944604.webp" width="100%" alt="Pixel wizard in one HTML file"></a><br>
+<b><a href="https://x.com/zacxbt/status/2103808699466944604">Pixel wizard in one HTML file</a></b><br>
 <sub>@zacxbt · ♥ 85 · Claude Opus 5.5 · <a href="https://x.com/zacxbt/status/2103808699466944604">▶ X Post</a></sub><br>
 <sub>A self contained Canvas scene featuring an animated pixel art…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2103808699466944604.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103808699466944604"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2103808699466944604.md">MD</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103802923465768972"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103802923465768972.webp" width="100%" alt="Painting world exploration"></a><br>
-<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103802923465768972">Painting world exploration</a></b><br>
+<a href="https://x.com/MandelDuck/status/2103802923465768972"><img src="https://media.beatapi.io/showcase/awesome-ai-games/previews/claude-opus-5-5-2103802923465768972.webp" width="100%" alt="Painting world exploration"></a><br>
+<b><a href="https://x.com/MandelDuck/status/2103802923465768972">Painting world exploration</a></b><br>
 <sub>@MandelDuck · ♥ 76 · Claude Opus 5.5 · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ X Post</a></sub><br>
 <sub>An explorable 3D game concept set within a painted night…</sub><br>
-<sub><a href="./prompts/claude-opus-5-5-2103802923465768972.md"><b>✨ 無料プロンプト</b></a></sub>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=claude-opus-5-5-2103802923465768972"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/claude-opus-5-5-2103802923465768972.md">MD</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-morphing-ui-states"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-twoclipping-402193.webp" width="100%" alt="Morphing UI states"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-morphing-ui-states">Morphing UI states</a></b><br>
+<sub>@twoclipping · Claude Opus 5.5</sub><br>
+<sub>A shape changes through multiple interface states, showing how SVG motion can connect product moments.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-morphing-ui-states"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-morphing-ui-states.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-product-ui-story"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-verbove-268381.webp" width="100%" alt="Product UI story"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-product-ui-story">Product UI story</a></b><br>
+<sub>@verbove · Claude Opus 5.5</sub><br>
+<sub>An input driven product walkthrough built from real interface states and brand assets.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-product-ui-story"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-product-ui-story.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-badge-unlock-motion"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-bthreeagency-827092.webp" width="100%" alt="Badge unlock motion"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-badge-unlock-motion">Badge unlock motion</a></b><br>
+<sub>@BThreeAgency · Claude Opus 5.5</sub><br>
+<sub>A Figma design becomes an animated badge unlock screen while preserving its original assets and layout.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-badge-unlock-motion"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-badge-unlock-motion.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-historic-city-reconstruction"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-alexalbert-274839.webp" width="100%" alt="Historic city reconstruction"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-historic-city-reconstruction">Historic city reconstruction</a></b><br>
+<sub>@alexalbert__ · Claude Opus 5.5</sub><br>
+<sub>A browser era brief to recreate a 1906 San Francisco street scene in three dimensions.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-historic-city-reconstruction"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-historic-city-reconstruction.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-painting-world-exploration"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-mandelduck-768972.webp" width="100%" alt="Painting world exploration"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-painting-world-exploration">Painting world exploration</a></b><br>
+<sub>@MandelDuck · Claude Opus 5.5</sub><br>
+<sub>An explorable 3D game concept set within a painted night landscape.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-painting-world-exploration"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-painting-world-exploration.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-1990s-demoscene"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-gandamu-ml-220530.webp" width="100%" alt="1990s demoscene"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-1990s-demoscene">1990s demoscene</a></b><br>
+<sub>@gandamu_ml · Claude Opus 5.5</sub><br>
+<sub>An interactive graphics demo brief driven by a music track and shader effects.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-1990s-demoscene"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-1990s-demoscene.md">MD</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-pixel-wizard-in-one-html-file"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-zacxbt-944604.webp" width="100%" alt="Pixel wizard in one HTML file"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-pixel-wizard-in-one-html-file">Pixel wizard in one HTML file</a></b><br>
+<sub>@zacxbt · Claude Opus 5.5</sub><br>
+<sub>A self contained Canvas scene featuring an animated pixel art wizard.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-pixel-wizard-in-one-html-file"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-pixel-wizard-in-one-html-file.md">MD</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-3d-scene-raphaelaubryy-190360"><img src="https://media.beatapi.io/showcase/awesome-ai-games/opus/opus55-raphaelaubryy-190360.webp" width="100%" alt="3D scene · @RaphaelAubryy · 190360"></a><br>
+<b><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-3d-scene-raphaelaubryy-190360">3D scene · @RaphaelAubryy · 190360</a></b><br>
+<sub>@RaphaelAubryy · Claude Opus 5.5</sub><br>
+<sub>A source-linked 3d scene case tagged shader, canvas, css. Open the creator post and upstream prompt for the original brief.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-ai-games/?prompt=opus55-3d-scene-raphaelaubryy-190360"><b>✨ 無料プロンプト</b></a> · <a href="./prompts/opus55-3d-scene-raphaelaubryy-190360.md">MD</a></sub>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
 ## ⚡ 1つの BeatAPI キーでAIゲーム開発（コード＋画像＋BGM）
 
-Three.js / WebGL のゲームコード生成から、テクスチャ・BGM生成まで 1 つの API キーで完結：
+Three.js / WebGL コード生成からテクスチャ・BGM生成まで 1 つの API キーで完結：
 
 | Game Layer | Recommended Models on BeatAPI | Link |
 | --- | --- | --- |
-| **3D / HTML5 Game Engine Code** | Claude Fable 5.2 · Claude Opus 5.5 (→5.6) · GPT-6.2 Astra · Gemini 4 Neon / Carbon | [Fable 5.2 API](https://beatapi.io/claude-fable-5-2-api) · [Astra 6.2 API](https://beatapi.io/gpt-6-2-astra-api) |
+| **3D / HTML5 Game Engine Code** | Claude Fable 5.2 · Claude Opus 5.5 (→5.6) · GPT-6 / 6.2 Astra · Gemini 4 Neon / Carbon | [Fable 5.2 API](https://beatapi.io/claude-fable-5-2-api) · [Astra 6.2 API](https://beatapi.io/gpt-6-2-astra-api) |
 | **Textures, Sprites & Cover Art** | Nano Banana 2.1 · GPT Image 2.6 · Seedream 5.5 | [Nano Banana 2.1 API](https://beatapi.io/nano-banana-2-1-api) · [GPT Image 2.6 API](https://beatapi.io/gpt-image-2-6-api) |
 | **Game BGM & Audio Tracks** | Suno v6 · Google Lyria 3.5 | [Suno API](https://beatapi.io/suno-api) · [Lyria API](https://beatapi.io/lyria-api) |
 | **Trailers & Cutscenes** | Seedance 2.5 (→3.0) · MiniMax H3 · MAGI-2 | [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api) · [MAGI-2 API](https://beatapi.io/magi-2-api) |
 
 ## その他の BeatAPI オープンソースギャラリー
 
-- [Awesome 3D Prompts (350+ Multi-Model Cases)](https://github.com/BeatAPI/awesome-3d-prompts)
+- [Awesome 3D Prompts (360 Multi-Model Cases + Live 3D Lab)](https://github.com/BeatAPI/awesome-3d-prompts)
 - [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos)
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos)
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts)
@@ -674,4 +2341,4 @@ Three.js / WebGL のゲームコード生成から、テクスチャ・BGM生成
 
 ## クレジット＆ライセンス
 
-`games/` のプレイ可能ゲームとスクリプトは MIT ライセンス。すべてのプレビュー画像は `media.beatapi.io` にセルフホストされています。詳細は [LICENSE.md](./LICENSE.md)。
+コミュニティ作品の権利は各作者に帰属し、公開URLおよびX元投稿へ直接リンクしています。`games/` 内の12作品とスクリプトは MIT ライセンス。

@@ -1,0 +1,58 @@
+# Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do
+
+<img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086/image-9d273ba9580a.webp" alt="Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do" width="760" />
+
+**[▶ Original Post on X](https://x.com/AiBattle_/status/2096056285896536086)**
+
+## Metadata
+
+- **Model:** GPT-6 Astra
+- **Genre:** 3D Worlds & Sandbox
+- **Tech Stack:** Godot
+- **Creator:** @AiBattle_ ([Original Post on X](https://x.com/AiBattle_/status/2096056285896536086))
+
+## Description
+
+Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do
+
+## Free Reproducible Prompt
+
+~~~~text
+Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do not use web search, external downloads, online assets, or internet resources. Build everything using only locally available tools, assets, and procedural/original content.
+
+Sonic must be immediately recognizable: cobalt-blue quills, connected eyes, tan muzzle/torso, white gloves, oversized red shoes with white straps, compact athletic proportions, swept-back quills, expressive animation, iconic running posture, and spin form. Prioritize a polished character model, strong materials, expressive animation, smooth blending, and excellent lighting.
+
+Focus the entire game on speed, momentum, responsive controls, and fluid traversal. Include high-speed running, acceleration, drifting, jumping, homing attacks, spin dash, rolling, boost-style acceleration, springs, dash pads, grind rails, loops, wall-running, ramps, launch sequences, enemies that can be chained with homing attacks, and rings placed along ideal racing lines. Preserve momentum and avoid sticky collisions or unnecessary stops.
+
+Create one exceptional tropical coastal level rather than several smaller ones. Include ocean vistas, waterfalls, green cliffs, palms, flowers, checker-patterned rock, ruins, caves, loops, rails, bridges, tunnels, beaches, and dramatic vertical terrain. The world should feel large and continuous, with multiple routes and higher-skill shortcuts.
+
+Structure the level around memorable moments:
+- Cliffside opening overlooking the level
+- Long downhill acceleration section
+- Giant loop and corkscrew
+- Rail grinding above the ocean
+- Airborne homing-attack chain
+- Cave or ancient-ruin section
+- Vertical wall run
+- Huge waterfall jump
+- Final high-speed sprint
+
+Make speed feel spectacular with restrained speed lines, wind trails, particles, grass/dust effects, camera banking, subtle FOV expansion, environmental reactions, and readable motion effects. Sonic's animation should evolve naturally from jogging into an iconic forward-leaning sprint while maintaining believable terrain contact on slopes, loops, rails, and walls.
+
+Use polished animation for idle, walk, jog, sprint, boost, jump, fall, landing, spin, homing attack, grinding, drifting, spring launches, stumbling, and victory. Use squash, stretch, anticipation, and follow-through while keeping the presentation sophisticated.
+
+Target the feel of a premium modern console platformer: vibrant stylized visuals, strong PBR materials, dynamic sunlight, soft shadows, fog, ocean reflections, spray, vegetation movement, particles, ambient occlusion, tasteful bloom, rich color, and cinematic composition. Keep the tone colorful, optimistic, energetic, and larger than life.
+
+Include interactive cinematic moments such as collapsing terrain, dramatic loop camera pulls, rail grinding high above the ocean, waterfall jumps, scattering birds, debris during boosts, and huge aerial reveals without taking control away from the player for long.
+
+The highest priority is joyful control and AAA Graphics. The player should constantly want to accelerate, discover faster routes, hit ramps, chain attacks, grind rails, and replay sections more cleanly. Favor responsive movement, spectacle, momentum, and traversal polish over unnecessary systems.
+
+When details are unspecified, choose whatever produces the most impressive, energetic, polished, and unmistakably Sonic-like result possible in Godot.
+~~~~
+
+## Build Your Own Game with GPT-6 / 6.2 Astra on BeatAPI
+
+- **[Run GPT-6 / 6.2 Astra via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs (Nano Banana, GPT Image 2.6, Suno v6).
+- **[Open Interactive Prompt Drawer in BeatAPI Web Arcade](https://beatapi.github.io/awesome-ai-games/?prompt=astra-create-a-visually-spectacular-highly-polished-3d)**
+
+[← Back to Awesome AI Games](../README.md)

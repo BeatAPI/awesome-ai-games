@@ -2,7 +2,7 @@
 
 <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-ve-had-a-bunch-of-people-ask-me-how-i-made-543454/image-248c6326df69.webp" alt="I've had a bunch of people ask me how I made this" width="760" />
 
-**[▶ Original Post on X](https://x.com/adamlyttleapps/status/2096558995494543454)**
+**[Original Post on X](https://x.com/adamlyttleapps/status/2096558995494543454)**
 
 ## Metadata
 
@@ -23,7 +23,7 @@ turn this sketch into a photorealistic Unreal engine generated game scene from a
 
 ## Build Your Own Game with GPT-6 / 6.2 Astra on BeatAPI
 
-- **[Run GPT-6 / 6.2 Astra via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs (Nano Banana, GPT Image 2.6, Suno v6).
+- **[Run GPT-6 / 6.2 Astra via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs.
 - **[Open Interactive Prompt Drawer in BeatAPI Web Arcade](https://beatapi.github.io/awesome-ai-games/?prompt=astra-i-ve-had-a-bunch-of-people-ask-me-how-i-made-thi)**
 
 [← Back to Awesome AI Games](../README.md)

@@ -4,7 +4,7 @@
 
 <img src="https://media.beatapi.io/showcase/awesome-ai-games/fable-gifs/313.gif" alt="VICE '86: open-world driving in a neon 1986 Miami" width="760" />
 
-**[🎮 Play Now in Browser](https://heat.pplx.app)** · **[▶ Original Post on X](https://x.com/AravSrinivas/status/2122338465648103676)**
+**[Play Now in Browser](https://heat.pplx.app)** · **[Original Post on X](https://x.com/AravSrinivas/status/2122338465648103676)**
 
 ## Metadata
 
@@ -26,7 +26,7 @@ Teammate on Fable 5.2 built an open-world driving game set in a neon 1986 Miami 
 
 ## Build Your Own Game with Claude Fable 5.2 on BeatAPI
 
-- **[Run Claude Fable 5.2 via BeatAPI](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs (Nano Banana, GPT Image 2.6, Suno v6).
+- **[Run Claude Fable 5.2 via BeatAPI](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs.
 - **[Open Interactive Prompt Drawer in BeatAPI Web Arcade](https://beatapi.github.io/awesome-ai-games/?prompt=fable52-vice-86-open-world-driving-in-a-neon-1986-miami)**
 
 [← Back to Awesome AI Games](../README.md)

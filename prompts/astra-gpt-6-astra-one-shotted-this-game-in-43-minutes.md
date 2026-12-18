@@ -2,7 +2,7 @@
 
 <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/poster-aa1fce33273b.webp" alt="GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES." width="760" />
 
-**[▶ Original Post on X](https://x.com/zeuuss_01/status/2096337879173591171)** · **[🎬 Watch WebM Video](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm)**
+**[Original Post on X](https://x.com/zeuuss_01/status/2096337879173591171)** · **[Watch WebM Video](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm)**
 
 ## Metadata
 
@@ -221,7 +221,7 @@ game I shipped in august. without them the model rebuilds it.
 
 ## Build Your Own Game with GPT-6 / 6.2 Astra on BeatAPI
 
-- **[Run GPT-6 / 6.2 Astra via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs (Nano Banana, GPT Image 2.6, Suno v6).
+- **[Run GPT-6 / 6.2 Astra via BeatAPI](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-ai-games)** — One API key for Claude Fable 5.2, Opus 5.5→5.6, GPT-6 / 6.2 Astra, Gemini 4, plus image & music APIs.
 - **[Open Interactive Prompt Drawer in BeatAPI Web Arcade](https://beatapi.github.io/awesome-ai-games/?prompt=astra-gpt-6-astra-one-shotted-this-game-in-43-minutes)**
 
 [← Back to Awesome AI Games](../README.md)

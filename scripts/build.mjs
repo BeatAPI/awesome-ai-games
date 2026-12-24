@@ -33,7 +33,7 @@ function owned(path, zh = false, medium = 'readme') {
 }
 
 function docsUrl(medium = 'readme') {
-  const url = new URL('/quick-guide', 'https://docs.beatapi.io');
+  const url = new URL('/quick-guide', 'https://beatapi.io/docs');
   url.searchParams.set('utm_source', 'github');
   url.searchParams.set('utm_medium', medium);
   url.searchParams.set('utm_campaign', 'awesome-ai-games');

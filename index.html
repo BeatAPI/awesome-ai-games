@@ -60,7 +60,7 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <a class="btn" href="https://github.com/BeatAPI/awesome-ai-games" target="_blank" rel="noopener">⭐ GitHub Repo</a>
       <a class="btn" href="https://beatapi.github.io/awesome-3d-prompts/" target="_blank" rel="noopener">🧊 Live 3D Lab</a>
-      <a class="btn btn-primary" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=arcade&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Run Fable 5.2 / Astra / Gemini 4 on BeatAPI →</a>
+      <a class="btn btn-primary" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Run Fable 5.2 / Astra / Gemini 4 on BeatAPI →</a>
     </div>
   </div>
 
@@ -72,9 +72,9 @@
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn btn-play" onclick="setModel('playable')">🎮 Playable Now (135)</button>
         <button class="btn btn-primary" onclick="setModel('self')">⚡ BeatAPI Arcade (12)</button>
-        <a class="btn" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Fable 5.2 API</a>
-        <a class="btn" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Astra 6.2 API</a>
-        <a class="btn" href="https://beatapi.io/gemini-4-neon-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Gemini 4 API</a>
+        <a class="btn" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Fable 5.2 API</a>
+        <a class="btn" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Astra 6.2 API</a>
+        <a class="btn" href="https://beatapi.io/gemini-4-neon-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">Gemini 4 API</a>
       </div>
     </div>
     <img src="https://media.beatapi.io/showcase/awesome-ai-games/readme-hero.webp" alt="Awesome AI Games by BeatAPI" />
@@ -119,7 +119,7 @@ function openPrompt(slug){
   const g = ALL.find(x => x.slug === slug || x.id === slug || x.slug === 'play-'+slug);
   if(!g) return;
   const [apiName, apiBase] = MODEL_APIS[g.modelId] || ['BeatAPI Models', 'https://beatapi.io/model'];
-  const apiUrl = `${apiBase}?utm_source=github_pages&utm_medium=prompt_modal&utm_campaign=awesome-ai-games`;
+  const apiUrl = `${apiBase}?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games`;
   const pUrl = playHref(g);
   document.getElementById('modal').innerHTML = `
     <div class="modal-head">
@@ -191,7 +191,7 @@ function render(){
           ${pUrl ? `<a class="btn btn-play" href="${esc(pUrl)}" ${g.selfHosted ? '' : 'target="_blank" rel="noopener"'}>▶ Play</a>` : ''}
           <button class="btn" onclick="openPrompt('${esc(g.slug)}')">✨ Free Prompt</button>
           ${g.tweetUrl ? `<a class="btn" href="${esc(g.tweetUrl)}" target="_blank" rel="noopener">𝕏 Post</a>` : ''}
-          <a class="btn" href="${apiBase}?utm_source=github_pages&utm_medium=card&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">⚡ API</a>
+          <a class="btn" href="${apiBase}?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-ai-games" target="_blank" rel="noopener">⚡ API</a>
         </div>
       </div>
     </div>`;
